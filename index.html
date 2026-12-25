@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argentina Hoy</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f7f3ea;
+    --card: #fffdf8;
+    --ink: #1b1a17;
+    --muted: #6b665c;
+    --rule: #d9d1c0;
+    --accent: #c8102e;
+    --celeste: #6cace4;
+    --sol: #f6b40e;
+    --chip: #efe8d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #15140f;
+      --card: #1e1c17;
+      --ink: #f1ece0;
+      --muted: #a8a194;
+      --rule: #3a362d;
+      --accent: #ff5468;
+      --chip: #2a271f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #15140f; --card: #1e1c17; --ink: #f1ece0; --muted: #a8a194;
+    --rule: #3a362d; --accent: #ff5468; --chip: #2a271f;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif; font-size: 18px; line-height: 1.6;
+  }
+  a { color: inherit; }
+  figure { margin: 0 0 10px; }
+  .front > *, .more > *, .ag > * { min-width: 0; }
+  p, li, h2, h3 { overflow-wrap: break-word; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+  .sans { font-family: Inter, system-ui, sans-serif; }
+
+  /* Cabecera */
+  .masthead { text-align: center; padding: 28px 0 10px; border-bottom: 4px double var(--ink); }
+  .flag { height: 6px; background: linear-gradient(var(--celeste) 0 33%, #fff 33% 66%, var(--celeste) 66%); }
+  .masthead h1 {
+    font-family: "Playfair Display", Georgia, serif; font-weight: 900;
+    font-size: clamp(44px, 10vw, 96px); line-height: 1; margin: 6px 0; letter-spacing: -1px;
+  }
+  .masthead h1 span { color: var(--accent); }
+  .dateline {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+    font-family: Inter, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: 1px;
+    color: var(--muted); border-top: 1px solid var(--rule); padding-top: 8px; margin-top: 10px;
+  }
+
+  /* Números del día */
+  .ticker { display: flex; gap: 10px; overflow-x: auto; padding: 14px 0; border-bottom: 1px solid var(--rule); scrollbar-width: none; }
+  .ticker::-webkit-scrollbar { display: none; }
+  .num { flex: 0 0 auto; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 8px 14px; font-family: Inter, sans-serif; }
+  .num b { display: block; font-size: 20px; }
+  .num small { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .5px; }
+  .num i { font-style: normal; font-size: 12px; color: var(--muted); }
+
+  /* Resumen */
+  .tldr { margin: 22px 0; padding: 18px 20px; background: var(--card); border-left: 6px solid var(--sol); border-radius: 4px; }
+  .tldr h2 { font-family: Inter, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 6px; color: var(--accent); }
+  .tldr p { margin: 0; font-size: 20px; }
+
+  /* Portada */
+  .front { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; padding: 8px 0 24px; border-bottom: 1px solid var(--rule); }
+  .lead a, .side a { text-decoration: none; }
+  .lead figure, .side figure { margin: 0 0 10px; }
+  .lead img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; background: var(--chip); }
+  .lead h2 { font-family: "Playfair Display", serif; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.1; margin: 6px 0; }
+  .lead p { color: var(--muted); font-size: 19px; margin: 0; }
+  .side { display: flex; flex-direction: column; gap: 18px; }
+  .side article { border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
+  .side article:last-child { border-bottom: 0; }
+  .side img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; background: var(--chip); }
+  .side h3 { font-family: "Playfair Display", serif; font-size: 21px; line-height: 1.2; margin: 4px 0; }
+  .kicker { font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); }
+  .hot { display: inline-block; font-family: Inter, sans-serif; font-size: 12px; color: var(--muted); }
+
+  .more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--rule); }
+  .more a { text-decoration: none; }
+  .more img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; background: var(--chip); }
+  .more h3 { font-family: "Playfair Display", serif; font-size: 19px; line-height: 1.2; margin: 6px 0 0; }
+
+  /* Secciones */
+  section.block { padding: 28px 0; border-bottom: 1px solid var(--rule); }
+  .sec-title { font-family: Inter, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin: 0 0 16px; display: flex; align-items: center; gap: 10px; }
+  .sec-title::after { content: ""; flex: 1; height: 2px; background: var(--ink); }
+
+  .agenda { display: grid; gap: 10px; }
+  .ag { display: grid; grid-template-columns: 80px 1fr; gap: 14px; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; }
+  .ag .h { font-family: Inter, sans-serif; font-weight: 700; color: var(--accent); }
+  .ag .q { font-weight: 600; }
+  .ag .p { color: var(--muted); font-size: 16px; }
+
+  /* Nota completa */
+  .story { max-width: 720px; margin: 0 auto; padding: 36px 0; border-bottom: 1px solid var(--rule); }
+  .story h2 { font-family: "Playfair Display", serif; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; margin: 6px 0 10px; }
+  .story .bajada { font-size: 20px; color: var(--muted); margin: 0 0 16px; }
+  .story figure { margin: 0 0 18px; }
+  .story img { width: 100%; border-radius: 4px; background: var(--chip); }
+  .story figcaption { font-family: Inter, sans-serif; font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .story h4 { font-family: Inter, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin: 26px 0 6px; }
+  .explica { background: var(--card); border: 1px solid var(--rule); border-left: 6px solid var(--celeste); border-radius: 4px; padding: 14px 18px; margin: 18px 0; }
+  .explica h4 { margin-top: 0; color: var(--celeste); }
+  .medios { display: grid; gap: 10px; }
+  .medio { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; }
+  .medio-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .medio-top b { font-family: Inter, sans-serif; }
+  .tag { font-family: Inter, sans-serif; font-size: 11px; background: var(--chip); border-radius: 999px; padding: 2px 8px; color: var(--muted); }
+  .medio p { margin: 6px 0 0; font-size: 16px; }
+  .medio .tono { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); }
+  .difieren { border-top: 2px solid var(--ink); margin-top: 18px; padding-top: 10px; }
+  .back { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); }
+
+  .breves { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 28px; }
+  .breves li { break-inside: avoid; padding: 8px 0; border-bottom: 1px dotted var(--rule); font-size: 16px; }
+  .breves .m { font-family: Inter, sans-serif; font-size: 12px; color: var(--muted); }
+
+  .dicc { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .term { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px; }
+  .term b { font-family: "Playfair Display", serif; font-size: 20px; display: block; margin-bottom: 4px; }
+  .term p { margin: 0; font-size: 16px; }
+
+  .mesa { display: grid; gap: 14px; }
+  .charla { background: var(--card); border: 1px solid var(--rule); border-top: 5px solid var(--sol); border-radius: 8px; padding: 14px 18px; }
+  .charla h3 { font-family: "Playfair Display", serif; margin: 0 0 6px; font-size: 22px; }
+  .charla p { margin: 6px 0; font-size: 16px; }
+
+  .fuentes { font-family: Inter, sans-serif; font-size: 13px; color: var(--muted); padding-left: 18px; }
+  .fuentes li { margin: 3px 0; }
+  footer { padding: 24px 0 40px; font-family: Inter, sans-serif; font-size: 12px; color: var(--muted); text-align: center; }
+  .empty { padding: 80px 0; text-align: center; color: var(--muted); }
+
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .front { grid-template-columns: 1fr; }
+    .more { grid-template-columns: 1fr 1fr; }
+    .breves { columns: 1; }
+    .ag { grid-template-columns: 62px 1fr; }
+  }
+  @media (max-width: 480px) {
+    .more { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="flag"></div>
+<div class="wrap">
+  <header class="masthead">
+    <h1>Argentina <span>Hoy</span></h1>
+    <div class="dateline"><span id="fecha"></span><span>Lo que pasó, explicado sin vueltas</span></div>
+  </header>
+  <main id="app"><p class="empty sans">Cargando la edición…</p></main>
+  <footer>Hecho por un agente de Claude cada mañana a las 9. Leé las notas originales antes de discutir en la mesa.</footer>
+</div>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Texto plano con **negrita** y párrafos separados por línea en blanco.
+const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").split(/\n{2,}/).map(p => `<p>${p.replace(/\n/g, "<br>")}</p>`).join("");
+const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? esc(u) : "#";
+const img = (src, alt, cls = "") => src && /^https?:\/\//i.test(src)
+  ? `<figure class="${cls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></figure>` : "";
+
+function render(d) {
+  document.getElementById("fecha").textContent = d.fecha_larga || d.fecha || "";
+  document.title = `Argentina Hoy · ${d.fecha_larga || d.fecha || ""}`;
+  const n = d.noticias || [];
+  const [lead, ...rest] = n;
+  const side = rest.slice(0, 2), more = rest.slice(2);
+  let h = "";
+
+  if ((d.numeros || []).length) {
+    h += `<div class="ticker">${d.numeros.map(x => `<div class="num"><small>${esc(x.label)}</small><b>${esc(x.valor)}</b><i>${esc(x.nota)}</i></div>`).join("")}</div>`;
+  }
+  if (d.en_30_segundos) h += `<div class="tldr"><h2>Hoy en 30 segundos</h2><p>${inline(d.en_30_segundos)}</p></div>`;
+
+  if (lead) {
+    h += `<div class="front"><div class="lead"><a href="#n1">${img(lead.imagen, lead.titulo)}<span class="kicker">${esc(lead.seccion)}</span><h2>${esc(lead.titulo)}</h2><p>${inline(lead.bajada)}</p></a><span class="hot">${esc(lead.relevancia)}</span></div>`;
+    h += `<div class="side">${side.map((s, i) => `<article><a href="#n${i + 2}">${img(s.imagen, s.titulo)}<span class="kicker">${esc(s.seccion)}</span><h3>${esc(s.titulo)}</h3></a><span class="hot">${esc(s.relevancia)}</span></article>`).join("")}</div></div>`;
+  }
+  if (more.length) {
+    h += `<div class="more">${more.map((s, i) => `<a href="#n${i + 4}">${img(s.imagen, s.titulo)}<span class="kicker">${esc(s.seccion)}</span><h3>${esc(s.titulo)}</h3></a>`).join("")}</div>`;
+  }
+
+  if ((d.agenda || []).length) {
+    h += `<section class="block"><h2 class="sec-title">Qué pasa hoy</h2><div class="agenda">${d.agenda.map(a => `<div class="ag"><div class="h">${esc(a.hora)}</div><div><div class="q">${inline(a.que)}</div><div class="p">${inline(a.por_que)}</div></div></div>`).join("")}</div></section>`;
+  } else if (d.agenda_vacia) {
+    h += `<section class="block"><h2 class="sec-title">Qué pasa hoy</h2><p>${inline(d.agenda_vacia)}</p></section>`;
+  }
+
+  h += `<section><h2 class="sec-title" style="margin-top:28px">Las notas, explicadas</h2>`;
+  n.forEach((s, i) => {
+    h += `<article class="story" id="n${i + 1}">
+      <span class="kicker">${i + 1} · ${esc(s.seccion)}</span>
+      <h2>${esc(s.titulo)}</h2>
+      <p class="bajada">${inline(s.bajada)}</p>
+      ${s.imagen ? `<figure><img src="${esc(s.imagen)}" alt="${esc(s.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">${s.imagen_credito ? `<figcaption>Foto: ${esc(s.imagen_credito)}</figcaption>` : ""}</figure>` : ""}
+      <span class="hot">${esc(s.relevancia)}</span>
+      <h4>Qué pasó</h4>${rich(s.que_paso)}
+      <div class="explica"><h4>Para entenderlo</h4>${rich(s.para_entenderlo)}</div>
+      ${(s.medios || []).length ? `<h4>Quién dice qué</h4><div class="medios">${s.medios.map(m => `<div class="medio"><div class="medio-top"><b><a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.medio)}</a></b><span class="tag">${esc(m.linea)}</span></div><p>${inline(m.que_destaca)}</p><div class="tono">Tono: ${esc(m.tono)}</div></div>`).join("")}</div>` : ""}
+      ${s.en_que_difieren ? `<div class="difieren"><h4>En qué no se ponen de acuerdo</h4>${rich(s.en_que_difieren)}</div>` : ""}
+      <p class="back"><a href="#top">↑ Volver a la portada</a></p>
+    </article>`;
+  });
+  h += `</section>`;
+
+  if ((d.breves || []).length) {
+    h += `<section class="block"><h2 class="sec-title">Al pasar</h2><ul class="breves">${d.breves.map(b => `<li><a href="${safeUrl(b.url)}" target="_blank" rel="noopener">${inline(b.texto)}</a> <span class="m">${esc(b.medio)}</span></li>`).join("")}</ul></section>`;
+  }
+  if ((d.diccionario || []).length) {
+    h += `<section class="block"><h2 class="sec-title">Diccionario argento</h2><div class="dicc">${d.diccionario.map(t => `<div class="term"><b>${esc(t.termino)}</b><p>${inline(t.explicacion)}</p></div>`).join("")}</div></section>`;
+  }
+  if ((d.para_la_mesa || []).length) {
+    h += `<section class="block"><h2 class="sec-title">Para tirar en la mesa</h2><div class="mesa">${d.para_la_mesa.map(c => `<div class="charla"><h3>${esc(c.tema)}</h3><p><strong>El dato:</strong> ${inline(c.dato)}</p><p><strong>Lo que vas a escuchar:</strong> ${inline(c.posturas)}</p></div>`).join("")}</div></section>`;
+  }
+  if ((d.fuentes || []).length) {
+    h += `<section class="block"><h2 class="sec-title">Fuentes</h2><ol class="fuentes">${d.fuentes.map(f => `<li><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.medio)}: ${esc(f.titulo)}</a></li>`).join("")}</ol></section>`;
+  }
+  document.getElementById("app").innerHTML = h;
+}
+
+document.body.id = "top";
+fetch(`edicion.json?v=${Date.now()}`)
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(render)
+  .catch(() => { document.getElementById("app").innerHTML = `<p class="empty sans">La edición de hoy todavía no está lista. Volvé en un rato.</p>`; });
+</script>
+</body>
+</html>
