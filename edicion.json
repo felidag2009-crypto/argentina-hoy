@@ -1,432 +1,446 @@
 {
-  "fecha": "2026-12-26",
-  "fecha_larga": "Sábado 26 de diciembre de 2026",
-  "en_30_segundos": "Sábado post-Navidad y la política sigue prendida. El Gobierno cierra el año con un balance legislativo **muy bueno en Diputados, pero con un traspié en el Senado**: se cayó la sesión del acuerdo comercial con Estados Unidos. Milei salió con mensaje de Navidad y entrevistas para hablar de campaña 2027, mientras estimaciones privadas dicen que la **pobreza subió a 33,1%**. Y Caputo junta dólares como quien junta para la cuota: el 9 de enero hay que pagar US$4.513 millones.",
+  "fecha": "2026-12-27",
+  "fecha_larga": "Domingo 27 de diciembre de 2026",
+  "en_30_segundos": "Domingo de resaca navideña y el país mira al Litoral: **Karina Milei viaja a Corrientes** por las inundaciones de El Niño, con decenas de miles de afectados y una pelea por los fondos. En paralelo, el Gobierno arma el **calendario electoral 2027** como quien arma el fixture del torneo, y la economía cierra el año **sin crecer** (el EMAE de octubre dio -0,04% mensual). Además: la polémica por los departamentos en Miami del jefe de la SIDE y la entrevista de Milei con Pedro Rosemblat.",
   "numeros": [
     {
       "label": "Dólar mayorista",
       "valor": "$1.629",
-      "nota": "Cotización del sábado 26/12 según Ámbito"
+      "nota": "Cierre del jueves 24/12 (última rueda; el viernes fue feriado). Sin cambios vs. el miércoles."
     },
     {
       "label": "Dólar blue",
       "valor": "$1.705",
-      "nota": "Venta; compra a $1.685 (Ámbito)"
-    },
-    {
-      "label": "Dólar MEP / CCL",
-      "valor": "$1.664,79 / $1.758,49",
-      "nota": "Brecha con el oficial: 2,2% y 7,9%"
+      "nota": "Punta vendedora, jueves 24/12. Estable."
     },
     {
       "label": "Riesgo país",
-      "valor": "~793 pts",
-      "nota": "Dato del 23-24/12 (IOL / iProUP); sin cierre oficial confirmado"
+      "valor": "792 puntos",
+      "nota": "Sin cambios vs. el miércoles; en diciembre acumula una baja cercana al 20%."
     },
     {
-      "label": "Reservas BCRA",
-      "valor": "~US$52.100 a 52.700 M",
-      "nota": "Las fuentes difieren por fecha de corte (IOL e iProUP)"
+      "label": "Reservas del BCRA",
+      "valor": "US$52.978 M",
+      "nota": "+US$306 M en el día. El BCRA no compró y cortó una racha de siete ruedas."
+    },
+    {
+      "label": "EMAE octubre (INDEC)",
+      "valor": "-0,04%",
+      "nota": "Mensual, desestacionalizado. Interanual: -1,84%."
     }
   ],
   "agenda": [
     {
-      "hora": "Hoy",
-      "que": "Sábado post-Navidad, sin actividad oficial anunciada de Milei hasta fin de año",
-      "por_que": "Según Ámbito, el Presidente no tiene agenda hasta el 31. Es el momento de la sobremesa eterna con los turrones. Fuente: Ámbito."
+      "hora": "Hoy, 8.30 h",
+      "que": "Karina Milei, el jefe de Gabinete Diego Santilli y varios ministros viajan a Corrientes",
+      "por_que": "Reunión del Comité de Emergencias con los gobernadores Juan Pablo Valdés (Corrientes) y Leandro Zdero (Chaco) y sobrevuelo de las zonas inundadas. Es la foto del Gobierno frente al agua. Fuente: Ámbito, Infobae."
     },
     {
-      "hora": "Lun 28",
-      "que": "Desembolso único de US$250 millones de la CAF (banco de desarrollo regional)",
-      "por_que": "Es plata para completar el pago de bonos de enero. Otro billete a la alcancía. Fuente: Letra P."
+      "hora": "Próximos días",
+      "que": "Se esperan tormentas y el Paraná y el Paraguay siguen subiendo",
+      "por_que": "Según Infobae, hay 21 puntos de medición por encima del nivel de evacuación y en 11 el agua sigue subiendo. Clorinda y Formosa capital podrían superar el récord de 1982/83 a principios de enero. Fuente: Infobae."
     },
     {
-      "hora": "Mar 29, 20 h",
-      "que": "Cena de Trump con presidentes del Escudo de las Américas en Mar-a-Lago",
-      "por_que": "Milei no confirmó; podría ir el canciller Pablo Quirno. Es como una juntada donde confirmaron tres de catorce. Fuente: Perfil, Ámbito."
+      "hora": "9 de enero",
+      "que": "Vencimiento de deuda con bonistas",
+      "por_que": "Es el primer pago grande del año electoral. Las notas hablan de entre US$4.200 y US$4.513 millones según qué bonos se cuenten. Es como llegar a fin de mes con la cuota de la moto: hay que juntar los dólares antes. Fuente: Canal 26, Letra P."
     },
     {
-      "hora": "Sáb 9/01",
-      "que": "Vencen US$4.513 millones de bonos (Globales, Bonares y títulos en euros)",
-      "por_que": "Es la cuota grande del año nuevo. Fuente: Letra P."
+      "hora": "15 de enero",
+      "que": "Cierre de listas en Chubut",
+      "por_que": "Se vota el 21 de marzo. Ahí se define si La Libertad Avanza adhiere a la candidatura del gobernador Ignacio Torres. Fuente: Infobae, La Nación."
     },
     {
-      "hora": "Febrero",
-      "que": "Sesiones extraordinarias: vuelve el acuerdo con EE.UU. (ARTI) y llegarían unos 50 pliegos de jueces",
-      "por_que": "Es el primer test del Congreso en 2027. Fuente: Infobae, La Nación."
+      "hora": "18 al 22 de enero",
+      "que": "Milei en el Foro de Davos",
+      "por_que": "Es el único viaje al exterior confirmado, según Infobae; el de China no tiene fecha. Fuente: Infobae."
+    },
+    {
+      "hora": "27 de enero",
+      "que": "Plazo para que Entre Ríos decida si vota el 6 de junio o junto con la elección presidencial",
+      "por_que": "Cada gobernador que separa su fecha es una pieza más en el tablero. Fuente: Infobae."
+    },
+    {
+      "hora": "14 de febrero",
+      "que": "Elecciones en Neuquén",
+      "por_que": "La primera de la lista de provincias que votan antes que el país. Fuente: La Nación, Infobae."
     }
   ],
   "noticias": [
     {
-      "seccion": "Congreso",
-      "titulo": "El Gobierno cierra el año con triunfos en Diputados y un portazo en el Senado",
-      "bajada": "Presupuesto 2027 y Súper RIGI aprobados el mismo día en que los aliados dejaron sin quórum el acuerdo con Estados Unidos. Ganar y tropezar, en 24 horas.",
-      "imagen": "https://www.infobae.com/resizer/v2/RX5KLZ7SNNH3XD2CPCI64SQMAE.jpg?auth=ac6279de230c1da8dd373884f79f4f05b924fa272555bc46c902370841c66777&smart=true&width=1200&height=630&quality=85",
+      "seccion": "Sociedad / Política",
+      "titulo": "Karina Milei viaja a Corrientes: el Litoral bajo el agua y una pelea por la plata",
+      "bajada": "Miles de personas fuera de sus casas, ríos con niveles históricos y un debate que ya salió del barro: ¿alcanza lo que gira la Nación?",
+      "imagen": "https://www.infobae.com/resizer/v2/FKWJ46ERK5EC5GBXTLZZZ6VDLE.jpg?auth=ce0e5ff58a9c753416a2a05bddbac1df5976542529ce89ff0bf0d8f5dc290f71&smart=true&width=1200&height=630&quality=85",
       "imagen_credito": "Infobae",
-      "relevancia": "Tema central de la sección política de Infobae, La Nación y Perfil hoy; análisis de balance de fin de año.",
-      "que_paso": "El último martes de sesiones (22/12), Diputados sancionó el **Presupuesto 2027** y la ley **Súper RIGI**. Ese mismo día, en el Senado, radicales y dialoguistas no dieron quórum para tratar el **Acuerdo de Comercio Recíproco e Inversiones (ARTI)** con Estados Unidos. Según Infobae, eso pone en riesgo una cuota para exportar 80 mil toneladas de carne; La Nación agrega que Washington habría condicionado ese beneficio a la aprobación del acuerdo y que el cupo pasó este año de 20.000 a 100.000 toneladas. Infobae señala como ausentes a senadores como Maximiliano Abad, Daniel Kroneberger y Flavio Fama (radicales), Flavia Royón, Beatriz Ávila y los dos santacruceños; el bloque Justicialista tampoco bajó al recinto.\n\nEn el balance anual, Infobae cuenta que el oficialismo aprobó la reforma laboral, el Súper RIGI, la reforma de la Carta Orgánica del Banco Central y otras leyes, y que **no usó el veto ni una vez** en 2026 (en 2025 lo usó siete veces). Milei ya nombró 206 jueces y el peronismo acompañó la mayoría de los pliegos.",
-      "para_entenderlo": "Para aprobar algo en el Senado hace falta **quórum**: un mínimo de senadores sentados en sus bancas. Si no hay, no hay sesión, aunque tengas los votos. Es como el grupo de WhatsApp que arma un picadito: podés tener todos los que dijeron 'sí', pero si no llegan diez, no se juega.\n\nEl **veto** es cuando el Presidente rechaza una ley que aprobó el Congreso; después el Congreso puede insistir con dos tercios. Que este año no haya vetado nada significa que el Gobierno bloqueó las leyes opositoras antes de que llegaran a su escritorio. El **RIGI** es un régimen que da beneficios (impuestos, estabilidad) a inversiones muy grandes; el Súper RIGI lo amplía a otras industrias. Para una familia importa porque el Presupuesto es el plan de gastos del Estado: escuelas, universidades, jubilaciones.",
+      "relevancia": "Tema de portada en Infobae, La Nación y Ámbito; combina emergencia, plata y campaña 2027.",
+      "que_paso": "Karina Milei, secretaria general de la Presidencia, encabeza este domingo una comitiva a Corrientes con Diego Santilli (jefe de Gabinete), Alejandra Monteoliva (Seguridad), Carlos Presti (Defensa) y Santiago Hardie (director de la Agencia Federal de Emergencias, AFE). Habrá reunión con los gobernadores Juan Pablo Valdés y Leandro Zdero y un sobrevuelo de las zonas afectadas. Según un informe de la AFE citado por Infobae, hay **18.141 personas afectadas en seis provincias** (los datos son preliminares). En Chaco, un relevamiento oficial del 26/12 contó 2.872 evacuados o autoevacuados. En Formosa, el río Paraguay superó el récord de 1983 en Clorinda y más de 1.200 familias de Puerto Pilcomayo dejaron sus casas. El Gobierno giró $19.500 millones a cinco provincias el 22 de diciembre.",
+      "para_entenderlo": "**El Niño** es un fenómeno climático que calienta el Pacífico y cambia las lluvias en todo el continente: en el Litoral significa más agua, y mucha. Los **ATN** (Aportes del Tesoro Nacional) son plata que la Nación puede mandar a las provincias para emergencias, a criterio del Gobierno: no hay reglas fijas de reparto, y por eso es una fuente de rosca entre Casa Rosada y gobernadores. El bloque Unión por la Patria pide $1,2 billones; el Gobierno dice que monitorea y manda asistencia. En criollo: es como cuando la casa se inunda y la familia discute si el fondo común alcanza o si alguien está guardando plata. Ninguno de los dos lados niega la emergencia; discuten **cuánto, cuándo y con qué criterio**.",
       "medios": [
         {
           "medio": "Infobae",
-          "linea": "Masivo, de centro, con perfil cercano a la centroderecha en economía",
-          "que_destaca": "Mapa de poder: quién creció (Bullrich, Santilli, gobernadores) y la advertencia de un 2027 con parálisis.",
-          "tono": "Analítico, descriptivo",
-          "url": "https://www.infobae.com/politica/2026/12/26/el-nuevo-poder-de-los-negociadores-del-gobierno-en-el-congreso-y-la-advertencia-sobre-un-2027-con-paralisis/"
+          "linea": "Masivo, de centro; cobertura muy detallada de datos oficiales",
+          "que_destaca": "Cifras de la AFE, el pedido opositor de $1,2 billones en ATN y los $19.500 millones girados. Incluye críticas al decreto que recortó áreas del INA.",
+          "tono": "Informativo, con datos y varias voces",
+          "url": "https://www.infobae.com/politica/2026/12/26/se-abre-un-conflicto-politico-por-el-nino-la-oposicion-reclama-fondos-millonarios-y-el-gobierno-monitorea-la-situacion-en-las-provincias/"
         },
         {
-          "medio": "Infobae (balance)",
-          "linea": "Ídem",
-          "que_destaca": "Cero vetos en 2026 y las alianzas con gobernadores dialoguistas, con incentivos como ATN y obras.",
-          "tono": "Balance favorable pero con matices",
-          "url": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/"
+          "medio": "Infobae (nota del viaje)",
+          "linea": "Masivo, de centro",
+          "que_destaca": "Quiénes viajan, la agenda y el detalle de provincias afectadas y evacuados.",
+          "tono": "Descriptivo, de servicio",
+          "url": "https://www.infobae.com/politica/2026/12/27/karina-milei-viajara-a-las-zonas-inundadas-por-el-fenomeno-el-nino-junto-a-varios-ministros/"
+        },
+        {
+          "medio": "Ámbito",
+          "linea": "Economía y política, centro",
+          "que_destaca": "El plan oficial ENOS 2026/2027 de la AFE y la agenda del viaje. No informa evacuados ni daños.",
+          "tono": "Institucional, centrado en la gestión del Gobierno",
+          "url": "https://www.ambito.com/politica/karina-milei-y-diego-santilli-viajan-al-litoral-evaluar-las-consecuencias-el-nino-n6359930"
         },
         {
           "medio": "La Nación",
-          "linea": "Centroderecha, liberal, tradicional",
-          "que_destaca": "La interna radical: el jefe de bloque Eduardo Vischi anunció la sesión sin los votos; versiones de que Bullrich 'dejó que la choquen otros'.",
-          "tono": "Trastienda, con fuentes anónimas",
-          "url": "https://www.lanacion.com.ar/politica/el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrada-sesion-por-el-acuerdo-con-eeuu-nid24122026/"
-        },
-        {
-          "medio": "Perfil",
-          "linea": "Centro, crítico del poder de turno",
-          "que_destaca": "Cómo la Rosada cierra 2026 enfocada en los acuerdos provinciales; reparto de ATN a provincias.",
-          "tono": "Descriptivo",
-          "url": "https://www.perfil.com/noticias/politica/formosa-rompio-el-cero-con-milei-recibio-atn-por-primera-vez-en-un-reparto-de-19.500-millones-aRuK36Q3Pcfa"
+          "linea": "Centroderecha, liberal-conservador",
+          "que_destaca": "En su portada política la comitiva aparece junto a la lectura electoral: ministros y Karina Milei en el Litoral.",
+          "tono": "Político, de seguimiento del Gobierno",
+          "url": "https://www.lanacion.com.ar/politica/karina-milei-viajara-a-las-zonas-afectadas-por-las-inundaciones-junto-con-santilli-presti-y-nid26122026/"
         }
       ],
-      "en_que_difieren": "Es un hecho que hubo quórum en Diputados y no en el Senado. Es interpretación si fue una derrota del Gobierno (algunos lo leen así) o una maniobra interna de los aliados; La Nación recoge la versión de que Bullrich se benefició, algo que atribuye a legisladores sin nombre. Atribuir la caída a los gobernadores (Sáenz, Jaldo, Llaryora) es lo que dicen fuentes del Congreso a Infobae."
+      "en_que_difieren": "Los hechos: hay miles de afectados, el Gobierno giró $19.500 millones y la oposición pidió $1,2 billones (el pedido es un proyecto de resolución y no obliga al Ejecutivo). La interpretación: para el oficialismo, la Nación coordina y acompaña; para la oposición, hay fondos disponibles sin repartir y recortes que debilitaron la prevención. Infobae marca que la AFE dice que Formosa no le da datos oficiales y el oficialismo formoseño cuestiona la falta de asistencia: cada lado cuenta su parte. No pude abrir la nota de La Nación ni coberturas de Clarín o TN."
     },
     {
       "seccion": "Política",
-      "titulo": "Milei, entre la Navidad y la campaña: 'la inflación se acerca a su final'",
-      "bajada": "Mensaje por redes, cadena nacional y entrevistas en tres días. El Presidente ya habla del 2027 como 'el año más importante de la historia'.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/el-mensaje-navideno-de-javier-milei-empezamos-el-7MWQSHX2BVENVLGDXCTEYJ7UBI.JPG?auth=e799fbc2253aeeb272a57da989a6f5a05591d3035c4cfca778d5dec31086c682&width=1200&height=800&quality=70&smart=true",
+      "titulo": "2027 ya empezó: el Gobierno arma el fixture electoral con los gobernadores",
+      "bajada": "Quién vota cuándo no es un detalle: separar o juntar fechas puede mover el resultado. La Casa Rosada negocia con los gobernadores como en la previa de un torneo.",
+      "imagen": "https://www.lanacion.com.ar/resizer/v2/javier-UOIB2MTISRA57BDA3YIKUJCCX4.jpg?auth=9c2e6982a9a29a0d908bc915173ffcea4930ca4ab278fc590e6683eb67e553fc&width=1200&height=800&quality=70&smart=true",
       "imagen_credito": "La Nación",
-      "relevancia": "En la tapa política de La Nación, Perfil, Infobae y Página/12 de hoy.",
-      "que_paso": "En un video de Navidad, Milei dijo: \"la inflación cae y se acerca a su inevitable final\" y que se registró la \"tasa más baja de homicidios desde que se tiene registro\" (sin dar estadísticas oficiales, aclara La Nación). Cerró con: \"Empezamos el año más importante de la historia de nuestro país\". Días antes, en cadena nacional, reconoció 18 meses \"difíciles\", culpó a la oposición en el Congreso y a la guerra en Medio Oriente, y dijo que tiene US$120.000 millones \"para hacerle frente a cualquier intento desestabilizador\".\n\nEn paralelo dio dos entrevistas, una con Pedro Rosemblat (canal Gelatina), que La Nación midió como el pico de menciones en redes de 2026.",
-      "para_entenderlo": "**Inflación** es cuánto suben los precios en general. Que 'caiga' no significa que los precios bajen: significa que suben más despacio. Es como la mesada: si te la suben menos de lo que sube el kiosco, igual comprás menos.\n\nUn año antes de una elección presidencial, todos los gobiernos mejoran el relato. Eso no es ni bueno ni malo: es lo que pasa en toda campaña. Lo útil es mirar qué dato respalda cada frase: la inflación del INDEC, los salarios, el empleo.",
+      "relevancia": "En portada de La Nación, Infobae, Ámbito y Página/12 (cuatro de los cinco diarios políticos que abrí).",
+      "que_paso": "Según La Nación, el Gobierno quiere acordar con gobernadores aliados un calendario favorable: intercalar elecciones provinciales con las de distritos opositores para sumar triunfos y diluir derrotas antes de la primera vuelta presidencial del **24 de octubre de 2027**. Ya hay fechas: Neuquén 14 de febrero, Chubut 21 de marzo, Misiones 4 de abril, Tucumán 9 de mayo, Salta 16 de mayo y Santa Fe 13 de junio (PASO el 18 de abril). Tras la suspensión de las PASO nacionales, el cierre de alianzas será el 5 de agosto. En Neuquén, LLA no presentará candidato a gobernador. Infobae suma que Milei hará una campaña \"selectiva\" y que el Gobierno prepara recorridas desde febrero. Ámbito cuenta seis provincias que ya se despegaron de Nación.",
+      "para_entenderlo": "Las **PASO** eran las primarias abiertas y obligatorias donde cada espacio definía candidatos; el Congreso las suspendió, así que ahora cada partido define adentro. **Desdoblar** es votar en otra fecha que la elección nacional. Para un gobernador sirve para que su elección sea sobre su provincia y no sobre Milei; para el Gobierno nacional, puede ser una chance de ganar \"de a poquito\". Una fuente de la mesa política lo resumió en La Nación: \"Queremos tener algunos empujoncitos\". Imaginate un campeonato en el que podés pedir en qué orden jugás los partidos: sería un lío, y eso es lo que se negocia. A tu familia le importa porque define con quién se alía cada fuerza y cuánta campaña vas a ver desde el verano.",
       "medios": [
         {
           "medio": "La Nación",
-          "linea": "Centroderecha, liberal",
-          "que_destaca": "Citas textuales del mensaje y que Milei no dio estadísticas oficiales sobre homicidios.",
-          "tono": "Informativo, chequeando",
-          "url": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/"
+          "linea": "Centroderecha, liberal-conservador",
+          "que_destaca": "El detalle de la estrategia oficial y de cada acuerdo provincial. Cita fuentes de la mesa política.",
+          "tono": "Analítico, con foco en la jugada del Gobierno",
+          "url": "https://www.lanacion.com.ar/politica/la-estrategia-oficialista-javier-milei-busca-acordar-con-gobernadores-aliados-un-calendario-nid27122026/"
         },
         {
-          "medio": "Infobae (opinión)",
+          "medio": "Infobae",
           "linea": "Masivo, de centro",
-          "que_destaca": "Argumenta que el Gobierno usa discurso y exposición mediática para compensar lo que la economía no da.",
-          "tono": "Crítico-analítico",
-          "url": "https://www.infobae.com/opinion/2026/12/26/milei-y-un-intento-de-fin-de-ano-para-compensar-con-discurso-lo-que-la-economia-no-da/"
+          "que_destaca": "El \"verano electoral\": recorridas, rol de Karina Milei y Santiago Caputo, distritos con chances.",
+          "tono": "Descriptivo y de color político",
+          "url": "https://www.infobae.com/politica/2026/12/27/el-verano-electoral-de-los-milei-como-se-prepara-el-gobierno-para-una-campana-que-empezara-en-febrero/"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo y al peronismo",
+          "que_destaca": "Titula que \"nadie quiere pagar los costos de la ruptura\" y que oficialismo y peronismo buscan llegar unidos a 2027, con una entrevista a la senadora Juliana Di Tullio (\"El peronismo va a llegar unido\"). Solo pude leer titular y bajada.",
+          "tono": "Centrado en la oposición y en la unidad del peronismo",
+          "url": "https://www.pagina12.com.ar/2026/12/27/nadie-quiere-pagar-los-costos-de-la-ruptura/"
+        },
+        {
+          "medio": "Ámbito",
+          "linea": "Economía y política, centro",
+          "que_destaca": "Seis provincias se despegaron de Nación y votarán en el primer semestre de 2027; el desafío de Milei de consolidar capital político y contener la interna.",
+          "tono": "Analítico, mirando el impacto económico",
+          "url": "https://www.ambito.com/elecciones-2027-seis-provincias-ya-se-despegaron-nacion-y-votaran-el-primer-semestre-n6359203"
+        }
+      ],
+      "en_que_difieren": "Los hechos: hay seis fechas provinciales confirmadas, las PASO nacionales están suspendidas y la primera vuelta es el 24 de octubre. La interpretación es qué significa: La Nación e Infobae lo leen como una estrategia oficial para acumular victorias; algunos integrantes del Gobierno, según La Nación, dicen que no hay estrategia y que los gobernadores deciden solos. Página/12 pone la lupa en la unidad de ambos espacios. Ninguna nota pudo confirmar fechas de las provincias grandes."
+    },
+    {
+      "seccion": "Economía",
+      "titulo": "La economía cierra 2026 en pausa: el EMAE de octubre quedó prácticamente plano",
+      "bajada": "El dólar y el riesgo país se portan bien, pero la actividad no arranca. Y el 9 de enero hay que pagar una cuenta grande.",
+      "imagen": "https://media.ambito.com/p/c0a0d8b86559c55f19c3ce5e2b6cf227/adjuntos/239/imagenes/043/566/0043566702/1200x675/smart/comercio-industria.jpg",
+      "imagen_credito": "Ámbito",
+      "relevancia": "Dato del INDEC y vencimiento de deuda: tema fijo en la sección economía de Ámbito, La Nación y Letra P.",
+      "que_paso": "El **EMAE** (Estimador Mensual de Actividad Económica, del INDEC) de octubre dio **-0,04% mensual** y **-1,84% interanual**, según el análisis de Ámbito: es el cuarto mes seguido de caída interanual. El PBI del tercer trimestre cayó 1,6% trimestral, lo que, junto con el segundo trimestre, cumple la convención de **recesión técnica**. Subieron minería (+11,5%) y hoteles y restaurantes (+8,4%); cayeron comercio (-5,6%) e industria (-2,6%). Mientras tanto, el jueves 24 el dólar mayorista cerró en $1.629, el blue en $1.705, el riesgo país en 792 puntos y las reservas en US$52.978 millones. El 9 de enero hay un pago a bonistas de unos US$4.200 a US$4.513 millones, según la fuente.",
+      "para_entenderlo": "**Recesión técnica** es cuando la economía cae dos trimestres seguidos: no es el fin del mundo, pero significa que hay menos laburo y menos ventas que antes. El **riesgo país** es lo que el mercado cobra de más para prestarle plata al Estado argentino: a menor número, mejor se percibe la capacidad de pago. Con 792 puntos, Argentina baja respecto de meses atrás, pero todavía paga caro. Es como un amigo al que le prestan plata, pero con intereses altos porque no confían del todo. Las **reservas** son los dólares del Banco Central, la alcancía para pagar deudas e importaciones. Para una familia, esto se siente en si hay changas, si el comercio de la esquina vende y si el aguinaldo rinde.",
+      "medios": [
+        {
+          "medio": "Ámbito",
+          "linea": "Economía y finanzas, centro",
+          "que_destaca": "El EMAE de octubre y la lectura de que la economía cierra el año \"con un freno\" y sin arrastre para 2027. También publica a economistas críticos del \"muro de dólares\".",
+          "tono": "Técnico y cauto",
+          "url": "https://www.ambito.com/economia/la-economia-despide-2026-un-freno-el-emae-octubre-deja-el-cierre-arrastre-n6359942"
+        },
+        {
+          "medio": "Los Andes",
+          "linea": "Diario regional de Mendoza, centro",
+          "que_destaca": "El cierre de Nochebuena: dólar, riesgo país, Merval y reservas.",
+          "tono": "Servicio, de números",
+          "url": "https://www.losandes.com.ar/economia/mercados-nochebuena-cuanto-cerro-el-dolar-que-paso-el-riesgo-pais-y-las-acciones-n6019165"
+        },
+        {
+          "medio": "Canal 26",
+          "linea": "Señal de noticias, tono informativo",
+          "que_destaca": "La ingeniería financiera de Caputo para el primer gran vencimiento del año electoral. Solo vi el titular en una búsqueda; no abrí la nota completa.",
+          "tono": "Expectante",
+          "url": "https://www.canal26.com/economia/2026/12/23/la-ingenieria-financiera-de-caputo-para-afrontar-el-primer-gran-vencimiento-de-deuda-del-ano-electoral/"
+        }
+      ],
+      "en_que_difieren": "Los hechos: las cifras del EMAE, el PBI y las cotizaciones. La interpretación: si el freno de octubre es un techo pasajero o el inicio de un ajuste más largo; el Gobierno sostiene que lo peor ya pasó, mientras que medios críticos del Gobierno como Página/12 titulan \"otra vez con el cuento de que lo peor ya pasó\". Los montos del vencimiento varían entre fuentes según qué bonos se incluyan."
+    },
+    {
+      "seccion": "Justicia / Política",
+      "titulo": "El jefe de la SIDE y los departamentos en Miami: qué reveló La Nación y qué no prueba",
+      "bajada": "Boletas de impuestos, sociedades en Florida y una pregunta: ¿por qué las pagó el titular de los servicios de inteligencia? La nota aclara lo que no demuestra.",
+      "imagen": "https://www.lanacion.com.ar/resizer/v2/el-jefe-de-la-side-pago-los-impuestos-de-dos-CYYVEURWW5BSXPYQXVZXJ4EXXM.jpg?auth=3b541760a4a95ad9e1ee3eb68f2473a7141f66a00766c6291c784cb324747001&width=1200&height=800&quality=70&smart=true",
+      "imagen_credito": "La Nación",
+      "relevancia": "Nota principal en la portada política de La Nación; el tema ya venía de la semana pasada. Solo La Nación publicó esta revelación entre los medios que revisé.",
+      "que_paso": "Según La Nación, Cristian Auguadra, jefe de la SIDE (Secretaría de Inteligencia del Estado) desde el 2 de diciembre de 2025, aparece en registros del condado de Miami-Dade como pagador de los impuestos inmobiliarios de dos departamentos valuados en más de **US$1,5 millones**, que figuran a nombre de sociedades de Florida (Goose Investment 2023 LLC y Dead Dog LLC). Pagó US$22.966 el 17 de abril de 2025, y otros US$6.602 el 1 de diciembre de 2025. Sus declaraciones juradas no registran propiedades en el exterior. La nota aclara que las boletas **no prueban que sea el dueño** ni explican el origen del dinero. Auguadra no respondió. El vocero Adrián Ravier dijo que \"sigue en su función\". Milei había dicho que si se detecta una irregularidad incompatible con el cargo, el funcionario \"se corta\".",
+      "para_entenderlo": "La **SIDE** es el organismo de espías del Estado; su jefe tiene acceso a información muy delicada, por eso su situación patrimonial importa más que la de otros funcionarios. Una **LLC** es un tipo de sociedad de Estados Unidos; ser dueño a través de una sociedad no siempre queda a la vista en una declaración jurada. Las **declaraciones juradas** son el listado de bienes que cada funcionario presenta a la Oficina Anticorrupción. Es como si en el grupo del curso alguien paga una cuenta que no es suya: puede haber una explicación, pero hay que darla. La palabra clave es \"no prueba\": hay un dato, no una condena.",
+      "medios": [
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal-conservador",
+          "que_destaca": "Los registros de Miami-Dade, los montos y las sociedades; aclara qué no demuestran. Recuerda notas anteriores sobre vínculos con la familia de Lázaro Báez, que Auguadra negó.",
+          "tono": "Investigativo, prudente",
+          "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-pago-los-impuestos-de-dos-departamentos-en-miami-valuados-en-mas-de-us15-millon-nid27122026/"
         },
         {
           "medio": "Página/12",
           "linea": "Cercano al kirchnerismo",
-          "que_destaca": "Titula \"Milei, otra vez con el cuento de que lo peor ya pasó\" (solo pude leer los titulares de la portada).",
-          "tono": "Muy crítico",
-          "url": "https://www.pagina12.com.ar/2026/12/26/milei-otra-vez-con-el-cuento-de-que-lo-peor-ya-paso/"
+          "que_destaca": "No abrí una nota propia sobre Miami. En su portada destaca la discusión judicial por el decreto que amplió los poderes de la SIDE, a un año de su dictado (solo vi el titular).",
+          "tono": "Crítico del Gobierno",
+          "url": "https://www.pagina12.com.ar/2026/12/26/a-un-ano-del-dnu-que-le-dio-mas-poder-a-la-side-se-reabre-la-discusion-judicial/"
         },
         {
-          "medio": "Letra P",
-          "linea": "Política, tono crítico, no oficialista",
-          "que_destaca": "Marca el cambio de tono: reconoció que los salarios perdieron frente a la inflación.",
-          "tono": "Analítico",
-          "url": "https://www.letrap.com.ar/letrae/economia-finanzas/la-pobreza-aumento-cinco-puntos-2026-segun-estimaciones-que-anticipan-al-indec-n5429246"
+          "medio": "iProfesional",
+          "linea": "Economía y negocios, centro",
+          "que_destaca": "Titula que una \"guerra interna feroz sacude al Gobierno\" y crecen las dudas por los vínculos polémicos de la SIDE (titular visto en búsqueda).",
+          "tono": "De conflicto interno",
+          "url": "https://www.iprofesional.com/politica/472833-side-guerra-interna-feroz-sacude-gobierno-crecen-dudas-vinculos-polemicos"
         }
       ],
-      "en_que_difieren": "Los hechos: lo que dijo Milei, textual. Interpretación: si la inflación 'cae' es un logro o una foto parcial, y si el discurso busca contrapesar una economía floja (Infobae opinión) o simplemente comunicar logros (la lectura oficialista). El dato de homicidios no tiene respaldo estadístico publicado en la nota."
+      "en_que_difieren": "Los hechos: las boletas de impuestos y el nombre de las sociedades. La interpretación: si hay algo irregular o no. La Nación es explícita en que no hay prueba de propiedad; el Gobierno lo ratifica en el cargo. Lo que no pude confirmar: la identidad de los dueños reales de las sociedades ni una respuesta oficial puntual sobre estos departamentos."
     },
     {
-      "seccion": "Economía",
-      "titulo": "Caputo arma el rompecabezas para pagar US$4.513 millones el 9 de enero",
-      "bajada": "Swap con China, un crédito de la CAF y ayuda de Estados Unidos. El Gobierno dice que el pago está asegurado; los analistas, que hay muchos parches.",
-      "imagen": "https://media.letrap.com.ar/p/93d511fb793645e2f6d4bf11cd1c7ee6/adjuntos/384/imagenes/100/199/0100199908/1200x630/smart/toto-caputo-dolar.png",
+      "seccion": "Política",
+      "titulo": "Milei, Rosemblat y $LIBRA: la entrevista que sigue dando que hablar",
+      "bajada": "Más de 700 mil personas en vivo y una frase que reabre el caso: \"Me comprometí a hacer un posteo y lo hice\".",
+      "imagen": "https://media.letrap.com.ar/p/ca869cfe9e28e9e0df8e02b72d3d5ecd/adjuntos/349/imagenes/100/206/0100206748/1200x630/smart/captura-televisiva-javier-milei.png",
       "imagen_credito": "Letra P",
-      "relevancia": "Foco del tema económico en Letra P; se suma al dato de mercado de Ámbito.",
-      "que_paso": "El ministro de Economía, Luis 'Toto' Caputo, confirmó la activación parcial del **swap** con China, un crédito de liquidez de **US$250 millones** de la CAF (desembolso previsto el 28/12) y mantiene la posibilidad de una recompra de deuda. Con eso busca pagar el 9 de enero US$4.513 millones de capital e intereses de bonos. Letra P cita a PPI: al 16/12 el Tesoro tenía US$822 millones en el BCRA; con unos US$900 millones del FMI y US$340 millones de la privatización de AySA llegarían a US$2.060 millones, y el resto lo compraría el Tesoro al BCRA (unos US$1.800 millones). Caputo insiste: \"el financiamiento está asegurado\".",
-      "para_entenderlo": "Un país es como una familia con deudas: cuando vence una cuota grande, necesita plata en dólares. Los **bonos** son los pagarés que el Estado vendió a inversores. Si el Estado no consigue prestado en el mercado (por eso 'sin acceso al mercado'), junta dólares de otras fuentes. El **riesgo país** mide cuánto más caro le prestan a la Argentina respecto de EE.UU.: hoy ronda 790 puntos, o sea 7,9 puntos porcentuales extra de interés. Un **swap** es un préstamo cruzado de monedas entre bancos centrales; este es con China.\n\nPor qué importa: si se paga sin sobresaltos, el dólar y la confianza se mantienen calmos; si no, golpea a precios y créditos.",
+      "relevancia": "Entrevista del 23/12 que sigue en portadas y en análisis el fin de semana largo: La Nación, Página/12, Letra P, iProfesional.",
+      "que_paso": "El 23 de diciembre, el presidente Javier Milei dio una entrevista de más de dos horas a Pedro Rosemblat, conductor del streaming Gelatina, un periodista identificado con el peronismo. Sobre la criptomoneda **$LIBRA** dijo: \"No cobré por el tuit de $LIBRA, estamos sobreseídos porque estamos limpios\". Admitió que el tuit fue un error y que \"me comprometí a hacer un posteo y lo hice\". Ante la pregunta por cómo recibió el código, dijo \"no me acuerdo bien cómo fue todo\". La entrevista terminó tras un cruce por Lali Espósito, pareja de Rosemblat. Según Letra P, superó los 700 mil espectadores en vivo. Página/12 anticipa nuevos planteos judiciales.",
+      "para_entenderlo": "**$LIBRA** fue una criptomoneda que Milei promocionó en febrero de 2025 en X y que se desplomó, dejando perdedores y una causa judicial. Una **criptomoneda** es dinero digital sin respaldo de un Estado, que puede subir y bajar muy rápido. **Sobreseer** es cerrar una causa porque el juez entiende que no hay delito o no hay pruebas; no es lo mismo que probar que nunca pasó nada. Milei dice que lo hace \"estar limpio\"; sus críticos dicen que sus propias frases abren dudas sobre cómo se hizo la investigación. Es una entrevista que parece un debate de grupo de WhatsApp: cada lado se queda con la frase que le conviene.",
       "medios": [
         {
           "medio": "Letra P",
-          "linea": "Política y economía, tono crítico del Gobierno",
-          "que_destaca": "Titula que Caputo 'emparchó' el programa financiero; marca que sigue 'neblinoso' el horizonte sin mercado.",
-          "tono": "Escéptico",
-          "url": "https://www.letrap.com.ar/letrae/economia-finanzas/deuda-2027-toto-caputo-emparcho-el-programa-financiero-ayuda-china-pero-no-despejo-las-dudas-n5429179"
+          "linea": "Medio político, mirada crítica del Gobierno",
+          "que_destaca": "Dice que el entrevistador \"ganó\" varios intercambios y que Milei dejó \"caídas\" (Malvinas, Thatcher, $LIBRA). Fuerte carga de opinión.",
+          "tono": "Analítico y crítico",
+          "url": "https://www.letrap.com.ar/politica/gano-javier-milei-pero-rosemblat-acerto-un-par-manos-la-confesion-libra-y-otras-caidas-del-presidente-n5429250"
         },
         {
-          "medio": "Ámbito",
-          "linea": "Economía y finanzas, mercado",
-          "que_destaca": "Cotizaciones del día: mayorista $1.629, CCL con brecha de 7,9%.",
-          "tono": "Técnico",
-          "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-26-diciembre-n6359790"
-        }
-      ],
-      "en_que_difieren": "Es un hecho el cronograma de pagos y los fondos anunciados. Es interpretación si son 'parches' (Letra P, citando analistas) o una estrategia sólida (Caputo: 'el financiamiento está asegurado'). Solo pude abrir Letra P y Ámbito para este tema; el resto lo vi en titulares."
-    },
-    {
-      "seccion": "Economía",
-      "titulo": "Pobreza: estimaciones privadas dicen que subió a 33,1% en 2026",
-      "bajada": "Mientras el Gobierno dice que lo peor pasó, cálculos privados que anticipan el INDEC muestran más pobreza que hace un año.",
-      "imagen": "https://media.letrap.com.ar/p/bcfeee6d8b64858e14d2bc44ebf5a782/adjuntos/349/imagenes/100/139/0100139735/1200x630/smart/pobreza-7jpg.jpg",
-      "imagen_credito": "Letra P",
-      "relevancia": "Nota principal de economía social en Letra P; coincide con el cambio de tono presidencial.",
-      "que_paso": "Según el nowcast del economista Martín González-Rozada, la pobreza fue 33,1% en junio-noviembre de 2026 contra 28,5% en el mismo período de 2025: unos 9,8 millones de personas en hogares urbanos pobres. La indigencia habría subido de 6,2% a 7,3%. El INDEC midió 32,3% en el primer semestre de 2026, y Leo Tornarolli (Cedlas-UNLP) estima 32,0% en el tercer trimestre. Son estimaciones privadas, no el dato oficial.",
-      "para_entenderlo": "La **pobreza** se mide viendo cuántas personas no llegan a comprar una **canasta básica** (comida y servicios). Un **nowcast** es una estimación del presente con datos parciales, como adivinar tu nota antes de que salga el boletín. El INDEC publica el dato oficial cada seis meses.\n\nImporta en la mesa porque el Gobierno suele comparar contra 2023, y los críticos contra el año pasado. Las dos comparaciones pueden ser ciertas a la vez.",
-      "medios": [
-        {
-          "medio": "Letra P",
-          "linea": "Crítico del Gobierno",
-          "que_destaca": "Contrasta el nuevo tono de Milei con el discurso anterior de baja sostenida de la pobreza.",
-          "tono": "Crítico",
-          "url": "https://www.letrap.com.ar/letrae/economia-finanzas/la-pobreza-aumento-cinco-puntos-2026-segun-estimaciones-que-anticipan-al-indec-n5429246"
-        },
-        {
-          "medio": "Ámbito",
-          "linea": "Economía y mercado",
-          "que_destaca": "Las ventas navideñas pyme (CAME) subieron apenas 0,1% real frente a 2025.",
-          "tono": "Descriptivo",
-          "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685"
-        },
-        {
-          "medio": "Infobae (entrevista)",
-          "linea": "Masivo, de centro",
-          "que_destaca": "Jorge Sola (CGT) cree que 2027 será de mayor conflictividad social.",
-          "tono": "Entrevista",
-          "url": "https://www.infobae.com/politica/2026/12/26/jorge-sola-co-secretario-de-la-cgt-debemos-revisar-muchas-cosas-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/"
-        }
-      ],
-      "en_que_difieren": "Hechos: el último dato oficial (32,3% en el primer semestre) y que las cifras nuevas son estimaciones. Interpretación: cuánto del aumento se debe a las políticas o a factores externos, algo que cada lado explica distinto. No encontré hoy una nota del Gobierno respondiendo a estas estimaciones."
-    },
-    {
-      "seccion": "Justicia",
-      "titulo": "Un juez federal frenó una medida de Caputo sobre las tasas en las facturas",
-      "bajada": "El Gobierno prohibió que las boletas de servicios cobren tasas municipales. Un juez dijo que eso no lo decide la Nación.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/luis-caputo-firmo-una-resolucion-que-impide-el-K6JBKH7ODZCHTA3XGOTKIXNMXI.jpg?auth=e7a6eb55b8d9334c57e47b7d86043f25cafa77db4009cf3125e49c89f993a7d1&width=1200&height=800&quality=70&smart=true",
-      "imagen_credito": "La Nación",
-      "relevancia": "En La Nación y Perfil (política) del 25-26/12.",
-      "que_paso": "El juez federal subrogante Miguel Vaca Narvaja declaró inconstitucional la resolución 267/2024 de la Secretaría de Industria y Comercio, que obliga a que las facturas de servicios públicos incluyan solo el bien o servicio contratado. Lo resolvió en el caso de la Cooperativa de Servicios Públicos de Morteros (Córdoba), con más de 10.000 usuarios. Argumentó que la Nación no puede decirle a una distribuidora de jurisdicción provincial cómo facturar. El fallo vale solo para esa cooperativa y se puede apelar. La Corte Suprema estudia dos expedientes similares (Río Grande y José C. Paz).",
-      "para_entenderlo": "Una **tasa municipal** es lo que cobra el municipio por servicios como alumbrado o limpieza, y muchas veces viene en la factura de luz. El Gobierno nacional dice que eso es 'ensuciar' la boleta; los municipios dicen que es una forma de cobrar lo que les corresponde. La discusión de fondo es de **federalismo**: ¿quién manda, Nación o provincia? Es como discutir si el reglamento del colegio lo define el director o cada curso.",
-      "medios": [
-        {
-          "medio": "La Nación",
-          "linea": "Centroderecha, liberal",
-          "que_destaca": "El fallo como 'nuevo revés' para Caputo; detalla que la Cámara Federal de San Martín ya declaró inconstitucional la norma.",
-          "tono": "Informativo",
-          "url": "https://www.lanacion.com.ar/politica/un-juez-federal-declaro-inconstitucional-una-decision-del-gobierno-que-impide-cobrar-tasas-en-las-nid25122026/"
-        },
-        {
-          "medio": "Perfil",
-          "linea": "Centro",
-          "que_destaca": "Titula 'Revés para Luis Caputo' y menciona que la Justicia declaró inconstitucional la norma.",
-          "tono": "Informativo",
-          "url": "https://www.perfil.com/noticias/politica/la-justicia-declaro-inconstitucional-la-norma-que-impide-cobrar-tasas-municipales-en-facturas-de-servicios-aNACL2K9qT7h"
-        }
-      ],
-      "en_que_difieren": "El hecho: un juez dijo que la norma es inconstitucional para un caso puntual. No se puede generalizar: otros tribunales están divididos."
-    },
-    {
-      "seccion": "Mundo / Argentina",
-      "titulo": "Escudo de las Américas: Trump invita y casi nadie confirma",
-      "bajada": "Solo tres de 14 presidentes confirmaron la cena en Mar-a-Lago del martes. Milei todavía no dijo si va.",
-      "imagen": "https://media.perfil.com/prod/images/hero/54e05a16ac25-escudo-de-las-americas-2331185.webp",
-      "imagen_credito": "Perfil",
-      "relevancia": "En Perfil y Ámbito; relevante por la alianza de Argentina con EE.UU. y China expectante (La Nación).",
-      "que_paso": "Donald Trump convocó para el martes 29 de diciembre (18 h de Florida, 20 h de Argentina) a los mandatarios del Escudo de las Américas, una alianza contra el narcotráfico y el crimen organizado. Perfil dice que se creó en marzo de 2026; Ámbito, que su lanzamiento oficial fue en agosto. Confirmaron Mulino (Panamá), Abinader (República Dominicana) y Asfura (Honduras); Costa Rica, Paraguay, Ecuador, Perú y Colombia enviarán emisarios. Según Ámbito, Milei no confirmó y podría ir el canciller Quirno.",
-      "para_entenderlo": "Argentina se alineó con Estados Unidos en política exterior y comercial (el ARTI es parte de eso). Es importante porque afecta qué podemos exportar (como la carne) y la relación con China, que según La Nación espera un 'gesto' del Gobierno. Que los presidentes no vayan es como invitar a todo el curso a tu cumpleaños y que lleguen tres.",
-      "medios": [
-        {
-          "medio": "Perfil",
-          "linea": "Centro",
-          "que_destaca": "Fecha, hora y lista de países invitados.",
-          "tono": "Informativo",
-          "url": "https://www.perfil.com/noticias/politica/escudo-de-las-americas-solo-tres-de-los-14-presidentes-invitados-confirmaron-su-presencia-en-la-cumbre-de-trump-auggc8c9y26p"
-        },
-        {
-          "medio": "Ámbito",
-          "linea": "Economía y mercado",
-          "que_destaca": "Habla de 'desplante' y 'resultados exiguos' del Escudo; apunta que Milei no logra una foto a solas con Trump desde septiembre de 2025.",
-          "tono": "Crítico",
-          "url": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772"
+          "medio": "iProfesional",
+          "linea": "Economía y negocios, centro",
+          "que_destaca": "Las citas de Milei de manera textual: \"fue un error el tuit, pero no recibí plata\", \"estafar no estafaron a nadie\", y su defensa del sobreseimiento.",
+          "tono": "Informativo, con foco en las citas",
+          "url": "https://www.iprofesional.com/politica/473224-milei-sobre-el-caso-libra-fue-un-error-el-tuit-pero-no-recibi-plata-por-hacerlo"
         },
         {
           "medio": "Página/12",
           "linea": "Cercano al kirchnerismo",
-          "que_destaca": "Titula una columna 'El acuerdo con Estados Unidos y el riesgo de la sumisión' (solo titular).",
-          "tono": "Muy crítico",
-          "url": "https://www.pagina12.com.ar/2026/12/24/quirno-en-la-mira-chile-presento-otra-protesta-diplomatica-por-la-frontera/"
+          "que_destaca": "Habla de \"sincericidio\" de Milei y de una \"lluvia de planteos judiciales\". Solo pude leer titular y bajada.",
+          "tono": "Crítico",
+          "url": "https://www.pagina12.com.ar/2026/12/26/libra-la-lluvia-de-planteos-judiciales-que-se-viene-tras-el-sincericidio-de-milei-con-rosemblat/"
+        },
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal-conservador",
+          "que_destaca": "Titula que Milei, \"envalentonado tras el duelo con Rosemblat\", busca rivalizar con la oposición y promueve un debate entre Agustín Laje y una panelista K (solo titular).",
+          "tono": "Lectura política del efecto de la entrevista",
+          "url": "https://www.lanacion.com.ar/politica/envalentonado-tras-el-duelo-con-rosemblat-milei-busca-rivalizar-con-la-oposicion-y-promueve-un-nid26122026/"
         }
       ],
-      "en_que_difieren": "Hechos: invitados, confirmados y ausentes. Interpretación: si la baja asistencia es un fracaso de Trump o algo normal en fin de año, y si la alianza beneficia o subordina a la Argentina. Hay discrepancia entre medios sobre cuándo se lanzó el Escudo."
+      "en_que_difieren": "Los hechos: la entrevista, las frases citadas y que la causa fue sobreseída. La interpretación: Letra P y Página/12 dicen que fue un \"sincericidio\" que reabre el caso; La Nación lo ve como un impulso político para Milei. Nadie probó que cobrara dinero; tampoco la entrevista cambia por sí misma el sobreseimiento. Lo de los planteos judiciales futuros es una anticipación de Página/12 que no pude confirmar."
+    },
+    {
+      "seccion": "Congreso",
+      "titulo": "Balance legislativo 2026: un Senado ágil, pero con derrotas y la cuenta pendiente del acuerdo con EE.UU.",
+      "bajada": "Dos medios miran el mismo año y ven dos películas distintas: récord de pliegos y reformas del lado oficialista; más DNU que leyes del lado crítico.",
+      "imagen": "https://www.infobae.com/resizer/v2/LISYRPV4MVBOXNE4G5NXULSG5E.JPG?auth=b7f9dd40f92e436f5c5b1ce88c33e181bb517f5f4f85d41b69887ef5e6fc9d46&smart=true&width=1200&height=630&quality=85",
+      "imagen_credito": "Infobae",
+      "relevancia": "Balances de fin de año en Infobae y Página/12 el mismo día.",
+      "que_paso": "Infobae: el Senado aprobó **608 pliegos** en el período ordinario, incluidos **153 de jueces**, un récord desde que funciona el Consejo de la Magistratura. En extraordinarias salieron la reforma laboral, la ley de glaciares, el régimen penal juvenil, el presupuesto universitario y el Súper RIGI; también la suspensión de las PASO, Ficha Limpia y la ley de zonas frías. Hubo derrotas, como el capítulo de venta de tierras a extranjeros, y la última sesión, donde se buscaba aprobar el acuerdo comercial con Estados Unidos, cayó por falta de quórum. Página/12 cuenta **124 DNU y 104 leyes** y titula \"Un año casi sin leyes que beneficien a las mayorías\".",
+      "para_entenderlo": "Un **pliego** es la propuesta del Presidente para nombrar a un juez o un diplomático, que el Senado tiene que aprobar. El **quórum** es la cantidad mínima de senadores presentes para poder sesionar: si no llegan, la sesión se cae, como un picadito que no arranca porque falta uno. El **RIGI** es un régimen que da beneficios a grandes inversiones. Un **DNU** ya lo conocés: un decreto que el Presidente firma sin esperar al Congreso. Que el Ejecutivo use más DNU o más leyes es un debate sobre cómo se gobierna, no un dato que se pueda decir sin interpretar.",
+      "medios": [
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro",
+          "que_destaca": "Cifras de pliegos, lista de leyes aprobadas y derrotas del oficialismo. Menciona que meses de la agenda se frenaron por el caso de Manuel Adorni.",
+          "tono": "Balance equilibrado y detallado",
+          "url": "https://www.infobae.com/politica/2026/12/27/el-senado-en-2026-agilidad-en-extraordinarias-meses-frenados-por-adorni-y-el-record-en-pliegos-judiciales/"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo",
+          "que_destaca": "Cuenta 124 DNU contra 104 leyes y habla de \"látigo y billetera\" para conseguir votos. Solo vi el copete.",
+          "tono": "Crítico del Gobierno",
+          "url": "https://www.pagina12.com.ar/2026/12/27/un-ano-casi-sin-leyes-que-beneficien-a-las-mayorias-2/"
+        }
+      ],
+      "en_que_difieren": "Los hechos: pliegos, leyes aprobadas y cantidad de DNU. Interpretación: Infobae destaca agilidad legislativa y negociación; Página/12 critica el método y el contenido de las leyes. No pude verificar de forma independiente el recuento de 124 DNU y 104 leyes."
     }
   ],
   "breves": [
     {
-      "texto": "Santa Cruz vetó las PASO locales (por $6.000 millones de costo) y Mendoza las suspendió para 2027; ya son nueve las provincias sin primarias abiertas locales.",
-      "medio": "Perfil",
-      "url": "https://www.perfil.com/noticias/politica/santa-cruz-veto-las-paso-y-mendoza-las-suspendio-que-provincias-votan-con-primarias-en-2027-aAySA9H8wj36"
-    },
-    {
-      "texto": "Nación giró $19.500 millones en ATN a cinco provincias con inundaciones; Formosa recibió por primera vez con este Gobierno.",
-      "medio": "Perfil",
-      "url": "https://www.perfil.com/noticias/politica/formosa-rompio-el-cero-con-milei-recibio-atn-por-primera-vez-en-un-reparto-de-19.500-millones-aRuK36Q3Pcfa"
-    },
-    {
-      "texto": "Chile presentó otra protesta diplomática por operativos argentinos en los Hielos Continentales; un senador chileno lo llamó 'una provocación'.",
-      "medio": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/24/quirno-en-la-mira-chile-presento-otra-protesta-diplomatica-por-la-frontera/"
-    },
-    {
-      "texto": "Las ventas navideñas de comercios pyme subieron solo 0,1% real frente al año pasado, según CAME.",
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685"
-    },
-    {
-      "texto": "Jorge Sola (CGT): 'quizás un paro de 24 horas hoy no sea la herramienta más eficaz'; cree que 2027 será de más conflictividad.",
+      "texto": "Roberto Fernández fue reelegido en la UTA (gremio de colectiveros) con el 53% de los votos, 15 puntos menos que en 2022. La izquierda sindical denunció fraude; el oficialismo del gremio dijo que fue \"muy limpia\".",
       "medio": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/26/jorge-sola-co-secretario-de-la-cgt-debemos-revisar-muchas-cosas-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/"
+      "url": "https://www.infobae.com/politica/2026/12/27/elecciones-en-la-uta-roberto-fernandez-conservo-el-poder-en-el-sindicato-de-colectiveros-pero-perdio-apoyo/"
     },
     {
-      "texto": "Caso $LIBRA: se anticipa una lluvia de planteos judiciales tras lo que dijo Milei con Rosemblat (solo pude leer el titular).",
-      "medio": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/26/libra-la-lluvia-de-planteos-judiciales-que-se-viene-tras-el-sincericidio-de-milei-con-rosemblat/"
+      "texto": "Un camión con 24.000 kilos de salmón volcó en Neuquén; vecinos lo saquearon y ahora venden el pescado por redes.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/27/volco-un-camion-con-24000-kilos-de-salmon-en-neuquen-los-vecinos-lo-saquearon-y-ahora-venden-el-pescado-por-redes-sociales/"
+    },
+    {
+      "texto": "Denunciaron en la Justicia argentina a Nicolás Maduro y Delcy Rodríguez por la detención de Germán Giuliani en Venezuela (según el titular).",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/"
+    },
+    {
+      "texto": "La Corte Suprema se prepara para resolver el planteo contra la reelección de Osvaldo Jaldo (Tucumán) y lo diferencia del caso de Gildo Insfrán (según el titular).",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/tras-el-freno-a-insfran-la-corte-se-prepara-para-resolver-el-planteo-contra-la-reeleccion-de-jaldo-y-nid26122026/"
+    },
+    {
+      "texto": "Un juez federal declaró inconstitucional una decisión del Gobierno que impide cobrar tasas municipales en las boletas de luz (según el titular).",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/un-juez-federal-declaro-inconstitucional-una-decision-del-gobierno-que-impide-cobrar-tasas-en-las-nid25122026/"
+    },
+    {
+      "texto": "Un artículo de Ámbito repasa los concursos y quiebras que marcaron la economía en 2026.",
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/negocios/empresas-al-limite-los-concursos-y-las-quiebras-que-marcaron-la-economia-argentina-2026-n6358128"
+    },
+    {
+      "texto": "Cómo hizo Luis Caputo para ser el ministro de Economía que más duró en 20 años (según el titular).",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/"
     }
   ],
   "diccionario": [
     {
-      "termino": "Quórum",
-      "explicacion": "La cantidad mínima de legisladores presentes para poder sesionar. Sin eso, el Congreso es un grupo de WhatsApp sin respuestas."
-    },
-    {
-      "termino": "Veto",
-      "explicacion": "Cuando el Presidente rechaza una ley aprobada por el Congreso. En 2026, según Infobae, Milei no vetó ninguna."
-    },
-    {
       "termino": "ATN",
-      "explicacion": "Aportes del Tesoro Nacional: plata que Nación les gira a las provincias para emergencias. Se critica que se usen como moneda de rosca, y el Gobierno dice que responden a necesidades."
+      "explicacion": "Aportes del Tesoro Nacional: plata que la Nación puede mandar a las provincias en emergencias. Sin regla fija, así que se negocia como la mesada: depende de quién pida y cuándo."
     },
     {
-      "termino": "Swap",
-      "explicacion": "Un préstamo entre bancos centrales: cada uno presta su moneda al otro. El de China ayuda a las reservas."
+      "termino": "Desdoblar",
+      "explicacion": "Votar en una fecha distinta a la de la elección nacional. Sirve para que la gente vote por temas de su provincia y no por lo que pasa en la Casa Rosada."
     },
     {
-      "termino": "PASO",
-      "explicacion": "Primarias abiertas donde cada partido define sus candidatos. Como la votación de quién va al arco antes del partido, pero a escala nacional. Se suspendieron para 2027."
+      "termino": "Recesión técnica",
+      "explicacion": "Dos trimestres seguidos de caída del PBI. Suena a diagnóstico médico, pero solo dice que la economía vendió menos que antes."
     },
     {
-      "termino": "Nowcast",
-      "explicacion": "Una estimación del presente con datos parciales: como saber tu promedio antes de que cierre el trimestre."
+      "termino": "Sobreseimiento",
+      "explicacion": "Cuando un juez cierra una causa porque no ve delito o pruebas. No es una medalla ni una condena: es el árbitro diciendo que no hay penal."
+    },
+    {
+      "termino": "Quórum",
+      "explicacion": "Número mínimo de legisladores presentes para sesionar. Si faltan, la sesión se cae, como un partido que no arranca por falta de jugadores."
+    },
+    {
+      "termino": "Pliego judicial",
+      "explicacion": "La propuesta del Presidente para nombrar a un juez, que el Senado debe aprobar. Es la lista de convocados que el técnico necesita que la cancha acepte."
     }
   ],
   "para_la_mesa": [
     {
-      "tema": "¿Fue una derrota para el Gobierno que se cayera la sesión del acuerdo con EE.UU.?",
-      "dato": "En el mismo día Diputados aprobó el Presupuesto 2027 y el Súper RIGI; en el Senado faltó quórum para el ARTI (Infobae, La Nación).",
-      "posturas": "El oficialismo dice que el acuerdo 'no estaba maduro' y que se retoma en febrero. La oposición, y también aliados, dicen que el Gobierno apuró un tema sin consenso."
+      "tema": "¿La Nación está haciendo lo suficiente por los inundados?",
+      "dato": "Según Infobae, la AFE contabiliza 18.141 personas afectadas en seis provincias; la Nación giró $19.500 millones a cinco provincias el 22 de diciembre y el bloque de Unión por la Patria pide $1,2 billones en ATN, sobre un saldo no distribuido de $2,39 billones al cierre de octubre.",
+      "posturas": "El oficialismo dice que hay coordinación, un plan federal (ENOS 2026/2027) y asistencia en el territorio. La oposición y algunos gobernadores dicen que hay fondos sin repartir y que se recortaron áreas de prevención, como las del INA. Lo que sí se puede decir sin discutir es que la emergencia es real."
     },
     {
-      "tema": "¿La economía mejoró o empeoró este año?",
-      "dato": "Pobreza estimada en 33,1% (privada, no oficial); último dato INDEC 32,3% en el primer semestre. Ventas navideñas pyme +0,1% real.",
-      "posturas": "El Gobierno enfatiza la baja de inflación y que lo peor pasó; críticos señalan salarios y consumo planchados."
+      "tema": "¿Que las provincias voten antes le hace bien o mal al país?",
+      "dato": "Hay seis fechas provinciales fijadas entre el 14 de febrero y el 13 de junio de 2027, y la primera vuelta presidencial es el 24 de octubre. Las PASO nacionales están suspendidas.",
+      "posturas": "Quienes lo defienden dicen que cada provincia decide sobre sus temas y no se mezcla con la política nacional. Quienes lo critican dicen que son maniobras para elegir el momento más favorable. Los dos lados lo usan: gobernadores aliados y opositores."
     },
     {
-      "tema": "¿Conviene alinearse con Estados Unidos?",
-      "dato": "El cupo de carne a EE.UU. pasó de 20.000 a 100.000 toneladas este año (La Nación); China espera un 'gesto'.",
-      "posturas": "A favor: acceso a mercados e inversiones. En contra: preocupación por dependencia y relación con China, que sigue siendo socio comercial."
+      "tema": "¿La economía está mejor o peor que hace un año?",
+      "dato": "El EMAE de octubre quedó 2,38% por debajo de diciembre de 2025 (según el análisis de Ámbito) y el riesgo país bajó cerca de 20% en diciembre, hasta 792 puntos.",
+      "posturas": "Quienes defienden el rumbo señalan la baja del riesgo país y la estabilidad del dólar. Quienes lo critican señalan la caída de industria y comercio. Los dos tienen datos reales: la economía se ordenó en lo financiero, pero la actividad no crece."
     }
   ],
   "fuentes": [
     {
       "medio": "Infobae",
-      "titulo": "El nuevo poder de los negociadores del Gobierno en el Congreso",
-      "url": "https://www.infobae.com/politica/2026/12/26/el-nuevo-poder-de-los-negociadores-del-gobierno-en-el-congreso-y-la-advertencia-sobre-un-2027-con-paralisis/"
+      "titulo": "Karina Milei viajará a las zonas inundadas por El Niño junto a varios ministros",
+      "url": "https://www.infobae.com/politica/2026/12/27/karina-milei-viajara-a-las-zonas-inundadas-por-el-fenomeno-el-nino-junto-a-varios-ministros/"
     },
     {
       "medio": "Infobae",
-      "titulo": "Congreso 2026: balance legislativo",
-      "url": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/"
+      "titulo": "Conflicto político por El Niño: la oposición reclama fondos",
+      "url": "https://www.infobae.com/politica/2026/12/26/se-abre-un-conflicto-politico-por-el-nino-la-oposicion-reclama-fondos-millonarios-y-el-gobierno-monitorea-la-situacion-en-las-provincias/"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Karina Milei y Santilli viajan al Litoral",
+      "url": "https://www.ambito.com/politica/karina-milei-y-diego-santilli-viajan-al-litoral-evaluar-las-consecuencias-el-nino-n6359930"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Milei busca acordar con gobernadores aliados un calendario electoral favorable",
+      "url": "https://www.lanacion.com.ar/politica/la-estrategia-oficialista-javier-milei-busca-acordar-con-gobernadores-aliados-un-calendario-nid27122026/"
     },
     {
       "medio": "Infobae",
-      "titulo": "Opinión: Milei y un intento de fin de año",
-      "url": "https://www.infobae.com/opinion/2026/12/26/milei-y-un-intento-de-fin-de-ano-para-compensar-con-discurso-lo-que-la-economia-no-da/"
+      "titulo": "El verano electoral de los Milei",
+      "url": "https://www.infobae.com/politica/2026/12/27/el-verano-electoral-de-los-milei-como-se-prepara-el-gobierno-para-una-campana-que-empezara-en-febrero/"
     },
     {
-      "medio": "Infobae",
-      "titulo": "Entrevista a Jorge Sola (CGT)",
-      "url": "https://www.infobae.com/politica/2026/12/26/jorge-sola-co-secretario-de-la-cgt-debemos-revisar-muchas-cosas-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/"
-    },
-    {
-      "medio": "La Nación",
-      "titulo": "El curioso juego del jefe de bloque de la UCR",
-      "url": "https://www.lanacion.com.ar/politica/el-curioso-juego-del-jefe-de-bloque-de-la-ucr-en-la-frustrada-sesion-por-el-acuerdo-con-eeuu-nid24122026/"
+      "medio": "Página/12",
+      "titulo": "Nadie quiere pagar los costos de la ruptura",
+      "url": "https://www.pagina12.com.ar/2026/12/27/nadie-quiere-pagar-los-costos-de-la-ruptura/"
     },
     {
       "medio": "La Nación",
-      "titulo": "Mensaje de Navidad de Milei",
-      "url": "https://www.lanacion.com.ar/politica/milei-aseguro-que-la-inflacion-se-acerca-a-su-inevitable-final-y-pidio-reafirmar-el-rumbo-en-2027-nid25122026/"
+      "titulo": "El jefe de la SIDE pagó los impuestos de dos departamentos en Miami",
+      "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-pago-los-impuestos-de-dos-departamentos-en-miami-valuados-en-mas-de-us15-millon-nid27122026/"
     },
     {
-      "medio": "La Nación",
-      "titulo": "Juez declara inconstitucional medida sobre tasas en facturas",
-      "url": "https://www.lanacion.com.ar/politica/un-juez-federal-declaro-inconstitucional-una-decision-del-gobierno-que-impide-cobrar-tasas-en-las-nid25122026/"
+      "medio": "Ámbito",
+      "titulo": "La economía despide 2026 con un freno: el EMAE de octubre",
+      "url": "https://www.ambito.com/economia/la-economia-despide-2026-un-freno-el-emae-octubre-deja-el-cierre-arrastre-n6359942"
+    },
+    {
+      "medio": "Los Andes",
+      "titulo": "Mercados en Nochebuena: cuánto cerró el dólar y qué pasó con el riesgo país",
+      "url": "https://www.losandes.com.ar/economia/mercados-nochebuena-cuanto-cerro-el-dolar-que-paso-el-riesgo-pais-y-las-acciones-n6019165"
     },
     {
       "medio": "Letra P",
-      "titulo": "Caputo emparchó el programa financiero",
-      "url": "https://www.letrap.com.ar/letrae/economia-finanzas/deuda-2027-toto-caputo-emparcho-el-programa-financiero-ayuda-china-pero-no-despejo-las-dudas-n5429179"
+      "titulo": "Ganó Milei, pero Rosemblat acertó un par de manos",
+      "url": "https://www.letrap.com.ar/politica/gano-javier-milei-pero-rosemblat-acerto-un-par-manos-la-confesion-libra-y-otras-caidas-del-presidente-n5429250"
     },
     {
-      "medio": "Letra P",
-      "titulo": "La pobreza aumentó cinco puntos en 2026",
-      "url": "https://www.letrap.com.ar/letrae/economia-finanzas/la-pobreza-aumento-cinco-puntos-2026-segun-estimaciones-que-anticipan-al-indec-n5429246"
-    },
-    {
-      "medio": "Perfil",
-      "titulo": "Escudo de las Américas: tres de 14 confirmaron",
-      "url": "https://www.perfil.com/noticias/politica/escudo-de-las-americas-solo-tres-de-los-14-presidentes-invitados-confirmaron-su-presencia-en-la-cumbre-de-trump-auggc8c9y26p"
-    },
-    {
-      "medio": "Perfil",
-      "titulo": "Santa Cruz vetó las PASO, Mendoza las suspendió",
-      "url": "https://www.perfil.com/noticias/politica/santa-cruz-veto-las-paso-y-mendoza-las-suspendio-que-provincias-votan-con-primarias-en-2027-aAySA9H8wj36"
-    },
-    {
-      "medio": "Perfil",
-      "titulo": "Formosa recibe ATN por primera vez",
-      "url": "https://www.perfil.com/noticias/politica/formosa-rompio-el-cero-con-milei-recibio-atn-por-primera-vez-en-un-reparto-de-19.500-millones-aRuK36Q3Pcfa"
-    },
-    {
-      "medio": "Ámbito",
-      "titulo": "Desplante de presidentes a Trump",
-      "url": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772"
-    },
-    {
-      "medio": "Ámbito",
-      "titulo": "Dólar hoy sábado 26 de diciembre",
-      "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-26-diciembre-n6359790"
-    },
-    {
-      "medio": "Ámbito",
-      "titulo": "Ventas navideñas pyme +0,1%",
-      "url": "https://www.ambito.com/economia/navidad-2026-las-ventas-minoristas-pymes-subieron-apenas-01-real-frente-al-ano-pasado-n6359685"
+      "medio": "iProfesional",
+      "titulo": "Milei sobre el caso $LIBRA: fue un error el tuit",
+      "url": "https://www.iprofesional.com/politica/473224-milei-sobre-el-caso-libra-fue-un-error-el-tuit-pero-no-recibi-plata-por-hacerlo"
     },
     {
       "medio": "Página/12",
-      "titulo": "Quirno, en la mira: protesta de Chile",
-      "url": "https://www.pagina12.com.ar/2026/12/24/quirno-en-la-mira-chile-presento-otra-protesta-diplomatica-por-la-frontera/"
-    },
-    {
-      "medio": "Página/12",
-      "titulo": "Milei, otra vez con el cuento de que lo peor ya pasó",
-      "url": "https://www.pagina12.com.ar/2026/12/26/milei-otra-vez-con-el-cuento-de-que-lo-peor-ya-paso/"
-    },
-    {
-      "medio": "Página/12",
-      "titulo": "$LIBRA: planteos judiciales",
+      "titulo": "$LIBRA: la lluvia de planteos judiciales",
       "url": "https://www.pagina12.com.ar/2026/12/26/libra-la-lluvia-de-planteos-judiciales-que-se-viene-tras-el-sincericidio-de-milei-con-rosemblat/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "El Senado en 2026",
+      "url": "https://www.infobae.com/politica/2026/12/27/el-senado-en-2026-agilidad-en-extraordinarias-meses-frenados-por-adorni-y-el-record-en-pliegos-judiciales/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Un año casi sin leyes que beneficien a las mayorías",
+      "url": "https://www.pagina12.com.ar/2026/12/27/un-ano-casi-sin-leyes-que-beneficien-a-las-mayorias-2/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Elecciones en la UTA",
+      "url": "https://www.infobae.com/politica/2026/12/27/elecciones-en-la-uta-roberto-fernandez-conservo-el-poder-en-el-sindicato-de-colectiveros-pero-perdio-apoyo/"
     }
   ]
 }
