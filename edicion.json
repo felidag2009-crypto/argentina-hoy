@@ -1,477 +1,178 @@
 {
-  "fecha": "2026-12-28",
-  "fecha_larga": "Lunes 28 de diciembre de 2026",
-  "en_30_segundos": "Madrugada de sacudón: **Estados Unidos bombardeó objetivos militares en La Habana** y Milei salió a respaldarlo; esta noche viaja a Florida a una cena con Trump. Mientras tanto, el Litoral sigue bajo agua por El Niño y la pelea es por los fondos, y la **CGT se sienta mañana con Pettovello**. En la economía, el consumo masivo cayó 6,7% interanual en octubre-noviembre.",
+  "fecha": "2026-12-29",
+  "fecha_larga": "Martes 29 de diciembre de 2026",
+  "en_30_segundos": "Milei cena esta noche con Trump en Mar-a-Lago, en la primera cumbre del **Escudo de las Américas** después de que Estados Unidos bombardeara La Habana. Al mediodía, el Gobierno recibe por primera vez a la **CGT** (con Pettovello) una semana después del paro. Y mientras tanto, el Litoral sigue con miles de evacuados por la crecida de los ríos y la confianza en el Gobierno cerró el año en su piso.",
   "numeros": [
-    {
-      "label": "Dólar mayorista",
-      "valor": "$1.629",
-      "nota": "Igual que el último cierre (jueves 24/12). Según Ámbito, hoy lunes todavía no había cotización nueva al publicarse."
-    },
-    {
-      "label": "Dólar blue",
-      "valor": "$1.705",
-      "nota": "Punta vendedora, sin cambios. Ámbito muestra una leyenda con $1.550 que no coincide con el texto: tomamos el valor del texto."
-    },
-    {
-      "label": "Dólar MEP",
-      "valor": "$1.664,79",
-      "nota": "Referencia de Ámbito para este lunes 28/12."
-    },
-    {
-      "label": "Riesgo país",
-      "valor": "792 puntos",
-      "nota": "Último dato confirmado (cierre del 24/12). No pude confirmar el valor de hoy; ojo con el impacto de lo de Cuba en los mercados."
-    },
-    {
-      "label": "Consumo masivo (NielsenIQ)",
-      "valor": "-6,7%",
-      "nota": "Octubre-noviembre vs. el mismo bimestre de 2025, en volumen. En lo que va de 2026 acumula -2,3%."
-    }
+    { "label": "Dólar mayorista", "valor": "$1.630", "nota": "Sin cambios en la rueda del lunes (Ámbito)" },
+    { "label": "Dólar blue", "valor": "$1.720", "nota": "Saltó $15 el lunes (Ámbito, El Destape)" },
+    { "label": "Riesgo país", "valor": "794 puntos", "nota": "Por debajo de los 800 (El Destape)" },
+    { "label": "Reservas del BCRA", "valor": "u$s52.759 M", "nota": "Bajaron u$s219 M; el Banco Central no compró por 2da rueda (Ámbito)" },
+    { "label": "Ventas en supermercados (INDEC, octubre)", "valor": "-2,2%", "nota": "Interanual. Mayoristas: -4,9% (Cronista)" }
   ],
   "agenda": [
-    {
-      "hora": "Hoy, noche",
-      "que": "Milei viaja a Florida para la reunión del 'Escudo de las Américas'",
-      "por_que": "Sale de Aeroparque a la noche, en un viaje relámpago para volver antes de Año Nuevo. Es su viaje número 21 a EE.UU. como presidente: ya casi tiene millas para el upgrade. Fuente: Infobae y La Nación."
-    },
-    {
-      "hora": "Hoy",
-      "que": "Milei encabeza el ascenso de oficiales superiores de las Fuerzas Federales en Casa Rosada",
-      "por_que": "Acto protocolar en el Salón Blanco, antes del viaje. Fuente: Infobae."
-    },
-    {
-      "hora": "Martes 29, 18 h",
-      "que": "Cena en Mar-a-Lago (Palm Beach) con Trump y mandatarios del Escudo de las Américas",
-      "por_que": "Es la cumbre de la que se espera ver qué se dice sobre Cuba. Fuente: Infobae."
-    },
-    {
-      "hora": "Martes 29",
-      "que": "La CGT (Jorge Sola, Cristian Jerónimo y Octavio Argüello) se reúne con la ministra de Capital Humano, Sandra Pettovello",
-      "por_que": "Primer cara a cara en ocho días del paro de cuatro horas. Reclaman paritarias libres y frenar la pérdida de empleo. Fuente: Perfil."
-    },
-    {
-      "hora": "Martes 29",
-      "que": "Posible última reunión de la mesa política del Gobierno",
-      "por_que": "Está prevista, pero hay integrantes que dudan de que se concrete: típico grupo de WhatsApp de fin de año. Fuente: Infobae."
-    },
-    {
-      "hora": "31 de diciembre",
-      "que": "Vence la cuota de 100.000 toneladas de carne argentina libre de arancel a EE.UU.",
-      "por_que": "Si no se renueva, el asado exportable se encarece allá; la decisión depende de Trump. Fuente: Infobae."
-    },
-    {
-      "hora": "14 de enero",
-      "que": "Vence el plazo para frentes y alianzas en Misiones",
-      "por_que": "Arranca el calendario electoral 2027 provincial. Fuente: Infobae."
-    },
-    {
-      "hora": "14 de febrero",
-      "que": "Elecciones en Neuquén",
-      "por_que": "Primera votación provincial de 2027; LLA no compite en apoyo al gobernador Rolando Figueroa. Fuente: Infobae."
-    }
+    { "hora": "Hoy, 12 h", "que": "La CGT se reúne con la ministra Sandra Pettovello en Capital Humano", "por_que": "Primera reunión oficial entre la central obrera y el Gobierno de Milei. Llegan con una lista de reclamos más larga que la de un grupo de WhatsApp organizando el asado. Fuente: Ámbito, Perfil." },
+    { "hora": "Hoy, 20:45 h (hora de Florida)", "que": "Cena de líderes del Escudo de las Américas en Mar-a-Lago, con Trump y Milei", "por_que": "Es la foto que el Gobierno quiere mostrar de cierre de año. Infobae cuenta que la agenda arranca con la recepción a las 20 y la foto de familia a las 20:30 (hora del lugar). Fuente: Infobae." },
+    { "hora": "Miércoles 30, 19:45 h", "que": "Milei aterriza en Buenos Aires", "por_que": "Sale de Palm Beach a las 11 y llega a tiempo para recibir el Año Nuevo en el país. Mientras, Karina Milei y el jefe de Gabinete, Diego Santilli, quedan monitoreando la gestión. Fuente: Infobae." },
+    { "hora": "Próximos 14 días", "que": "El INA advierte que los ríos del Litoral podrían seguir altos unas dos semanas", "por_que": "Y con pronóstico de lluvias fuertes (hasta unos 80 mm) a comienzos de semana en el norte del Litoral. La crecida no entiende de feriados. Fuente: Infobae." },
+    { "hora": "Febrero de 2027", "que": "Cristina Kirchner sería indagada en la causa Hotesur-Los Sauces", "por_que": "Terminó la lectura de la acusación de la UIF en el juicio; según Perfil, la indagatoria sería desde febrero. Fuente: Perfil." }
   ],
   "noticias": [
     {
-      "seccion": "Política internacional",
-      "titulo": "EE.UU. bombardeó La Habana y Milei lo aplaudió: qué pasó y qué significa para Argentina",
-      "bajada": "Trump anunció 32 bombas contra instalaciones militares cubanas y Milei habló de 'obligación moral'. Hoy viaja a cenar con él.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/javier-milei-respaldo-el-ataque-a-AVNWAGFKQZHUZJGDL7DXYOE3U4.JPG?auth=62991223c16b426ac8ca37cbeeb0e2c5f54d32430b7e458cb3ac3b4b54c55453&width=1200&height=800&quality=70&smart=true",
-      "imagen_credito": "La Nación",
-      "relevancia": "Tapa o primer lugar en los 5 medios revisados con cobertura (La Nación, Infobae, Página/12, El Destape, Perfil); con mucha reacción política.",
-      "que_paso": "Trump anunció en la madrugada de hoy (4:10 hora argentina, por Truth Social) un ataque de EE.UU. contra Cuba. Dijo a Fox News que cazas lanzaron **32 bombas** contra la instalación militar y el astillero del puerto de La Habana, donde según él el régimen ensamblaba drones, y lo llamó 'completamente exitoso'. Advirtió que, si La Habana responde, habrá 'un ataque más poderoso y severo'. Perfil informó que no se reportaban muertos ni heridos en esa nota, y reporteros de AFP escucharon hasta seis explosiones. El gobierno cubano dijo que viola el derecho internacional y el presidente Miguel Díaz-Canel afirmó que Cuba 'no renunciará a su derecho soberano a defenderse'.\n\nEn Argentina, el presidente **Javier Milei** había publicado el domingo un mensaje contra el régimen cubano con la frase 'Fuera la peste roja'. Hoy compartió un texto del asesor Santiago Caputo que habla de la 'destrucción del régimen chavista en Cuba' como 'un imperativo categórico' y agregó: 'EXCELENTE'. También escribió que apoyar la liberación del pueblo cubano es 'una obligación moral'. Esta noche viaja a Florida para la cena del 'Escudo de las Américas' en Mar-a-Lago, el martes a las 18 h.",
-      "para_entenderlo": "Cuba es una isla gobernada desde hace casi siete décadas por un solo partido, el comunista. EE.UU. le tiene un embargo y una historia de pelea desde la Guerra Fría, y en 2026 el tono subió: Trump venía amenazando con intervenir. Tras la captura de Nicolás Maduro en Venezuela, Washington consiguió cortar el petróleo venezolano que sostenía a La Habana.\n\nEl **Escudo de las Américas** es una alianza de seguridad creada por Trump este año con mandatarios de unos 14 países, para coordinar la lucha contra el narcotráfico, los cárteles y la influencia de potencias como China. Argentina es parte.\n\n¿Por qué le importa a una familia? Porque la política exterior es como elegir en qué barra te sentás en el recreo: te da amigos, pero también te mete en peleas que no elegiste. Los que apoyan a Milei dicen que defender la libertad en la región es coherente y que Cuba es una dictadura. Los que lo critican dicen que aplaudir un bombardeo pone en riesgo la paz regional y que Argentina no tiene por qué involucrarse. Ojo con una cosa: lo que dijo Milei es apoyo político por redes; por ahora nadie informó que Argentina vaya a enviar tropas ni recursos, y el jefe de Gabinete Diego Santilli no precisó qué apoyo daría el país.",
-      "medios": [
-        {
-          "medio": "La Nación",
-          "linea": "Centroderecha, liberal, histórico del establishment",
-          "que_destaca": "Las citas textuales de Milei ('imperativo categórico', 'obligación moral') y el viaje número 21 a EE.UU.",
-          "tono": "Informativo, con foco en el alineamiento con Trump",
-          "url": "https://www.lanacion.com.ar/politica/milei-respaldo-el-ataque-de-estados-unidos-a-cuba-es-un-imperativo-categorico-nid28122026/"
-        },
-        {
-          "medio": "Perfil",
-          "linea": "Centro, periodismo de análisis y opinión",
-          "que_destaca": "Las 32 bombas, las citas de Trump y la reacción de Cuba ('¡Patria o muerte, venceremos!')",
-          "tono": "Descriptivo, centrado en la ofensiva",
-          "url": "https://www.perfil.com/politica/donald-trump-anuncio-que-estados-unidos-lanzo-32-bombas-contra-cuba-anIBI0i0k9aq"
-        },
-        {
-          "medio": "Infobae",
-          "linea": "Masivo, de centro, con cercanía al Gobierno en lo económico",
-          "que_destaca": "Explica el Escudo de las Américas y la cena de Mar-a-Lago; cita a Milei hablando del 'fracaso del socialismo'",
-          "tono": "Informativo, con contexto del viaje",
-          "url": "https://www.infobae.com/politica/2026/12/28/en-medio-de-las-tensiones-con-cuba-javier-milei-volvera-a-viajar-a-los-estados-unidos-para-participar-de-una-cena-del-escudo-de-las-americas/"
-        },
-        {
-          "medio": "Página/12",
-          "linea": "Cercano al kirchnerismo / centroizquierda",
-          "que_destaca": "Condenas internacionales y la bajada 'el peligro de transformar a la Argentina en cómplice de un posible crimen de guerra'",
-          "tono": "Crítico con Milei, editorializa en el titular",
-          "url": "https://www.pagina12.com.ar/2026/12/28/milei-pone-en-riesgo-la-paz-en-america-latina-2/"
-        },
-        {
-          "medio": "El Destape",
-          "linea": "Cercano al kirchnerismo / progresista",
-          "que_destaca": "Titula que Milei 'festejó el bombardeo' y que la región se solidariza con Cuba",
-          "tono": "Muy crítico con el Gobierno",
-          "url": "https://www.eldestapeweb.com/politica"
-        }
-      ],
-      "en_que_difieren": "Los hechos en los que coinciden: EE.UU. atacó La Habana, Trump habló de 32 bombas, Milei lo respaldó en X y viaja a Florida. La interpretación es lo que cambia: La Nación e Infobae enfatizan la alineación con EE.UU. y las citas; Página/12 y El Destape hablan de riesgo para la paz y 'crimen de guerra' (una calificación jurídica que es opinión del medio, no una decisión de ningún tribunal). Conviene notar que el número de víctimas y los daños no estaban confirmados al momento de esta edición."
-    },
-    {
-      "seccion": "Sociedad / Política",
-      "titulo": "El Litoral bajo el agua: El Niño, la visita de Karina Milei y la pelea por los fondos",
-      "bajada": "Hay miles de evacuados y 28 muertos en Paraguay. En Argentina, el peronismo pide $1,2 billones y el Gobierno responde con ayuda de las Fuerzas Armadas.",
-      "imagen": "https://www.infobae.com/resizer/v2/RPNIU3ATJVF6LOUTGSSRWHL3ZY.JPG?auth=9193803be59383e2f1f44796f714d2a5309531eebebb835283a49bdaeb9c9bdb&smart=true&width=1200&height=630&quality=85",
+      "seccion": "Política",
+      "titulo": "Milei viaja a cenar con Trump, un día después del bombardeo de EE.UU. a Cuba",
+      "bajada": "El Presidente se subió a otro viaje exprés a Florida para apoyar a Trump justo cuando la ofensiva sobre La Habana dividió al mundo. Acá se discute si es política exterior o política interna.",
+      "imagen": "https://www.infobae.com/resizer/v2/XZSOWHMVEZA65MQXJAKEFIAONI.jpg?auth=d76361c24d233f19196d7d352c2376718d48dd2065e2ec1a3accaff059767f43&smart=true&width=1200&height=630&quality=85",
       "imagen_credito": "Infobae",
-      "relevancia": "Presente en las portadas de Infobae, Página/12, El Destape y Ámbito (con Messi pidiendo ayuda); tema con posturas muy enfrentadas.",
-      "que_paso": "El fenómeno de El Niño dejó siete provincias con emergencia hídrica y unas 52 localidades afectadas, con más de 10.000 evacuados según la organización Fuerza Suma. En Corrientes, unas 2.000 personas debieron irse de sus casas y en Paso de la Patria cerca del 80% del pueblo quedó bajo agua. En Chaco, 2.872 personas estaban evacuadas o autoevacuadas. En Paraguay, vecino del mismo río, el gobierno decretó 'catástrofe climática' el 23/12 con 28 muertos y unos 50.000 evacuados, y Argentina autorizó a buques de la Armada paraguaya a usar puertos argentinos para evacuar.\n\n**Karina Milei**, secretaria general de la Presidencia, viajó a Corrientes el domingo 27 para evaluar la situación. El jefe de Gabinete, Diego Santilli, dijo que El Niño podría seguir hasta febrero, que las Fuerzas Armadas ayudan con campamentos y alimentos y agregó: 'Por suerte el agua baja'. El peronismo presentó un proyecto para repartir entre las provincias afectadas $1,2 billones del impuesto a los combustibles.",
-      "para_entenderlo": "**El Niño** es un calentamiento del océano Pacífico que cambia el clima del mundo: acá significa más lluvias y ríos que crecen. Un río como el Paraná es como la pileta de un edificio: si entra más agua de la que sale, se desborda.\n\n**Fondo hídrico**: el impuesto a los combustibles (lo que pagás en la nafta) financia, en parte, obras para contener inundaciones. Fuerza Suma, una organización política, denuncia que de 24 obras iniciadas con ese fondo 15 se rescindieron o quedaron frenadas y que a junio había $339.993 millones sin aplicar, en su mayoría prestados al Tesoro. Responsabiliza al ministro de Economía, Luis Caputo. El Gobierno sostiene que la asistencia continúa y no hubo una respuesta oficial en las notas que leí sobre esa denuncia. Es un debate clásico: ¿cuánto tiene que gastar el Estado en prevención? Unos dicen que sobra gasto y hay que ordenar; otros, que el ajuste dejó sin defensas a la gente.",
+      "relevancia": "En portada y entre lo más destacado de Infobae, La Nación, Página/12, Perfil, La Política Online y La Derecha Diario (6 de los 8 medios revisados con portada abierta).",
+      "que_paso": "En la madrugada del lunes, Estados Unidos bombardeó instalaciones militares y un astillero naval en el puerto de La Habana. Según Trump, aviones de combate lanzaron **32 bombas**; Washington dice que ahí se armaban drones y misiles. Cuba habló de violación del derecho internacional y rompió relaciones con EE.UU. (según Perfil); el Consejo de Seguridad de la ONU se reunió de emergencia y el Kremlin condenó el ataque como \"agresión flagrante\". Milei respaldó la ofensiva y viajó con el canciller Pablo Quirno a Palm Beach (Florida) para la cena del **Escudo de las Américas** en Mar-a-Lago, que se hace hoy. Vuelve mañana a las 19:45. Cristina Kirchner y la CGT condenaron el ataque.",
+      "para_entenderlo": "El **Escudo de las Américas** es una alianza de seguridad que Trump presentó en marzo: la idea es coordinar acciones contra cárteles y crimen organizado y cuidar recursos e infraestructura frente a la influencia de China, Irán y otros. Esta es la tercera reunión. Milei es de los pocos líderes confirmados, junto a los presidentes de Honduras, Panamá y República Dominicana. ¿Y qué puede hacer Argentina? Por ahora, apoyo con palabras y gestos: mandar tropas afuera necesita que el **Congreso** lo autorice, y eso no está en la mesa. Es como el grupo del curso: podés bancar a un amigo en el chat sin tener que meterte en la pelea del recreo. ¿Por qué le importa a tu casa? Porque Argentina quiere el apoyo financiero de Estados Unidos (hubo un swap de 20.000 millones de dólares en 2025) y porque este tema va a pesar en la campaña de 2027.",
       "medios": [
-        {
-          "medio": "Infobae",
-          "linea": "Masivo, de centro",
-          "que_destaca": "La ayuda logística: buques paraguayos, cifras de evacuados por provincia",
-          "tono": "Informativo, sin cargar contra nadie",
-          "url": "https://www.infobae.com/politica/2026/12/27/el-gobierno-autorizo-el-ingreso-de-buques-de-la-armada-paraguaya-a-territorio-argentino-por-las-inundaciones/"
-        },
-        {
-          "medio": "Página/12",
-          "linea": "Cercano al kirchnerismo",
-          "que_destaca": "El pedido peronista de $1,2 billones; críticas a Caputo y a Karina Milei",
-          "tono": "Crítico del Gobierno",
-          "url": "https://www.pagina12.com.ar/2026/12/27/el-peronismo-exige-fondos-por-12-billones-para-las-provincias-inundadas/"
-        },
-        {
-          "medio": "El Destape",
-          "linea": "Cercano al kirchnerismo / progresista",
-          "que_destaca": "La denuncia de $340.000 millones sin ejecutar y 15 obras paralizadas; el decreto que eliminó áreas del INA",
-          "tono": "Muy crítico; la fuente de la denuncia (Fuerza Suma) es política",
-          "url": "https://www.eldestapeweb.com/politica/inundaciones-denuncian-hay-15-obras-hidricas-paralizadas-casi-340-000-millones-ejecutar-20261227154029"
-        },
-        {
-          "medio": "Infobae (Santilli)",
-          "linea": "Masivo, de centro",
-          "que_destaca": "Santilli: El Niño puede seguir hasta febrero y 'por suerte el agua baja'",
-          "tono": "Recoge la versión oficial",
-          "url": "https://www.infobae.com/politica/2026/12/28/diego-santilli-hablo-de-la-relacion-entre-el-gobierno-y-patricia-bullrich-es-la-socia-politica-del-presidente/"
-        }
+        { "medio": "Infobae", "linea": "Masivo, de centro; cobertura amplia", "que_destaca": "El detalle del viaje y de la agenda; analiza que el oficialismo usa el tema con \"trazo de campaña\" y para desviar la atención de la economía. Marca que no hay un debate de fondo sobre la intervención.", "tono": "Informativo con análisis crítico", "url": "https://www.infobae.com/politica/2026/12/29/el-oficialismo-refuerza-su-discurso-frente-al-impacto-del-ataque-a-cuba-y-hasta-suma-un-visible-trazo-de-campana/" },
+        { "medio": "Página/12", "linea": "Cercano al kirchnerismo", "que_destaca": "Titula que Milei viaja \"para congraciarse con Trump\"; destaca las condenas (Cristina Kirchner, ONU, marchas de apoyo a Cuba en Buenos Aires) y las críticas de demócratas en EE.UU.", "tono": "Crítico del Gobierno", "url": "https://www.pagina12.com.ar/2026/12/28/ataque-de-estados-unidos-a-cuba-la-ofensiva-las-declaraciones-de-trump-y-las-repercusiones/" },
+        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "Cubre el viaje como parte del alineamiento con Trump y analiza el cálculo electoral de 2027, incluido el posible blindaje financiero que anticipó el secretario del Tesoro de EE.UU., Scott Bessent.", "tono": "Analítico, más sobrio", "url": "https://www.lanacion.com.ar/politica/milei-y-bullrich-con-la-primera-vuelta-en-la-mira-de-los-canones-electorales-nid29122026/" },
+        { "medio": "Perfil", "linea": "Periodismo de opinión, independiente", "que_destaca": "Los datos del ataque (32 bombas, palabras textuales de Trump) y la reacción de la CGT y de la ONU; titula que Milei queda \"atado a la agenda de Trump\".", "tono": "Informativo con cierta distancia crítica", "url": "https://www.perfil.com/politica/donald-trump-anuncio-que-estados-unidos-lanzo-32-bombas-contra-cuba-anIBI0i0k9aq" },
+        { "medio": "La Política Online", "linea": "Especializado en rosca política; independiente", "que_destaca": "Titula que Trump bombardeó una base naval con la excusa de que amenazaba con drones y que dejó a la isla al borde de la guerra; destaca la condena de Cristina.", "tono": "Escéptico", "url": "https://www.lapoliticaonline.com/internacionales/trump-ordeno-atacar-cuba-y-quedo-al-borde-la-guerra-con-la-isla/" }
       ],
-      "en_que_difieren": "Hecho: hay evacuados, pueblos anegados y una discusión sobre fondos. Interpretación: si el Gobierno reaccionó tarde (El Destape habla de 'tardía reacción') o si hace lo que puede con una crisis climática. Las cifras de evacuados varían según la fuente porque algunas son estatales y otras de organizaciones políticas."
-    },
-    {
-      "seccion": "Gremios",
-      "titulo": "La CGT se sienta con Pettovello: salarios, empleo y una interna que no afloja",
-      "bajada": "Ocho días después de un paro de cuatro horas, la central obrera tiene su primera reunión con la ministra de Capital Humano.",
-      "imagen": "https://media.perfil.com/prod/images/hero/a8df1531d9cc-captura-de-pantalla-2026-12-21-171457.webp",
-      "imagen_credito": "Perfil",
-      "relevancia": "En portada de Perfil y El Destape; tema laboral de impacto en sueldos.",
-      "que_paso": "Mañana martes 29 de diciembre, los tres integrantes de la conducción de la **CGT** —Jorge Sola, Cristian Jerónimo y Octavio Argüello— se reúnen con la ministra de Capital Humano, **Sandra Pettovello**. Reclaman **paritarias libres** y frenar la pérdida de empleo: según la central, se perdieron más de 386.000 puestos asalariados registrados, cerraron más de 32.000 empresas y la desocupación subió del 5,7% al 7,9% (son datos que cita la CGT). El Gobierno habilitó por la Resolución 1918/2026 repartir $426.018 millones a las obras sociales sindicales.\n\nAdentro de la CGT hay tensión: sectores duros criticaron que el paro durara solo cuatro horas y sin movilización. Luis Barrionuevo lidera un frente de más de treinta gremios que no adhirieron al paro. Desde la central dicen que 'Dialogar no significa ceder'.",
-      "para_entenderlo": "La **CGT** es la central que agrupa a la mayoría de los sindicatos, algo así como el centro de estudiantes de todos los gremios juntos. Las **paritarias** son las negociaciones entre sindicatos y empresas para fijar cuánto sube el sueldo cada año; si son 'libres', el Estado no les pone techo. Las **obras sociales** son las que financian la salud de los trabajadores: tienen plata en juego en esta charla.\n\nPara tu casa: si los sueldos le ganan o le pierden a la inflación define cuánto rinde el changuito. Ámbito publicó hoy un repaso de qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026.",
-      "medios": [
-        {
-          "medio": "Perfil",
-          "linea": "Centro, análisis y opinión",
-          "que_destaca": "Las internas de la CGT y los números de empleo",
-          "tono": "Analítico",
-          "url": "https://www.perfil.com/politica/la-cgt-prepara-su-reunion-con-pettovello-en-medio-de-las-internas-y-la-presion-por-los-salarios-aAq0W0X5TPxP"
-        },
-        {
-          "medio": "El Destape",
-          "linea": "Cercano al kirchnerismo",
-          "que_destaca": "Los reclamos por salarios, empleo y obras sociales",
-          "tono": "Favorable a los reclamos sindicales",
-          "url": "https://www.eldestapeweb.com/politica"
-        }
-      ],
-      "en_que_difieren": "El hecho es la reunión y los reclamos. Las cifras de empleo y cierre de empresas son de la CGT, es decir, de parte interesada: conviene cotejarlas con el INDEC y la Secretaría de Trabajo. La lectura de si la CGT 'cede' o 'dialoga' es interpretación de cada sector."
-    },
-    {
-      "seccion": "Justicia / Política",
-      "titulo": "El jefe de la SIDE y los departamentos de Miami: lo que reveló La Nación",
-      "bajada": "Cristian Auguadra firmó en 2021 la venta de tres propiedades ligadas a una offshore con un empresario sospechado de mover dinero de Lázaro Báez.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/miguel-angel-pires-representante-de-QP7QGXLLZNBDZOXUTPKYQ33F6I.JPG?auth=665dab46d40ec29283c9c317d25f49b85263fb78319658f8f5c9138032b1d18b&width=1200&height=800&quality=70&smart=true",
-      "imagen_credito": "La Nación",
-      "relevancia": "Nota de La Nación entre las más destacadas de su sección política; no la vi replicada en los otros medios revisados.",
-      "que_paso": "Según una investigación de La Nación, el jefe de la **SIDE** (Secretaría de Inteligencia del Estado), Cristian Auguadra, firmó en 2021 la venta de tres departamentos en Miami cuyas propiedades estaban a nombre de sociedades de Florida, administradas por una firma de Belice. En 2017, esa firma designó como primer director a Miguel Ángel Pires, un representante de futbolistas 'sospechado de haber movido dinero de Lázaro Báez'. El título habla de operaciones por más de US$780.000. La información sale de registros de Florida y documentación de Belice.\n\nNo encontré en la nota declaraciones de Auguadra ni de Pires, así que no se puede dar su versión.",
-      "para_entenderlo": "La **SIDE** es el organismo de espías del Estado: se ocupa de inteligencia y seguridad. Una **offshore** es una empresa abierta en otro país (como Belice) donde es más fácil mantener en reserva quién es el dueño. Tener una offshore no es ilegal por sí solo, y la nota no acusa a Auguadra de un delito: informa de su vínculo con operaciones de esa sociedad. Lázaro Báez es el empresario condenado en la causa de la obra pública durante el kirchnerismo. Es como si en el grupo de whatsapp del curso aparece una captura: no prueba nada, pero hay que preguntarse qué pasó antes de sacar conclusiones.",
-      "medios": [
-        {
-          "medio": "La Nación",
-          "linea": "Centroderecha, liberal",
-          "que_destaca": "Registros de Florida y Belice, el nombre de Pires y los US$780.000",
-          "tono": "Investigativo, sin versión de los involucrados en el texto disponible",
-          "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-firmo-la-venta-de-tres-departamentos-en-miami-ligados-a-una-offshore-de-miguel-nid28122026/"
-        }
-      ],
-      "en_que_difieren": "Solo pude confirmar la nota de La Nación, por eso no hay comparación. Los hechos son los registros que cita el diario; la sospecha sobre Pires es lo que 'se dice' de él y no hay sentencia que la confirme en la nota. Falta la respuesta oficial."
-    },
-    {
-      "seccion": "Economía",
-      "titulo": "Consumo en baja y comercio que cambia: el supermercado y el mapa del exterior",
-      "bajada": "El consumo masivo cayó 6,7% en octubre-noviembre; y China está a un paso de pasar a Brasil como socio comercial.",
-      "imagen": "https://media.ambito.com/p/d84ea7cba3306278a86453efeae3017e/adjuntos/239/imagenes/041/508/0041508337/inflacion-supermercados-precios-mayoristas-consumo.jpg",
-      "imagen_credito": "Ámbito",
-      "relevancia": "Datos económicos en Ámbito e Infobae; el consumo es la señal de bolsillo más seguida.",
-      "que_paso": "Según NielsenIQ (citado por Ámbito), el consumo masivo cayó **6,7% interanual en volumen** en octubre-noviembre; es menos que el 7,5% de septiembre-octubre, pero 'continúa sin mostrar señales de recuperación sostenida'. En lo que va de 2026 acumula -2,3%. Los precios promedio subieron 26,6% interanual. Bebidas cayeron 13,1% y los kioscos y minimercados 11,5%.\n\nPor otro lado, un informe de Analytica citado por Infobae dice que de enero a noviembre Brasil representó 16,3% del comercio exterior argentino y China 15,7%; China ya superó a Brasil en septiembre, octubre y noviembre. EE.UU. superó a China como destino de exportaciones por US$45 millones y dejó un superávit récord de US$3.310 millones con Argentina. La cuota de carne libre de arancel a EE.UU. vence el 31 de diciembre.",
-      "para_entenderlo": "**Consumo masivo** es lo que se vende en super, almacén y kiosco: fideos, gaseosas, shampoo. Si cae, la gente compra menos o cambia de marca. **Interanual** compara con el mismo período del año pasado. **Superávit comercial** significa que le vendemos más a un país de lo que le compramos. Con China pasa lo contrario: compramos mucho más de lo que vendemos (déficit de US$6.965 millones). El **riesgo país** es un termómetro que dice cuánto más rinde un bono argentino que uno de EE.UU.: cuanto más bajo, más confianza.\n\nLa cuenta de la mesada: los precios subieron 26,6% y se vendió menos; es como si el kiosco del cole subiera el alfajor y vendiera menos, pero facturara más pesos. No es lo mismo que ganar más.",
-      "medios": [
-        {
-          "medio": "Ámbito",
-          "linea": "Económico, centro, mercado",
-          "que_destaca": "Caída por canales: kioscos y comercios tradicionales pierden frente a los autoservicios",
-          "tono": "Técnico, descriptivo",
-          "url": "https://www.ambito.com/economia/el-consumo-masivo-cayo-67-octubre-y-noviembre-y-acumula-una-baja-del-23-2026-n6360132"
-        },
-        {
-          "medio": "Infobae",
-          "linea": "Masivo, de centro",
-          "que_destaca": "China casi supera a Brasil; EE.UU. como destino de exportaciones; la cuota de carne",
-          "tono": "Informativo y de datos",
-          "url": "https://www.infobae.com/economia/2026/12/28/china-quedo-a-un-paso-de-superar-a-brasil-como-principal-socio-comercial-de-la-argentina/"
-        }
-      ],
-      "en_que_difieren": "No hay disputa por los números (son de consultoras). Sí cambia la lectura: el oficialismo suele marcar que la caída se achica y que hay estabilidad; la oposición y los gremios destacan la pérdida de poder de compra. Esta edición no incluye comparación de más medios sobre el tema."
-    },
-    {
-      "seccion": "Relaciones exteriores",
-      "titulo": "Ley Malvinas: Londres no confirma sanciones, pero circulan embargos y vetos",
-      "bajada": "Medios británicos hablan de medidas contra la Argentina por la ley que sanciona a petroleras en Malvinas. El Foreign Office no confirma nada.",
-      "imagen": "",
-      "imagen_credito": "",
-      "relevancia": "Nota destacada en La Nación y un artículo de opinión en Perfil; tema de soberanía.",
-      "que_paso": "La Nación informa que, según *The Telegraph*, el Reino Unido evalúa embargar bienes argentinos para compensar a empresas afectadas por la ley Malvinas; *The Guardian* habla de un posible veto a la entrada de Argentina al CPTPP (un gran acuerdo comercial). El Foreign Office no confirmó ninguna medida y dijo que no especula sobre sanciones; en octubre una ministra había dicho que seguirían 'considerando todas las medidas apropiadas'. El ministro Blair McDougall dijo que cambios legales podrían entrar en vigor en dos o tres meses.\n\nSegún expertos citados, bienes de empresas estatales como YPF podrían ser alcanzados, pero las reservas del Banco Central, incluidas las 1.000 barras de oro en Londres, tienen protección adicional. El Gobierno argentino evitó comentar.",
-      "para_entenderlo": "Las **Malvinas** son islas del Atlántico Sur que Argentina reclama y que administra el Reino Unido desde 1833; la guerra fue en 1982. La **ley Malvinas** a la que se refiere la nota es la norma argentina que derivó en sanciones contra petroleras que operan en la zona (el artículo no la explica en detalle, así que no puedo dar su contenido exacto). Que el Reino Unido responda con embargos sería como si te bloquean la cuenta de un juego por una pelea con otro jugador: nadie lo confirmó, pero el rumor ya mueve.",
-      "medios": [
-        {
-          "medio": "La Nación",
-          "linea": "Centroderecha, liberal",
-          "que_destaca": "Que Londres evita confirmar y el análisis jurídico sobre YPF y el oro del BCRA",
-          "tono": "Cauteloso, basado en citas",
-          "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/"
-        }
-      ],
-      "en_que_difieren": "Los hechos: hay trascendidos de prensa británica y un Foreign Office que no confirma. Lo que no es hecho: el contenido exacto de las medidas ni su alcance. No pude contrastar con otros medios argentinos."
+      "en_que_difieren": "Los hechos coinciden: hubo un bombardeo, Milei lo respaldó y viaja a Florida. Lo que cambia es la interpretación: para unos es un gesto de alineamiento ideológico por la libertad de Cuba (la lectura que hace el propio Gobierno); para otros es una subordinación a Trump o un tema para desviar la atención de la economía. Lo que no se pudo confirmar es qué va a obtener Argentina a cambio."
     },
     {
       "seccion": "Política",
-      "titulo": "El año electoral ya empezó: Bullrich, Santilli, Villarruel y el calendario 2027",
-      "bajada": "El oficialismo arma el fixture: Neuquén en febrero, Chubut en marzo y una decisión pendiente de Patricia Bullrich antes de marzo.",
-      "imagen": "https://www.infobae.com/resizer/v2/MAABMXLTZRHOJKSJOFNW6QA7DY.JPG?auth=e98681038718f7bce7192552fb2bf26f253411c72901c069a1d998a49074f1c3&smart=true&width=1200&height=630&quality=85",
-      "imagen_credito": "Infobae",
-      "relevancia": "Varias notas en Infobae y La Nación; Página/12 con columnas sobre 2027.",
-      "que_paso": "Infobae cuenta que el Gobierno encara la última semana de 2026 pensando en 'un enero electoral'. Ni Milei ni su hermana Karina tomarán vacaciones. Calendario provincial: **Neuquén** el 14 de febrero (LLA no compite, apoya al gobernador Rolando Figueroa), **Chubut** el 21 de marzo (LLA se suma al frente del gobernador Ignacio Torres), **Misiones** el 4 de abril, **Santa Fe** con PASO el 18 de abril y generales el 13 de junio, **Tucumán** el 9 de mayo y **Salta** el 16 de mayo.\n\nSantilli llamó a Patricia Bullrich 'la socia política' del presidente y dijo que hablan todos los días; la nota señala que Bullrich es 'el punto más delicado' y se prevé que defina su futuro antes de marzo. Santilli también dijo que Cuba lleva '68 años' sin una elección. Otra nota de Infobae se pregunta si la vicepresidenta Victoria Villarruel será candidata.",
-      "para_entenderlo": "En 2027 se vota presidente, y antes hay elecciones provinciales por separado, como los partidos previos del torneo. Las **PASO** son primarias: una votación previa donde los partidos definen quién de ellos va a la elección general. Un **armado** es el trabajo de sumar partidos y candidatos antes de votar. **LLA** es La Libertad Avanza, el partido de Milei. Es un fixture raro: quedan alianzas con gobernadores que a veces son rivales de otros partidos.",
+      "titulo": "El Gobierno recibe a la CGT por primera vez, una semana después del paro",
+      "bajada": "Mediodía de diálogo: los tres jefes de la CGT se sientan con Pettovello. Quieren paritarias libres, plata para las obras sociales y que se frene la pérdida de empleo.",
+      "imagen": "https://media.ambito.com/p/daf01551b0a534839122094124ec3093/adjuntos/239/imagenes/043/602/0043602634/1200x675/1249x1060:1269x1080/jorge-sola-cgt.jpeg",
+      "imagen_credito": "Ámbito",
+      "relevancia": "Cubierto por Ámbito, Perfil y La Nación entre los destacados del día; es el tema laboral principal.",
+      "que_paso": "Hoy a las 12, la ministra de Capital Humano, **Sandra Pettovello**, recibe a los tres cosecretarios generales de la CGT: Jorge Sola (Seguros), Cristian Jerónimo (Vidrio) y Octavio Argüello (Camioneros), con diez dirigentes más. Es la primera reunión oficial entre la central y el Gobierno de Milei. La CGT hizo un paro de cuatro horas el lunes 21 de diciembre. Ese mismo día, según Ámbito, el Gobierno firmó una resolución que liberó **$426.000 millones** para obras sociales. La CGT pide paritarias sin tope, una mesa de diálogo permanente y medidas por el empleo: según su informe, se perdieron más de 386.000 puestos asalariados registrados y la desocupación pasó de 5,7% a 7,9%.",
+      "para_entenderlo": "Las **paritarias** son las negociaciones salariales entre sindicatos y empresas. El Gobierno pone un tope a los aumentos que acepta homologar (o sea, aprobar oficialmente) y la CGT quiere sacarlo. Las **obras sociales** son los sistemas de salud de cada sindicato: se financian con aportes de los sueldos y hoy están en crisis. La **CGT** es la central que reúne a los sindicatos; pasó de un paro de 24 horas, que los sectores duros pedían, a uno de cuatro. Es como el delegado del curso negociando con la dirección: no es lo mismo ir al diálogo que levantar el reclamo, y Perfil recoge la frase de la central: \"Dialogar no significa ceder\". Si tu familia tiene prepaga por convenio, obra social o discute el aumento de sueldo en paritarias, esta mesa le toca de cerca.",
       "medios": [
-        {
-          "medio": "Infobae",
-          "linea": "Masivo, de centro",
-          "que_destaca": "El fixture electoral y las fechas límite de cada provincia",
-          "tono": "Informativo, con fuentes del oficialismo",
-          "url": "https://www.infobae.com/politica/2026/12/28/el-gobierno-encara-la-ultima-semana-de-2026-y-se-prepara-para-un-enero-electoral/"
-        },
-        {
-          "medio": "Infobae (Santilli)",
-          "linea": "Masivo, de centro",
-          "que_destaca": "La relación con Bullrich y Santilli como candidato a la gobernación bonaerense",
-          "tono": "Recoge la versión oficial",
-          "url": "https://www.infobae.com/politica/2026/12/28/diego-santilli-hablo-de-la-relacion-entre-el-gobierno-y-patricia-bullrich-es-la-socia-politica-del-presidente/"
-        },
-        {
-          "medio": "La Nación",
-          "linea": "Centroderecha, liberal",
-          "que_destaca": "Santilli dijo que el modelo de Kicillof 'se parece a Cuba'",
-          "tono": "Destaca la polémica con la oposición",
-          "url": "https://www.lanacion.com.ar/politica/diego-santilli-dijo-que-el-modelo-de-kicillof-es-mas-parecido-a-cuba-y-advirtio-que-la-provincia-nid27122026/"
-        },
-        {
-          "medio": "Página/12",
-          "linea": "Cercano al kirchnerismo",
-          "que_destaca": "La carrera 2027 con paridad y 'el 30% clave'; peronismo unido",
-          "tono": "Analítico, con foco opositor",
-          "url": "https://www.pagina12.com.ar/2026/12/27/la-carrera-para-el-2027-paridad-economia-y-el-30-clave/"
-        }
+        { "medio": "Ámbito", "linea": "Economía y política, centro", "que_destaca": "Lo presenta como un posible cambio político del Gobierno, ligado a la caída en las encuestas y la recesión técnica; detalla los $426.000 millones para obras sociales. Capital Humano le resta trascendencia.", "tono": "Analítico", "url": "https://www.ambito.com/politica/cambio-politico-dias-del-ultimo-paro-el-gobierno-javier-milei-recibe-la-cgt-primera-vez-n6360460" },
+        { "medio": "Perfil", "linea": "Periodismo de opinión, independiente", "que_destaca": "Pone el foco en las internas de la CGT tras el paro (Barrionuevo, Moyano y Roberto Fernández de la UTA) y en que la invitación era anterior al paro. Sin declaraciones oficiales.", "tono": "Informativo", "url": "https://www.perfil.com/politica/la-cgt-se-reune-por-primera-vez-con-pettovello-y-le-reclamara-paritarias-libres-y-medidas-por-el-empleo-a0ucv2i5jLFa" },
+        { "medio": "Infobae", "linea": "Masivo, de centro", "que_destaca": "El contexto político del Gobierno y el decreto sobre empleo público como parte de la agenda de ajuste del Estado.", "tono": "Informativo", "url": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/" }
       ],
-      "en_que_difieren": "Las fechas son hechos. Quién gana, si Bullrich se queda y si Villarruel compite son proyecciones. La comparación de Santilli entre Kicillof y Cuba es una opinión política de un funcionario, no un dato. Reviso La Nación y Página/12 solo por la portada para esas dos notas."
+      "en_que_difieren": "Es un hecho que la reunión es hoy y que es la primera. Es interpretación si implica un cambio de actitud del Gobierno: Ámbito lo lee así, mientras que Capital Humano dice que surgió \"naturalmente\". Tampoco se esperan respuestas rápidas a los reclamos."
+    },
+    {
+      "seccion": "Sociedad",
+      "titulo": "El Litoral sigue bajo agua: miles de evacuados y una discusión por los fondos",
+      "bajada": "Los ríos Paraguay, Paraná y Uruguay están en niveles récord. En Chaco, Corrientes y Formosa, la Navidad fue en un centro de evacuados.",
+      "imagen": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&height=630&quality=85",
+      "imagen_credito": "Infobae",
+      "relevancia": "Cubierto por Infobae, La Nación, Ámbito, Tiempo Argentino, La Política Online y A24; tema fijo en radios y TV del Litoral.",
+      "que_paso": "Según Infobae, hay al menos 71 localidades afectadas en siete provincias y por lo menos 5.000 evacuados o autoevacuados, aunque la cifra real puede ser mayor; otros medios hablan de 10.000 a 12.000. En Puerto Pilcomayo el río Paraguay llegó a 9,54 metros, por encima del récord de 1983 (9,22 m). El INA advierte que los niveles altos podrían sostenerse unas dos semanas. El Gobierno nacional dice que sostiene la ayuda; Karina Milei y ministros recorrieron la zona. La Política Online informa que, según un informe de Fuerza Suma, un fondo de obras hídricas tenía unos $340.000 millones sin ejecutar y el 85,5% estaba colocado en Letras del Tesoro (a junio de 2026).",
+      "para_entenderlo": "**El Niño** es un fenómeno del clima que en esta zona trae más lluvias. Los **ATN** (Aportes del Tesoro Nacional) son plata que Nación puede mandar a las provincias en emergencias; las provincias suelen reclamar que se reparten con criterio político, y el Gobierno dice que los usa donde hace falta. El **fondo hídrico** se financia con parte del impuesto a los combustibles y se usa para obras contra inundaciones. Pensalo como la plata del viaje de egresados: si está guardada en un plazo fijo mientras el micro se rompe, algo no cierra. Eso es lo que reclama la oposición; el Gobierno no dio una respuesta oficial en la nota que pudimos leer.",
+      "medios": [
+        { "medio": "Infobae", "linea": "Masivo, de centro", "que_destaca": "El relevamiento detallado por provincia, con niveles de los ríos, evacuados y el pronóstico del INA.", "tono": "Informativo, de servicio", "url": "https://www.infobae.com/sociedad/2026/12/27/miles-de-evacuados-70-ciudades-afectadas-y-el-agua-que-sigue-subiendo-la-situacion-de-las-provincias-por-el-nino/" },
+        { "medio": "La Política Online", "linea": "Especializado en rosca política; independiente", "que_destaca": "El fondo contra inundaciones sin usar y los ATN retenidos; menciona que Milei no había publicado nada sobre la catástrofe mientras viajaba.", "tono": "Crítico del Gobierno", "url": "https://www.lapoliticaonline.com/politica/el-gobierno-retiene-340-mil-millones-del-fondo-contra-inundaciones-el-85-esta-colocado-en-letras-del-tesoro/" },
+        { "medio": "Ámbito", "linea": "Economía y política, centro", "que_destaca": "La dimensión económica (cosecha, recesión) en notas vecinas; la cobertura de las inundaciones habla de crecida récord y más de 10.000 evacuados.", "tono": "Informativo", "url": "https://www.ambito.com/informacion-general/las-inundaciones-castigan-al-litoral-crecida-record-del-rio-parana-y-mas-10000-evacuados-n6359955" }
+      ],
+      "en_que_difieren": "Los hechos (crecida, evacuados) no se discuten, pero las cifras varían según la fuente: de 5.000 a 16.500 evacuados según quién cuente (Infobae, La Nación, Cruz Roja). Es interpretación si hubo falta de obras o de reacción del Gobierno nacional; la oposición lo plantea así y el Gobierno aún no respondió punto por punto."
+    },
+    {
+      "seccion": "Economía",
+      "titulo": "\"Pasaporte dorado\": el Gobierno pone en marcha la ciudadanía por inversión",
+      "bajada": "Quien aporte u$s500.000 podrá pedir la ciudadanía argentina. No es automática y la oposición ya objetó el programa.",
+      "imagen": "https://media.ambito.com/p/8d722b3dd434b2d71e7e14ff4a4475ac/adjuntos/239/imagenes/043/475/0043475061/1200x675/smart/pasaporte-dorado-financial-times.jpg",
+      "imagen_credito": "Ámbito",
+      "relevancia": "En portada de Ámbito (economía) e Infobae (política) hoy.",
+      "que_paso": "El **decreto 1.531/2026**, firmado por Javier Milei, el jefe de Gabinete Diego Santilli y el ministro de Economía Luis Caputo, pone en marcha el programa. Hay dos caminos: un aporte no reembolsable de **u$s500.000** o comprar un bono de **u$s1 millón** a siete años, intransferible y con tasa 0%. Las familias tienen precio por persona (u$s165.000 en grupo de dos; u$s115.000 en grupos de siete o más). Los pagos son por transferencia en moneda extranjera y los criptoactivos quedan excluidos. La resolución aclara que no implica \"el otorgamiento automático de la ciudadanía\": decide Migraciones, tras revisar antecedentes penales y el origen de los fondos.",
+      "para_entenderlo": "Es plata a cambio de pasaporte. Para el Gobierno es una forma de conseguir dólares y atraer inversión. Para la oposición, según Ámbito, es un trato preferencial porque no exige residencia previa ni inversiones productivas. Ámbito agrega que el tribunal de justicia de la Unión Europea declaró ilegal el programa de Malta. Piensen en la mesada: no es lo mismo que te la den por ayudar en casa a que la compres con favores. Lo central es que **no se compra la ciudadanía directamente**, se compra el derecho a pedirla.",
+      "medios": [
+        { "medio": "Ámbito", "linea": "Economía y política, centro", "que_destaca": "Los montos, las condiciones y los antecedentes internacionales (Malta, Chipre, Bulgaria), con las críticas de la oposición.", "tono": "Informativo con advertencias", "url": "https://www.ambito.com/economia/el-gobierno-activa-el-plan-venta-ciudadania-aporte-us500000-compra-un-bono-y-promocion-familiar-n6360475" },
+        { "medio": "Infobae", "linea": "Masivo, de centro", "que_destaca": "Titula en clave de servicio: qué cambia y cuánto costarán las residencias.", "tono": "Explicativo", "url": "https://www.infobae.com/politica/2026/12/29/que-cambia-para-obtener-la-ciudadania-argentina-por-inversion-y-cuanto-costaran-las-residencias/" }
+      ],
+      "en_que_difieren": "Los montos y condiciones son datos oficiales. Si es una buena idea o una puerta para el lavado de dinero es interpretación: el Gobierno dice que hay controles, la oposición que faltan requisitos. No encontramos hoy una defensa oficial detallada en las notas que abrimos."
+    },
+    {
+      "seccion": "Justicia",
+      "titulo": "SIDE: el Gobierno sostiene a Auguadra pese a su vínculo con la familia Báez",
+      "bajada": "La Nación revela que el número dos de la SIDE administró bienes del hijo de Lázaro Báez. Casa Rosada dice que \"sigue en su función\".",
+      "imagen": "https://www.lanacion.com.ar/resizer/v2/cristian-VD3VH2GNSBBHFJPJRGHJ7BIKRE.jpg?auth=1df556b8ea6c27660e2560dd1c40eb8c88c3e04ef123d9ef2661eb20b6bd7c83&width=1200&height=800&quality=70&smart=true",
+      "imagen_credito": "La Nación",
+      "relevancia": "Destacado de La Nación; menos presencia en otros medios del espectro.",
+      "que_paso": "Según La Nación, Auguadra (alto funcionario de la **SIDE**, el organismo de inteligencia) firmó en 2021 la venta de tres departamentos en Miami a nombre de sociedades de Florida, vinculadas a un hombre sospechado de mover dinero de Lázaro Báez, y administró activos de su hijo Leandro Báez desde 2016. El vocero presidencial, Adrián Ravier, dijo que \"sigue en su función\". Milei declaró en A24: \"Si se llegara a ver que hay una irregularidad que no es compatible, se hace como siempre, se corta\". La SIDE depende de Santiago Caputo, y en esa zona descartan cambios.",
+      "para_entenderlo": "**Lázaro Báez** es el empresario condenado en la causa de la \"ruta del dinero K\", vinculado al kirchnerismo. Que alguien que estuvo cerca del clan Báez maneje inteligencia en un gobierno que se presenta como anti-corrupción genera ruido. Es como si el delegado de disciplina fuera amigo del que rompe los bancos. Ojo: lo que sale en la nota es lo que reveló La Nación; el Gobierno no confirmó irregularidades.",
+      "medios": [
+        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "La investigación propia: departamentos en Miami, activos de Leandro Báez y el rol en la defensa en el juicio. Aclara que Auguadra es contador, no abogado.", "tono": "De investigación", "url": "https://www.lanacion.com.ar/politica/el-gobierno-sostiene-a-auguadra-al-frente-de-la-side-pese-a-las-revelaciones-sobre-su-vinculo-con-nid28122026/" },
+        { "medio": "La Política Online", "linea": "Especializado en rosca política", "que_destaca": "En su portada prioriza otros temas (Villarruel, Chubut); no encontramos hoy nota propia sobre este caso.", "tono": "Sin cobertura propia hoy", "url": "https://www.lapoliticaonline.com/" }
+      ],
+      "en_que_difieren": "Los datos son de la investigación de La Nación; el Gobierno no los desmintió públicamente en lo que pudimos leer. La interpretación sobre qué tan grave es depende de cada espacio. Pendiente: si habrá cambios en la SIDE."
+    },
+    {
+      "seccion": "Justicia",
+      "titulo": "$LIBRA: una frase de Milei reactiva el frente judicial",
+      "bajada": "Los damnificados dicen que el Presidente admitió haber recibido el código de la criptomoneda y piden que la Corte revea el sobreseimiento.",
+      "imagen": "https://www.pagina12.com.ar/resizer/v2/P5WSNQ4LZJD27LPDL245I6Q7WQ.jpg?smart=true&auth=f5aa1c081c730514043f77bf4459feb20970db136412ce702dfc8e08ccb4b834&width=1200&height=630",
+      "imagen_credito": "Página/12",
+      "relevancia": "Lo destaca Página/12 en varias notas; no apareció en las portadas de Infobae ni La Nación revisadas.",
+      "que_paso": "Según Página/12, los querellantes (los damnificados), que quedaron fuera del expediente, presentaron un escrito para que la causa no se caiga: piden que se revea el sobreseimiento del Presidente y apuntan a la Corte Suprema. Se apoyan en una frase de Milei: según la nota, reconoció haber recibido el código que dio origen a la estafa de parte de Davis y Novelli. No pudimos leer la cita textual completa en la nota.",
+      "para_entenderlo": "**$LIBRA** fue una criptomoneda que Milei promocionó y que se desplomó, con inversores que perdieron plata. Un **sobreseimiento** es cuando la Justicia cierra la causa para una persona porque no ve delito. Un **querellante** es la parte damnificada que participa del juicio. Es como pedir revisión de un examen: no cambia la nota, pero obliga a otro a volver a mirarlo.",
+      "medios": [
+        { "medio": "Página/12", "linea": "Cercano al kirchnerismo", "que_destaca": "Habla de \"sincericidio\" de Milei y de una nueva denuncia; muestra el frente judicial como activo.", "tono": "Crítico del Gobierno", "url": "https://www.pagina12.com.ar/2026/12/28/libra-los-damnificados-apuntan-a-la-corte-tras-el-sincericidio-de-milei/" }
+      ],
+      "en_que_difieren": "Solo pudimos contrastar con un medio, así que esto es una versión de parte: no encontramos hoy la respuesta oficial. Es hecho que hubo un escrito; es interpretación que la frase de Milei sea una admisión y que alcance para reabrir la causa."
+    },
+    {
+      "seccion": "Economía",
+      "titulo": "Consumo flojo y confianza en baja: cómo cierra el año el humor económico",
+      "bajada": "El INDEC midió otra caída en los supermercados, la Ciudad de Buenos Aires entró en recesión técnica y la confianza en el Gobierno tocó su piso.",
+      "imagen": "https://www.pagina12.com.ar/resizer/v2/YINIZFQXB5BHZEGPR2ZNSV2JOU.jpg?smart=true&auth=594ad1d1b06c1bf981543f1d26691831fd8c3ffff7da49a296b6de757677dbf4&width=1200&height=630",
+      "imagen_credito": "Página/12",
+      "relevancia": "Cubierto por Cronista, Ámbito, Página/12 y La Política Online.",
+      "que_paso": "Según el INDEC (vía El Cronista), en octubre las ventas en supermercados cayeron **2,2%** interanual y las de mayoristas **4,9%**, a precios constantes. Subieron 0,6% frente a septiembre en supermercados, cortando cuatro bajas seguidas. La confianza en el Gobierno de la Universidad Di Tella cayó 4,7% en diciembre y cerró 2026 en 1,94 puntos (escala de 0 a 5), el nivel más bajo de la gestión. Ámbito informa que la economía de la Ciudad cayó 2,5% interanual y que la pobreza porteña subió a 18,4%.",
+      "para_entenderlo": "Una **recesión técnica** es cuando la economía cae dos trimestres seguidos. A precios constantes quiere decir descontando la inflación: las ventas \"nominales\" crecieron 26,2% pero la inflación implícita fue de 29%, o sea que se vende menos cosas aunque la caja marque más pesos. Es lo mismo que con la mesada: si te suben de $10.000 a $12.000 pero el picadito cuesta el doble, comprás menos. Y el índice de **confianza** mide qué piensa la gente del Gobierno: es un termómetro, no una elección.",
+      "medios": [
+        { "medio": "El Cronista", "linea": "Economía y negocios, centro", "que_destaca": "Los números del INDEC: consumo, billeteras virtuales que ya superan al efectivo.", "tono": "Técnico", "url": "https://www.cronista.com/economia-politica/sin-repunte-el-consumo-en-supermercados-y-mayoristas-anoto-otra-caida-interanual-en-octubre/" },
+        { "medio": "Página/12", "linea": "Cercano al kirchnerismo", "que_destaca": "La caída de la confianza, con el titular \"se desplomó\".", "tono": "Crítico", "url": "https://www.pagina12.com.ar/2026/12/28/la-confianza-en-milei-se-desplomo-en-diciembre-y-toco-su-piso-desde-que-llego-al-gobierno/" },
+        { "medio": "Ámbito", "linea": "Economía y política, centro", "que_destaca": "Recesión técnica en CABA y pobreza porteña; también el dólar y las reservas. La CAC (cámara de comercio) reconoció la caída pero defendió el rumbo del modelo.", "tono": "Informativo", "url": "https://www.ambito.com/economia/la-caba-cayo-25-interanual-y-entro-recesion-tecnica-n6360444" }
+      ],
+      "en_que_difieren": "Los números son oficiales o de encuestas conocidas. La lectura cambia: el oficialismo y algunas cámaras empresarias defienden el rumbo y apuntan a la estabilidad de precios; la oposición lo lee como un fracaso del modelo. El riesgo país por debajo de 800 puntos y las reservas en niveles altos son los datos que el oficialismo suele poner en la otra balanza."
     }
   ],
   "breves": [
-    {
-      "texto": "La Corte Suprema cerró el año con 16.441 fallos, pero el 92,9% de los recursos del primer semestre fue declarado inadmisible; Rosenkrantz votó en disidencia 212 veces.",
-      "medio": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/en-dos-anos-con-tres-jueces-la-corte-suprema-firmo-mas-fallos-que-nunca-pero-crecieron-las-nid28122026/"
-    },
-    {
-      "texto": "Mariano Recalde propuso que el subte porteño sea gratis.",
-      "medio": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/mariano-recalde-propuso-que-el-subte-de-la-ciudad-de-buenos-aires-sea-gratis-nid27122026/"
-    },
-    {
-      "texto": "El crédito al agro llegó a un récord, con un salto del 42% en préstamos en dólares.",
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/campo/el-credito-al-alcanzo-un-record-83-billones-y-la-dolarizacion-del-financiamiento-es-la-mas-alta-25-anos-n6360026"
-    },
-    {
-      "texto": "Una encuesta midió a 8 dirigentes políticos: todos tienen más de 50% de imagen negativa.",
-      "medio": "Perfil",
-      "url": "https://www.perfil.com/politica/una-encuesta-midio-a-8-dirigentes-politicos-todos-registran-mas-del-50-de-imagen-negativa-amNHz8i3KdHC"
-    },
-    {
-      "texto": "Vencen pronto las multas de ARCA con los montos actuales: suben desde enero.",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/28/quedan-pocos-dias-para-pagar-las-multas-de-arca-sin-aumento-cuales-seran-los-montos-a-partir-de-enero/"
-    },
-    {
-      "texto": "La pirotecnia para Año Nuevo subió 25% y el sector espera igualar ventas de 2025.",
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/economia/pirotecnia-ano-nuevo-los-precios-subieron-un-25-y-el-sector-espera-igualar-las-ventas-2025-n6359900"
-    },
-    {
-      "texto": "Messi respondió el pedido de una nena que pidió ayuda para los inundados de Corrientes.",
-      "medio": "Ámbito",
-      "url": "https://www.ambito.com/informacion-general/lionel-messi-respondio-el-pedido-una-nena-que-pidio-ayuda-los-inundados-corrientes-n6360069"
-    },
-    {
-      "texto": "Los municipios bonaerenses más favorecidos por la obra pública 2027 despiertan acusaciones de discrecionalidad (según Infobae).",
-      "medio": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/28/obra-publica-en-pba-que-municipios-resultaron-mas-favorecidos-en-la-asignacion-de-fondos-para-2027/"
-    }
+    { "texto": "Villarruel dijo no saber si Milei será reelegido y sobre Trump: \"No creo en las alianzas de rodillas\".", "medio": "El Cronista", "url": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/" },
+    { "texto": "El Gobierno autorizó con condiciones la recontratación de empleados públicos que se fueron con baja acordada; mantiene la regla de un ingreso cada dos bajas.", "medio": "Infobae", "url": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/" },
+    { "texto": "La Libertad Avanza cerró un acuerdo en Chubut con el gobernador Ignacio Torres.", "medio": "Perfil", "url": "https://www.perfil.com/cordoba/chubut-la-libertad-avanza-cerro-un-acuerdo-con-ignacio-torres-a2LS86y0suMI" },
+    { "texto": "El oficialismo tuvo su mejor año en el Senado, con apoyo de la oposición dialoguista y Patricia Bullrich como canal de negociación.", "medio": "Infobae", "url": "https://www.infobae.com/politica/2026/12/29/el-oficialismo-logro-su-mejor-ano-en-el-senado-oposicion-dialoguista-clave-y-mediacion-estrategica-de-bullrich/" },
+    { "texto": "El Gobierno revirtió la reducción de subsidios energéticos focalizados prevista para 2027, por temor a la inflación.", "medio": "El Destape", "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-29-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261229061934" },
+    { "texto": "La economía de la Ciudad de Buenos Aires cayó 2,5% interanual y entró en recesión técnica; la pobreza porteña subió a 18,4%.", "medio": "Ámbito", "url": "https://www.ambito.com/economia/la-caba-cayo-25-interanual-y-entro-recesion-tecnica-n6360444" },
+    { "texto": "Milei recibió en Casa Rosada al historiador Niall Ferguson, cuyas declaraciones sobre Malvinas generaron polémica.", "medio": "El Destape", "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-29-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261229061934" },
+    { "texto": "Hackearon los mails del ministro de Defensa y de dos generales del Ejército; el Gobierno tiene una sospecha.", "medio": "Infobae", "url": "https://www.infobae.com/politica/2026/12/28/hackearon-los-mails-del-ministro-de-defensa-y-de-dos-generales-del-ejercito-la-sospecha-del-gobierno/" }
   ],
   "diccionario": [
-    {
-      "termino": "Escudo de las Américas",
-      "explicacion": "Alianza de seguridad que armó Trump con mandatarios de unos 14 países. Algo así como el grupo de WhatsApp del barrio, pero con aviones."
-    },
-    {
-      "termino": "Offshore",
-      "explicacion": "Empresa abierta en otro país donde es más fácil mantener en reserva quién es el dueño. No es ilegal por sí sola, pero cuando aparece en una nota, siempre hay preguntas."
-    },
-    {
-      "termino": "Paritarias",
-      "explicacion": "Negociación entre sindicatos y empresas para fijar cuánto suben los sueldos. Como cuando el curso negocia el viaje de egresados, pero con convenios."
-    },
-    {
-      "termino": "PASO",
-      "explicacion": "Primarias abiertas: una votación previa donde los partidos definen quién los representa. La previa antes del partido."
-    },
-    {
-      "termino": "Interanual",
-      "explicacion": "Comparar un mes con el mismo mes del año pasado, para no confundir una caída real con la temporada."
-    },
-    {
-      "termino": "Riesgo país",
-      "explicacion": "El termómetro de la desconfianza: cuánto más paga la deuda argentina que la de EE.UU. Si baja, el mercado confía más."
-    }
+    { "termino": "Escudo de las Américas", "explicacion": "Alianza de seguridad que impulsa Trump con países del continente contra cárteles y la influencia de China. Es como un grupo de WhatsApp de líderes, pero con aviones." },
+    { "termino": "Sobreseimiento", "explicacion": "Cuando la Justicia cierra una causa para alguien porque no ve delito. No es lo mismo que ser declarado inocente tras un juicio, aunque en la práctica cierra el tema." },
+    { "termino": "Paritaria", "explicacion": "La negociación del aumento de sueldo entre sindicato, empresa y Gobierno. Como pactar la hora de salida con todo el curso: nadie sale 100% conforme." },
+    { "termino": "Recesión técnica", "explicacion": "Cuando la economía cae dos trimestres seguidos. Como repetir dos bimestres: no es la catástrofe, pero ya prende la alarma." },
+    { "termino": "ATN", "explicacion": "Aportes del Tesoro Nacional: plata que Nación puede mandar a una provincia en una emergencia. Sirven para una crecida, y también para la rosca." },
+    { "termino": "SIDE", "explicacion": "Secretaría de Inteligencia del Estado: el organismo de espionaje y análisis. Se supone que sabe todo; por eso importa quién la maneja." }
   ],
   "para_la_mesa": [
-    {
-      "tema": "¿Tiene que apoyar Argentina un ataque militar de EE.UU. a Cuba?",
-      "dato": "Milei lo respaldó en X ('obligación moral') y viaja hoy a cenar con Trump; nadie anunció que Argentina vaya a aportar tropas o dinero.",
-      "posturas": "Quienes lo apoyan dicen que Cuba es una dictadura y que Argentina debe alinearse con EE.UU. Quienes lo critican dicen que se pone en riesgo la paz regional y que no es nuestra pelea."
-    },
-    {
-      "tema": "¿Estaba el Estado preparado para las inundaciones?",
-      "dato": "Fuerza Suma denuncia $339.993 millones sin aplicar en el fondo hídrico y 15 de 24 obras frenadas; el peronismo pide $1,2 billones. El Gobierno dice que la asistencia continúa y que El Niño es un fenómeno extraordinario.",
-      "posturas": "Unos dicen que faltó prevención por el recorte; otros, que es una crisis climática enorme y que el Estado no puede evitar todo."
-    },
-    {
-      "tema": "¿Se está recuperando el consumo?",
-      "dato": "Cayó 6,7% interanual en octubre-noviembre, menos que el 7,5% anterior; acumula -2,3% en el año.",
-      "posturas": "El oficialismo marca la mejora gradual y la estabilidad; la oposición y los gremios, la pérdida de poder de compra."
-    }
+    { "tema": "¿Está bien que Milei viaje a apoyar a Trump después del ataque a Cuba?", "dato": "Argentina no puede mandar tropas al exterior sin autorización del Congreso; hoy el respaldo es solo diplomático. El viaje fue decidido horas antes del ataque, según Infobae.", "posturas": "Del lado del Gobierno: es defender la libertad frente a una dictadura y fortalecer una alianza clave para conseguir financiamiento. Del lado opositor: es subordinarse a Trump y desviar la atención de la economía." },
+    { "tema": "¿Sirve que el Gobierno se siente con la CGT?", "dato": "Es la primera reunión oficial de Milei con la central; el Gobierno liberó $426.000 millones para obras sociales el día del paro de cuatro horas.", "posturas": "Unos dicen que es un cambio hacia el diálogo en un año electoral; otros que es una medida para bajar la tensión sin cambiar el rumbo. La CGT dice que \"dialogar no significa ceder\"." },
+    { "tema": "¿Qué hay que hacer con las inundaciones del Litoral?", "dato": "Según La Política Online, un fondo hídrico tenía unos $340.000 millones sin ejecutar (junio de 2026) y las provincias reclaman ATN; el Gobierno dice que mantiene la ayuda.", "posturas": "La oposición pide ejecutar obras y repartir más fondos. El Gobierno sostiene el orden fiscal y que ayuda donde es crítico. Lo que nadie discute: hay miles de familias evacuadas." }
   ],
   "fuentes": [
-    {
-      "medio": "La Nación",
-      "titulo": "Milei respaldó el ataque de EE.UU. a Cuba",
-      "url": "https://www.lanacion.com.ar/politica/milei-respaldo-el-ataque-de-estados-unidos-a-cuba-es-un-imperativo-categorico-nid28122026/"
-    },
-    {
-      "medio": "Perfil",
-      "titulo": "Trump anunció 32 bombas contra Cuba",
-      "url": "https://www.perfil.com/politica/donald-trump-anuncio-que-estados-unidos-lanzo-32-bombas-contra-cuba-anIBI0i0k9aq"
-    },
-    {
-      "medio": "Infobae",
-      "titulo": "Milei viajará a EE.UU. por el Escudo de las Américas",
-      "url": "https://www.infobae.com/politica/2026/12/28/en-medio-de-las-tensiones-con-cuba-javier-milei-volvera-a-viajar-a-los-estados-unidos-para-participar-de-una-cena-del-escudo-de-las-americas/"
-    },
-    {
-      "medio": "Página/12",
-      "titulo": "Ataque de EE.UU. a Cuba: ofensiva y repercusiones",
-      "url": "https://www.pagina12.com.ar/2026/12/28/ataque-de-estados-unidos-a-cuba-la-ofensiva-las-declaraciones-de-trump-y-las-repercusiones/"
-    },
-    {
-      "medio": "Página/12",
-      "titulo": "Milei pone en riesgo la paz en América Latina",
-      "url": "https://www.pagina12.com.ar/2026/12/28/milei-pone-en-riesgo-la-paz-en-america-latina-2/"
-    },
-    {
-      "medio": "Infobae",
-      "titulo": "Buques de la Armada paraguaya por inundaciones",
-      "url": "https://www.infobae.com/politica/2026/12/27/el-gobierno-autorizo-el-ingreso-de-buques-de-la-armada-paraguaya-a-territorio-argentino-por-las-inundaciones/"
-    },
-    {
-      "medio": "Página/12",
-      "titulo": "El peronismo exige fondos por 1,2 billones",
-      "url": "https://www.pagina12.com.ar/2026/12/27/el-peronismo-exige-fondos-por-12-billones-para-las-provincias-inundadas/"
-    },
-    {
-      "medio": "El Destape",
-      "titulo": "Obras hídricas paralizadas y $340.000 millones sin ejecutar",
-      "url": "https://www.eldestapeweb.com/politica/inundaciones-denuncian-hay-15-obras-hidricas-paralizadas-casi-340-000-millones-ejecutar-20261227154029"
-    },
-    {
-      "medio": "Infobae",
-      "titulo": "Santilli sobre Bullrich, Cuba e inundaciones",
-      "url": "https://www.infobae.com/politica/2026/12/28/diego-santilli-hablo-de-la-relacion-entre-el-gobierno-y-patricia-bullrich-es-la-socia-politica-del-presidente/"
-    },
-    {
-      "medio": "Perfil",
-      "titulo": "La CGT prepara su reunión con Pettovello",
-      "url": "https://www.perfil.com/politica/la-cgt-prepara-su-reunion-con-pettovello-en-medio-de-las-internas-y-la-presion-por-los-salarios-aAq0W0X5TPxP"
-    },
-    {
-      "medio": "La Nación",
-      "titulo": "El jefe de la SIDE y los departamentos en Miami",
-      "url": "https://www.lanacion.com.ar/politica/el-jefe-de-la-side-firmo-la-venta-de-tres-departamentos-en-miami-ligados-a-una-offshore-de-miguel-nid28122026/"
-    },
-    {
-      "medio": "Ámbito",
-      "titulo": "El consumo masivo cayó 6,7% en octubre-noviembre",
-      "url": "https://www.ambito.com/economia/el-consumo-masivo-cayo-67-octubre-y-noviembre-y-acumula-una-baja-del-23-2026-n6360132"
-    },
-    {
-      "medio": "Infobae",
-      "titulo": "China casi supera a Brasil como principal socio comercial",
-      "url": "https://www.infobae.com/economia/2026/12/28/china-quedo-a-un-paso-de-superar-a-brasil-como-principal-socio-comercial-de-la-argentina/"
-    },
-    {
-      "medio": "La Nación",
-      "titulo": "Reino Unido elude confirmar medidas por la ley Malvinas",
-      "url": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/"
-    },
-    {
-      "medio": "Infobae",
-      "titulo": "El Gobierno encara la última semana de 2026",
-      "url": "https://www.infobae.com/politica/2026/12/28/el-gobierno-encara-la-ultima-semana-de-2026-y-se-prepara-para-un-enero-electoral/"
-    },
-    {
-      "medio": "La Nación",
-      "titulo": "Balance de la Corte Suprema con tres jueces",
-      "url": "https://www.lanacion.com.ar/politica/en-dos-anos-con-tres-jueces-la-corte-suprema-firmo-mas-fallos-que-nunca-pero-crecieron-las-nid28122026/"
-    },
-    {
-      "medio": "Ámbito",
-      "titulo": "Dólar hoy: cotizaciones del lunes 28 de diciembre",
-      "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-28-diciembre-n6360095"
-    },
-    {
-      "medio": "El Destape",
-      "titulo": "Portada de política (Milei y Cuba, inundaciones, CGT)",
-      "url": "https://www.eldestapeweb.com/politica"
-    }
+    { "medio": "Infobae", "titulo": "Milei llegó a EE.UU. para respaldar a Trump", "url": "https://www.infobae.com/politica/2026/12/29/javier-milei-viaja-a-estados-unidos-para-respaldar-a-trump-en-medio-de-la-ofensiva-contra-cuba/" },
+    { "medio": "Infobae", "titulo": "El oficialismo refuerza su discurso tras el ataque a Cuba", "url": "https://www.infobae.com/politica/2026/12/29/el-oficialismo-refuerza-su-discurso-frente-al-impacto-del-ataque-a-cuba-y-hasta-suma-un-visible-trazo-de-campana/" },
+    { "medio": "Infobae", "titulo": "Recontratación de empleados públicos", "url": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/" },
+    { "medio": "Infobae", "titulo": "Balance del oficialismo en el Senado", "url": "https://www.infobae.com/politica/2026/12/29/el-oficialismo-logro-su-mejor-ano-en-el-senado-oposicion-dialoguista-clave-y-mediacion-estrategica-de-bullrich/" },
+    { "medio": "Infobae", "titulo": "Situación de las inundaciones en el Litoral", "url": "https://www.infobae.com/sociedad/2026/12/27/miles-de-evacuados-70-ciudades-afectadas-y-el-agua-que-sigue-subiendo-la-situacion-de-las-provincias-por-el-nino/" },
+    { "medio": "Ámbito", "titulo": "Gobierno recibe a la CGT por primera vez", "url": "https://www.ambito.com/politica/cambio-politico-dias-del-ultimo-paro-el-gobierno-javier-milei-recibe-la-cgt-primera-vez-n6360460" },
+    { "medio": "Ámbito", "titulo": "Plan de ciudadanía por inversión", "url": "https://www.ambito.com/economia/el-gobierno-activa-el-plan-venta-ciudadania-aporte-us500000-compra-un-bono-y-promocion-familiar-n6360475" },
+    { "medio": "Ámbito", "titulo": "BCRA sin compras y reservas", "url": "https://www.ambito.com/finanzas/el-bcra-no-compro-dolares-segunda-rueda-al-hilo-y-las-reservas-anotaron-la-mayor-baja-casi-un-mes-n6360410" },
+    { "medio": "Ámbito", "titulo": "Portada de Economía", "url": "https://www.ambito.com/economia" },
+    { "medio": "La Nación", "titulo": "Gobierno sostiene a Auguadra en la SIDE", "url": "https://www.lanacion.com.ar/politica/el-gobierno-sostiene-a-auguadra-al-frente-de-la-side-pese-a-las-revelaciones-sobre-su-vinculo-con-nid28122026/" },
+    { "medio": "La Nación", "titulo": "Milei y Bullrich y la primera vuelta 2027", "url": "https://www.lanacion.com.ar/politica/milei-y-bullrich-con-la-primera-vuelta-en-la-mira-de-los-canones-electorales-nid29122026/" },
+    { "medio": "Página/12", "titulo": "Ataque de EE.UU. a Cuba y repercusiones", "url": "https://www.pagina12.com.ar/2026/12/28/ataque-de-estados-unidos-a-cuba-la-ofensiva-las-declaraciones-de-trump-y-las-repercusiones/" },
+    { "medio": "Página/12", "titulo": "$LIBRA y la Corte", "url": "https://www.pagina12.com.ar/2026/12/28/libra-los-damnificados-apuntan-a-la-corte-tras-el-sincericidio-de-milei/" },
+    { "medio": "Página/12", "titulo": "Confianza en el Gobierno (Di Tella)", "url": "https://www.pagina12.com.ar/2026/12/28/la-confianza-en-milei-se-desplomo-en-diciembre-y-toco-su-piso-desde-que-llego-al-gobierno/" },
+    { "medio": "Perfil", "titulo": "Trump anunció 32 bombas contra Cuba", "url": "https://www.perfil.com/politica/donald-trump-anuncio-que-estados-unidos-lanzo-32-bombas-contra-cuba-anIBI0i0k9aq" },
+    { "medio": "Perfil", "titulo": "La CGT se reúne con Pettovello", "url": "https://www.perfil.com/politica/la-cgt-se-reune-por-primera-vez-con-pettovello-y-le-reclamara-paritarias-libres-y-medidas-por-el-empleo-a0ucv2i5jLFa" },
+    { "medio": "Perfil", "titulo": "La CGT cruzó a Trump por el bombardeo", "url": "https://www.perfil.com/politica/la-cgt-cruzo-a-trump-por-el-bombardeo-a-cuba-aWDc15q3SY9m" },
+    { "medio": "La Política Online", "titulo": "Fondo contra inundaciones", "url": "https://www.lapoliticaonline.com/politica/el-gobierno-retiene-340-mil-millones-del-fondo-contra-inundaciones-el-85-esta-colocado-en-letras-del-tesoro/" },
+    { "medio": "El Cronista", "titulo": "Consumo en supermercados (INDEC)", "url": "https://www.cronista.com/economia-politica/sin-repunte-el-consumo-en-supermercados-y-mayoristas-anoto-otra-caida-interanual-en-octubre/" },
+    { "medio": "El Cronista", "titulo": "Villarruel y la reelección de Milei", "url": "https://www.cronista.com/economia-politica/victoria-villarruel-puso-en-duda-la-reeleccion-de-milei-y-advirtio-sobre-su-alineamiento-con-trump-no-creo-en-las-alianzas-de-rodillas/" },
+    { "medio": "El Destape", "titulo": "Milei y sus medidas en vivo, 29/12", "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-29-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261229061934" },
+    { "medio": "Tiempo Argentino", "titulo": "Milei y el respaldo de EE.UU. para 2027", "url": "https://www.tiempoar.com.ar/ta_article/milei-profundiza-las-relaciones-carnales-con-trump-a-la-espera-de-un-nuevo-salvataje-para-el-2027" }
   ]
 }
