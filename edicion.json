@@ -1,180 +1,523 @@
 {
-  "fecha": "2026-12-31",
-  "fecha_larga": "Jueves 31 de diciembre de 2026",
-  "en_30_segundos": "Último día del año y Milei sigue en el centro del ring: apoyó \"fervientemente\" a Trump por Cuba, dejó a Argentina casi sola en la región y la frase del \"patio trasero\" de un funcionario norteamericano encendió a la oposición. En la economía, el dólar mayorista cerró 2026 en $1.630 y el riesgo país en 801 puntos, con un vencimiento de deuda de unos US$4.400 millones el 9 de enero. Y en lo chiquito pero picante, Milei y el senador Gerardo Zamora se pelearon por un video de baile que resultó ser de marzo.",
+  "fecha": "2027-01-01",
+  "fecha_larga": "Viernes 1 de enero de 2027",
+  "en_30_segundos": "Hoy es feriado de Año Nuevo y el Presidente arrancó 2027 con un mensaje en X: prometió menos inflación y que \"lo más difícil ya lo hicimos juntos\". Mientras tanto, el Gobierno quedó casi solo en la región por apoyar el ataque de Estados Unidos a Cuba, y se filtraron miles de tarjetas de crédito por un hackeo a Prisma. Arranca el año electoral: en octubre se vota presidente y todos se están acomodando.",
   "numeros": [
-    { "label": "Dólar mayorista", "valor": "$1.630", "nota": "+$1 vs. el martes; +12% en 2026 (+$175)" },
-    { "label": "Dólar blue", "valor": "$1.715", "nota": "-$5 en la jornada. El oficial en el Banco Nación: $1.655" },
-    { "label": "Riesgo país", "valor": "801 puntos", "nota": "Arrancó 2026 en 569 y pasó los 1.100 en noviembre" },
-    { "label": "Reservas brutas del BCRA", "valor": "US$50.359 M", "nota": "Cayeron US$2.619 M el último día; el Gobierno dice que es un movimiento de fin de mes que se revierte el lunes" },
-    { "label": "Compras del BCRA en 2026", "valor": "US$17.148 M", "nota": "Segunda mayor cifra desde 2003, detrás de los US$18.710 M de 2024" }
+    {
+      "label": "Dólar mayorista",
+      "valor": "$1.628",
+      "nota": "Cierre del 30/12; hoy no hay mercado. Subió ~12% en 2026."
+    },
+    {
+      "label": "Dólar blue",
+      "valor": "$1.715",
+      "nota": "-$5 el 30/12 (el récord nominal fue $1.720 el 28/12)."
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "810 puntos",
+      "nota": "Medición JP Morgan del 30/12. Subió 250 puntos en 2026. Ámbito lo ubica en 801 al cierre."
+    },
+    {
+      "label": "Reservas del BCRA",
+      "valor": "USD 50.359 M",
+      "nota": "Cierre del 30/12, según Perfil. Crecieron USD 9.194 M en el año."
+    },
+    {
+      "label": "Inflación de diciembre (estimada)",
+      "valor": "1,5% a 1,6%",
+      "nota": "Estimación de consultoras; el INDEC todavía no la publicó."
+    }
   ],
   "agenda": [
-    { "hora": "Hoy, 31/12", "que": "Cierre de año en los mercados y última rueda de 2026", "por_que": "Es el cierre de las cuentas del año: el Merval terminó 2026 con una caída cercana al 25% en dólares, según Ámbito. Un año bursátil para guardar en el cajón de los recuerdos. Fuente: Ámbito." },
-    { "hora": "1 de enero", "que": "Entran en vigencia los nuevos cuadros tarifarios de luz y gas", "por_que": "Para Edenor y Edesur el componente de distribución sube 0,91% y 0,84%; los hogares con subsidio tienen descuentos extra de 23% (luz) y 25% (gas) en el consumo base. Arrancás el año con la boleta nueva, como el que estrena útiles. Fuente: Ámbito." },
-    { "hora": "Enero", "que": "La banda cambiaria se actualiza 1,5% mensual (antes 2,2%)", "por_que": "El techo del dólar oficial hoy está en $2.031,45, un 24,6% por encima del mayorista. Es como el techo de la pelopincho: el agua (el dólar) sube hasta ahí y no más. Fuente: Ámbito." },
-    { "hora": "9 de enero", "que": "Vencimiento de unos US$4.400 millones de deuda en Bonares y Globales", "por_que": "Si se paga en tiempo y forma, podría mejorar el precio de los bonos. Es la cuota grande que el país tiene que poner sí o sí, como la expensa que no se negocia. Fuente: Ámbito." },
-    { "hora": "Febrero", "que": "El Senado debe tratar la Ley Malvinas, que ya aprobó Diputados", "por_que": "Pendiente de la agenda legislativa 2027. Sumado al acuerdo comercial con Estados Unidos, es lo que queda en la cola del Congreso. Fuente: La Nación." }
+    {
+      "hora": "Hoy",
+      "que": "Feriado de Año Nuevo: no hay mercados ni trámites",
+      "por_que": "Bancos y Bolsa cerrados; el dólar y el riesgo país se miran recién el lunes. Las tarjetas bloqueadas por el hackeo se siguen reimprimiendo igual. Fuente: Ámbito."
+    },
+    {
+      "hora": "Lunes 4/1",
+      "que": "Milei vuelve a la agenda oficial",
+      "por_que": "Según La Nación, el Presidente pausó la agenda hasta el lunes y no se toma vacaciones en el verano. Es el fin de la previa. Fuente: La Nación."
+    },
+    {
+      "hora": "9/1",
+      "que": "Vencimiento de bonos en dólares",
+      "por_que": "Ámbito indica que ese pago ya está cubierto. Es como tener la cuota del celular ya depositada antes de que llegue el débito. Fuente: Ámbito."
+    },
+    {
+      "hora": "Mediados de enero (fecha a confirmar)",
+      "que": "El INDEC publica la inflación de diciembre y del año",
+      "por_que": "Las consultoras esperan 1,5%-1,6% mensual y cerca de 30% anual. Es la 'nota' real contra la que se comparan las estimaciones. Fuente: Ámbito."
+    },
+    {
+      "hora": "Enero",
+      "que": "El juez habilitó la feria judicial para el caso Adorni",
+      "por_que": "Los tribunales suelen parar en enero, pero esta causa sigue activa. Fuente: La Nación."
+    },
+    {
+      "hora": "Febrero",
+      "que": "Sesiones extraordinarias del Congreso: ley Malvinas y acuerdo comercial con EE.UU. (ARTI)",
+      "por_que": "Quedaron pendientes del año pasado. Fuente: La Nación."
+    },
+    {
+      "hora": "14/2 y 21/3",
+      "que": "Elecciones provinciales en Neuquén y Chubut",
+      "por_que": "Son las primeras pruebas del año electoral. Fuente: Perfil."
+    },
+    {
+      "hora": "24/10",
+      "que": "Elección presidencial",
+      "por_que": "Sin PASO y con Boleta Única de Papel. Lo que pase hasta ahí es, básicamente, el torneo previo. Fuente: Perfil."
+    }
   ],
   "noticias": [
     {
       "seccion": "Política",
-      "titulo": "Milei respalda a Trump en Cuba y el Gobierno queda casi solo en la región",
-      "bajada": "El Presidente viajó a Mar-a-Lago, dijo que apoya \"fervientemente\" las decisiones de Trump y Brasil y Uruguay, socios del Mercosur, pensaron lo contrario. La foto ya es tema de debate.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/el-presidente-donald-trump-dialoga-con-el-MLREWT2OXRCPHP5CTJIK2WY7CM.jpg?auth=76a5e088fa09327e5e8a9f3300ffb385d96b2df49eb8b81e072d013c689e19a7&width=1200&height=675&quality=70&smart=true",
-      "imagen_credito": "La Nación",
-      "relevancia": "Arriba en La Nación (nota en vivo principal), Página/12 (varias notas) e Infobae (sección Cuba), entre los medios que pude abrir.",
-      "que_paso": "Javier Milei, presidente de la Nación, viajó a Palm Beach, Florida, acompañado por el canciller Pablo Quirno, y se sentó junto a Donald Trump en la reunión del \"Escudo de las Américas\" en Mar-a-Lago, tras los ataques de Estados Unidos a instalaciones militares cubanas. Dijo: \"Apoyo fervientemente las decisiones de Trump respecto a Cuba\" y, según Página/12, describió al gobierno cubano como \"un factor desestabilizador y de terror\". Según La Nación, el respaldo dejó al Gobierno casi solo en organismos internacionales; Brasil y Uruguay rechazaron la operación. El presidente cubano, Miguel Díaz-Canel, respondió: \"Ninguna agresión nos va a dividir\". Estuvo poco más de 24 horas en Estados Unidos.",
-      "para_entenderlo": "Argentina tiene un acuerdo de alineamiento con Estados Unidos que Milei defiende como una apuesta estratégica; sus críticos dicen que es seguir a Washington sin pedir nada a cambio. **Cuba** está bajo embargo de EE.UU. desde hace décadas y es un tema que divide a América Latina desde la Guerra Fría. **Mercosur** es el bloque comercial con Brasil, Uruguay y Paraguay: que dos socios piensen distinto al Gobierno importa porque son los principales compradores de lo que exporta Argentina. Pensalo como el grupo de WhatsApp del curso: si todos votan una cosa y tu delegado vota la contraria en la reunión con el director, algo hay que explicar después. Eso no quiere decir que esté bien o mal; lo que cambia es con quién hablás de comercio mañana.",
+      "titulo": "Milei abre 2027: \"Lo más difícil ya lo hicimos juntos\"",
+      "bajada": "El Presidente pasó Año Nuevo en Olivos y lanzó un mensaje en X con promesas para el año electoral. Reconoció que la recuperación todavía no llegó a todos los hogares.",
+      "imagen": "https://media.perfil.com/prod/images/hero/4f183327a634-milei.webp",
+      "imagen_credito": "Perfil",
+      "relevancia": "En portada de política de Infobae, La Nación y Perfil este 1 de enero (no pude verificar el ranking de lo más leído).",
+      "que_paso": "Milei publicó en X un mensaje de fin de año. Dijo: \"Lo más difícil ya lo hicimos juntos. Lo mejor de nuestra historia todavía está por escribirse\" y \"El 2027 va a ser mejor que el 2026\". Atribuyó los avances al superávit fiscal, la baja de impuestos, la acumulación de reservas, la desregulación y el fin de las restricciones cambiarias. Anticipó más baja de la inflación y recuperación de salarios y jubilaciones. Condicionó el futuro a las elecciones: \"Si en octubre ratificamos el rumbo, 2028 puede ser histórico\". Según Perfil, pasó la Nochevieja en la Quinta de Olivos solo con su asistente personal, Mario Suli.\n\nAdemás reconoció que la estabilización no llegó con la misma intensidad a todos los hogares. El texto no trae cifras concretas de inflación, salarios ni PBI.",
+      "para_entenderlo": "Un mensaje de Año Nuevo suena a saludo, pero en un año electoral también es el primer spot de campaña. Fijate los términos: el **superávit fiscal** es cuando el Estado gasta menos de lo que recauda, como un pibe que se gasta menos de la mesada de lo que le da su abuela y encima le sobra. El **RIGI** (Régimen de Incentivo para Grandes Inversiones) da beneficios impositivos a quienes invierten montos enormes en el país. Las **restricciones cambiarias** (el famoso **cepo**) eran los límites para comprar dólares; hoy ya no están para las personas.\n\nPor qué importa en tu casa: si el sueldo le gana o no le gana a los precios es el tema que más se va a discutir en la mesa este año. Milei dice que va en camino; la oposición dice que la gente \"la está pasando mal\". Las dos cosas se pueden discutir con datos, y los datos de inflación de diciembre salen en unos días.",
       "medios": [
-        { "medio": "La Nación", "linea": "Centroderecha, liberal, histórico diario de referencia", "que_destaca": "Cita textual de Milei y el aislamiento del Gobierno ante Brasil y Uruguay; incluye el posteo viral con error gramatical. Mantiene un tono descriptivo.", "tono": "Informativo, con foco en las consecuencias diplomáticas", "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/" },
-        { "medio": "Página/12", "linea": "Cercano al kirchnerismo y al peronismo, de centroizquierda", "que_destaca": "Encuadra la foto como \"servilismo y obsecuencia\"; destaca que el mundo condena el ataque a Cuba y la marcha en La Habana. No profundiza en la justificación de EE.UU.", "tono": "Muy crítico del Gobierno", "url": "https://www.pagina12.com.ar/2026/12/30/mientras-el-mundo-condena-el-ataque-a-cuba-milei-se-saca-fotos-con-trump/" },
-        { "medio": "Infobae", "linea": "Masivo, de centro / centroderecha", "que_destaca": "En su portada prioriza la versión de EE.UU.: defensa de la operación, notificación de Trump al Congreso y alerta de seguridad de la embajada. El tema Milei-Cuba aparece menos que el cruce con Zamora.", "tono": "Descriptivo, más centrado en la mirada norteamericana", "url": "https://www.infobae.com/" }
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "Las frases textuales del Presidente y sus promesas (menos inflación, recuperación de salarios y jubilaciones). Señala que no hay cifras en el mensaje.",
+          "tono": "Informativo, cercano a la fuente oficial",
+          "url": "https://www.infobae.com/politica/2027/01/01/en-su-saludo-de-fin-de-ano-milei-prometio-menos-inflacion-y-recuperacion-de-salarios-y-jubilaciones-lo-mas-dificil-ya-lo-hicimos-juntos/"
+        },
+        {
+          "medio": "Perfil",
+          "linea": "Centro, independiente",
+          "que_destaca": "La postal de Milei en Olivos con su asistente y el contexto de la reelección. En su portada pone que el Presidente admite que \"millones aún esperan\" la recuperación.",
+          "tono": "Descriptivo, con foco en lo personal y lo electoral",
+          "url": "https://www.perfil.com/politica/milei-recibio-el-2027-en-soledad-en-olivos-el-ano-en-que-buscara-la-reeleccion-aB0Mx2V1Sj4M"
+        },
+        {
+          "medio": "El Destape",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "Le da voz al ministro bonaerense Carlos Bianco, que dice \"Argentina está en recesión\" y que la baja de inflación es un \"logro parcial\" a costa del empleo y el salario.",
+          "tono": "Crítico del Gobierno",
+          "url": "https://www.eldestapeweb.com/politica/bianco-critico-modelo-economico-javier-milei-argentina-esta-recesion-20261231110436"
+        },
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "Cubre el mensaje en su portada y marca que el Presidente no se toma vacaciones y pausa la agenda hasta el lunes. Sobre Villarruel, destaca que usó su saludo para marcar distancia.",
+          "tono": "Institucional, de agenda política",
+          "url": "https://www.lanacion.com.ar/politica/victoria-villarruel-aprovecho-su-mensaje-de-ano-nuevo-para-apuntar-contra-milei-nid31122026/"
+        }
       ],
-      "en_que_difieren": "Los hechos coinciden: Milei estuvo en Mar-a-Lago, respaldó a Trump y Brasil y Uruguay rechazaron la operación. La interpretación es lo que cambia: para Página/12 es sumisión; para el oficialismo (según sus propias declaraciones) es alinearse con un aliado estratégico contra un régimen que consideran autoritario. Infobae pone casi todo el foco en el lado norteamericano."
+      "en_que_difieren": "Hechos: Milei publicó el mensaje, dijo esas frases y reconoció que la recuperación no llega a todos. Interpretaciones: para el oficialismo es un balance de que \"lo difícil\" ya pasó; para Bianco, la economía está en recesión y la inflación bajó a costa del empleo. Ojo: la cifra de Bianco sobre el \"23%\" que atribuye a Kicillof y el \"31% al 33%\" actual no aclara qué período ni indicador mide."
     },
     {
-      "seccion": "Política",
-      "titulo": "\"Este es nuestro patio trasero\": la frase de Stephen Miller que incomoda a la región",
-      "bajada": "Un funcionario de Trump la dijo con Milei a pocos metros. El canciller dice que no hablaba de América Latina; la oposición la leyó al revés.",
+      "seccion": "Política exterior",
+      "titulo": "Cuba, Trump y el \"patio trasero\": el Gobierno queda casi solo en la región",
+      "bajada": "Milei respaldó el ataque de Estados Unidos a Cuba y se sentó junto a Trump en Mar-a-Lago, donde un funcionario dijo \"este es nuestro patio trasero\". Brasil, México y Canadá lo condenaron.",
       "imagen": "https://www.lanacion.com.ar/resizer/v2/donald-trump-con-stephen-LZUQEPC3JBGQDGQGNMYDXJ7O7Y.jpg?auth=7d876c6dd563a9dd5059e5fdfc0170c919b58773d2f846f06ab3e10a70c7d294&width=1200&height=800&quality=70&smart=true",
       "imagen_credito": "La Nación",
-      "relevancia": "En La Nación y Página/12; sin cobertura equivalente en la portada de Infobae que revisé.",
-      "que_paso": "Stephen Miller, jefe de Gabinete de la Casa Blanca, dijo en la reunión del Escudo de las Américas: \"Este es nuestro barrio, este es nuestro patio trasero, esta es nuestra región\". El canciller Pablo Quirno respondió que sería un \"error\" pensar que hablaba de América Latina: según él se refería \"a todo el hemisferio occidental\". Santiago Oría, director de Realización Audiovisual de la Presidencia, escribió en X que en Estados Unidos \"backyard\" tiene \"una connotación totalmente positiva\". Página/12 informa que hubo un \"fuerte repudio\" opositor, aunque en la nota que pude abrir no hay nombres ni citas.",
-      "para_entenderlo": "\"Patio trasero\" es una expresión histórica ligada a la **Doctrina Monroe** (1823), la idea de que América es zona de influencia de EE.UU. En América Latina suena a \"somos de ustedes\". Para los norteamericanos puede sonar como \"nuestro jardín de la casa\". Es como si en la previa alguien dice \"esta es mi casa\": depende de si lo decís entre amigos o como dueño. Por eso la palabra pesa más que el significado del diccionario.",
+      "relevancia": "En las portadas de política de La Nación, Página/12, El Destape y Perfil en las últimas 48 horas; es el tema con más cruces entre oficialismo y oposición.",
+      "que_paso": "Estados Unidos lanzó una ofensiva militar contra instalaciones de Cuba. Milei la respaldó, calificó al régimen de Miguel Díaz-Canel de \"dictadura sangrienta\" y participó en Mar-a-Lago de la cumbre Escudo de las Américas. Allí el jefe de Gabinete de la Casa Blanca, Stephen Miller, dijo: \"este es nuestro barrio, este es nuestro patio trasero, esta es nuestra región, acá es donde vivimos\". El canciller Pablo Quirno respondió que se refería a todo el hemisferio occidental, no a América Latina.\n\nSegún La Nación, Brasil, México y Canadá condenaron el ataque; Uruguay no logró consenso en la CELAC; y solo Colombia respaldó a EE.UU. sin críticas. Perfil reporta que un informe de la CIA concluye que los drones cubanos no alcanzan territorio continental de EE.UU., algo que Trump no había presentado con pruebas públicas.",
+      "para_entenderlo": "**Escudo de las Américas** es un foro regional que impulsa Trump, una especie de \"grupo de WhatsApp\" de presidentes alineados con EE.UU. Argentina está adentro y se sacó la foto. **Patio trasero** es una expresión histórica que se usa para decir que una región es zona de influencia de una potencia; por eso cayó mal a muchos, aunque el Gobierno dice que en inglés (\"backyard\") suena más a hogar.\n\nPor qué te importa: la política exterior se traduce en comercio y plata. El Gobierno está negociando un acuerdo comercial con EE.UU. (**ARTI**), pero Brasil es nuestro principal socio en el Mercosur. Estar a bien con uno y distanciado del otro tiene costos y beneficios, y eso es lo que se discute.",
       "medios": [
-        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "Reproduce la frase completa y las explicaciones oficiales de Quirno y Oría. No incluye reacciones opositoras en la nota que abrí.", "tono": "Informativo, equilibrado", "url": "https://www.lanacion.com.ar/politica/polemica-por-la-frase-de-un-funcionario-de-trump-en-el-escudo-de-las-americas-este-es-nuestro-patio-nid30122026/" },
-        { "medio": "Página/12", "linea": "Cercano al kirchnerismo", "que_destaca": "Titula el \"rechazo opositor a EE.UU. y a Milei\" y habla de \"complicidad\" del Presidente. Del cuerpo de la nota solo pude ver el titular y la bajada.", "tono": "Crítico del Gobierno", "url": "https://www.pagina12.com.ar/2026/12/31/rechazo-opositor-a-ee-uu-y-milei/" }
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "Que el Gobierno queda aislado en organismos internacionales y en el Mercosur; cita a un diplomático: \"Milei necesita a Trump para reelegir el año que viene\". También recoge la aclaración oficial de Quirno.",
+          "tono": "Analítico, con cautela sobre el costo diplomático",
+          "url": "https://www.lanacion.com.ar/politica/con-el-apoyo-a-donald-trump-por-el-ataque-a-cuba-el-gobierno-queda-aislado-en-los-organismos-nid30122026/"
+        },
+        {
+          "medio": "Perfil",
+          "linea": "Centro, independiente",
+          "que_destaca": "Informe de la CIA que contradice la justificación de Trump sobre los drones cubanos.",
+          "tono": "Informativo, con foco en la evidencia",
+          "url": "https://www.perfil.com/internacional/un-informe-de-la-cia-contradice-a-trump-y-pone-en-duda-la-justificacion-de-los-bombardeos-contra-cuba-arkr36D1pB6u"
+        },
+        {
+          "medio": "El Destape",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "El cruce de Carlos Bianco a Quirno: \"¿Usted lee y comprende lo que le hace firmar a la Argentina?\" y \"La Argentina no es ni va a ser jamás el patio trasero de Estados Unidos\".",
+          "tono": "Muy crítico del Gobierno",
+          "url": "https://www.eldestapeweb.com/politica/bianco-cruzo-quirno-drones-cuba-usted-lee-comprende-20261231180540"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo, de izquierda",
+          "que_destaca": "En portada: \"Milei, orgulloso de que América Latina sea el 'patio trasero' de Estados Unidos\" y que el PRO avaló el ataque. No pude leer el cuerpo de las notas, solo titulares.",
+          "tono": "Muy crítico",
+          "url": "https://www.pagina12.com.ar/secciones/el-pais"
+        }
       ],
-      "en_que_difieren": "Es un hecho que Miller dijo \"nuestro patio trasero\". Que signifique dominio sobre Latinoamérica (lectura opositora) o solo el hemisferio con un tono familiar (lectura oficial de Quirno y Oría) es interpretación."
+      "en_que_difieren": "Hechos: hubo ataque de EE.UU., Milei lo respaldó, Miller dijo la frase y Quirno la reinterpretó. Interpretaciones: si la frase fue despectiva o un giro del idioma, si Argentina queda aislada o simplemente alineada con su aliado principal, y si el ataque estaba justificado. Lo que dice la CIA es de fuentes periodísticas citadas por Perfil, no un documento público."
     },
     {
       "seccion": "Economía",
-      "titulo": "Cierre de 2026: dólar tranquilo, riesgo país en 801 y un Merval que se hundió",
-      "bajada": "El dólar subió 12% en el año, menos de la mitad de la inflación. Pero la Bolsa perdió 25% en dólares y los bonos no la pasaron bien.",
-      "imagen": "https://media.ambito.com/p/cf75733bdeb95c3ae6c76303482c4e53/adjuntos/351/imagenes/041/011/0041011160/1200x675/smart/tipo-cambio-divisa-dolar.jpg",
-      "imagen_credito": "Ámbito",
-      "relevancia": "Cobertura central en Ámbito (portada económica completa); no pude confirmar el resto de la prensa económica.",
-      "que_paso": "El dólar mayorista cerró el año en $1.630, con una suba de $1 frente al martes, 1,2% en diciembre y 12% ($175) en 2026, contra una inflación proyectada por el REM del BCRA de 31,1%. El blue cerró en $1.715 y el MEP en $1.656,79. El riesgo país terminó en 801 puntos; en enero estaba en 569 y en noviembre superó los 1.100. El BCRA compró US$17.148 millones en el año y las reservas brutas cerraron en US$50.359 millones. El Merval cayó cerca de 25% en dólares y los bonos soberanos perdieron en promedio alrededor de 17%.",
-      "para_entenderlo": "El **dólar mayorista** es el que usan los bancos y las empresas para operar en grandes volúmenes; sirve de referencia de los demás. La **banda cambiaria** es un piso y un techo entre los que se mueve el dólar sin que el Banco Central intervenga: hoy el techo es $2.031,45. El **riesgo país** mide cuánto más que EE.UU. le piden los inversores al país para prestarle: 801 puntos es 8,01% extra. Cuanto más alto, más caro nos sale pedir plata. Pensalo como la mesada: si tenés fama de devolver, te prestan fácil; si no, te cobran interés. Las **reservas** son los dólares que tiene el Banco Central guardados. Y atención: que el dólar suba menos que la inflación significa que los productos se encarecieron más rápido que la moneda extranjera; para el que viaja o importa, eso abarata.",
-      "medios": [
-        { "medio": "Ámbito", "linea": "Especializado en economía y finanzas, mirada de mercado", "que_destaca": "Cifras y análisis del mercado; atribuye la calma a financiamiento de organismos internacionales, swap con EE.UU. y demanda estacional de pesos; aclara que la cobertura de inversores no implica devaluación inminente.", "tono": "Técnico, sobrio", "url": "https://www.ambito.com/finanzas/dolar-el-mercado-afronta-la-ultima-rueda-del-ano-calma-y-la-mirada-puesta-las-elecciones-2027-n6360838" },
-        { "medio": "Ámbito (riesgo país)", "linea": "Mirada de mercado", "que_destaca": "Resume el año: bonos -17%, Merval -25% en dólares, recesión técnica, dudas sobre 2027 y vencimiento de US$4.400 M el 9 de enero.", "tono": "Cauto, con foco en el riesgo electoral", "url": "https://www.ambito.com/finanzas/los-bonos-operan-estables-y-el-riesgo-pais-supera-los-800-puntos-la-ultima-rueda-del-ano-n6360918" },
-        { "medio": "Ámbito (reservas)", "linea": "Mirada de mercado", "que_destaca": "Compras del BCRA por US$17.148 M; aclara que no todo se vuelca a reservas porque parte se usa para pagar deuda externa del Tesoro.", "tono": "Técnico", "url": "https://www.ambito.com/finanzas/el-bcra-compro-us17148-millones-2026-la-segunda-mayor-cifra-23-anos-cuanto-crecieron-las-reservas-n6361206" }
-      ],
-      "en_que_difieren": "Los números son hechos. La interpretación es qué significan: el Gobierno puede leer el dólar contenido y las compras récord como señal de estabilidad; los críticos, mirando la recesión técnica, los bonos y el Merval, ven fragilidad de cara al año electoral. Solo pude abrir notas de un medio económico en este tema, así que no tengo el contraste de otros diarios."
-    },
-    {
-      "seccion": "Política",
-      "titulo": "Milei y Zamora se pelean por un video de baile: era de marzo, no de esta semana",
-      "bajada": "El senador compartió imágenes del Presidente bailando con inundaciones en el norte. Milei lo llamó \"mentiroso\". Zamora pidió disculpas por la fecha y siguió con la ironía.",
-      "imagen": "https://www.infobae.com/resizer/v2/BCEIWVBLDFFCNA534F3LBMVPKE.png?auth=f721728489510353b96f4b94253391474c0e4f15cdb277a1c91f9550de4ad228&smart=true&width=1200&height=630&quality=85",
+      "titulo": "Cierre de 2026: dólar tranquilo, inflación en baja y riesgo país por encima de 800",
+      "bajada": "El año termina con la inflación más baja desde 2017 y las reservas en alza, pero con la Bolsa en rojo y una City que ya mira los riesgos de 2027.",
+      "imagen": "https://www.infobae.com/resizer/v2/VXVLGMVN6FAZ3GXC7PADPGBIWQ.JPG?auth=b515e37678b19b10504463d574cbc751c81300c3533e4816efa52a84c8e0873a&smart=true&width=1200&height=630&quality=85",
       "imagen_credito": "Infobae",
-      "relevancia": "En portada de Infobae (primer título de Política) y en La Nación.",
-      "que_paso": "Gerardo Zamora, senador y exgobernador de Santiago del Estero, publicó un video de Milei bailando y escribió: \"Señor presidente, ¿festejando anoche, bailando en Mar-a-Lago, con medio país inundado?\". Según Infobae, las inundaciones desplazaron a más de 20 mil personas. Milei respondió en mayúsculas: \"GERARDO, EL VIDEO ES DE MARZO Y ES EN NUEVA YORK\" y lo trató de \"mentiroso\" que usa \"la desgracia de los argentinos para hacer una miserable operación política\". Zamora pidió disculpas por \"la información errónea\" tomada de publicaciones amateurs y le reclamó que use esa energía en obras de infraestructura.",
-      "para_entenderlo": "Esto es lo que pasa cuando una captura sale del grupo de WhatsApp sin fecha: se viraliza antes de que alguien chequee. Zamora se equivocó con la fecha del video, y eso es un hecho. Lo otro, si Milei tenía que estar o no en Florida con inundaciones en el país, es una discusión política legítima que no depende del video. También hay un detalle: Milei le dijo \"saludos a tu señora, tu antecesora y sucesora\", y la exgobernadora Claudia Ledesma Abdala respondió que \"no hace falta nombrarnos a través de un marido para discutir política\".",
+      "relevancia": "Tema fuerte en las secciones de economía de Ámbito, Infobae y Perfil, y conecta con todas las notas de política.",
+      "que_paso": "El dólar mayorista cerró 2026 en torno de $1.628 y el blue en $1.715; el minorista del Banco Nación subió 11,8% en el año, a $1.655. La inflación estimada de 2026 ronda 30%, y la de diciembre entre 1,5% y 1,6%, lo que sería el menor diciembre en una década, según consultoras citadas por Ámbito. El riesgo país, medido por JP Morgan, subió 250 puntos en el año y cerró en 810. El Merval cayó 24,1% en dólares en 2026. El BCRA compró USD 17.148 millones en el año y las reservas cerraron en USD 50.359 millones (Perfil).\n\nLos analistas que cita Ámbito marcan tres riesgos para 2027: se acaba la demanda estacional de pesos de enero, faltan unos USD 7.800 millones de financiamiento para vencimientos y la incertidumbre electoral.",
+      "para_entenderlo": "El **riesgo país** mide cuánto más interés piden los inversores para prestarnos plata en dólares que a Estados Unidos. Más puntos significa más desconfianza, como cuando un amigo te pide un préstamo y vos pedís garantías porque la vez pasada no devolvió. Los **800 puntos** no son catástrofe, pero tampoco permiten endeudarse barato.\n\nLa **banda cambiaria** es el corredor dentro del cual el dólar puede moverse; hoy el techo está en $2.031,45, bien lejos. Hay economistas que hablan de **atraso cambiario**: el dólar subió 12% pero la inflación 30%, entonces el dólar está \"barato\" en términos reales. Eso te abarata viajar o comprar tecnología importada, pero le complica la vida a los exportadores. Por qué importa: si el dólar es ancla de precios o una bomba de tiempo es exactamente lo que se debate en la City.",
       "medios": [
-        { "medio": "Infobae", "linea": "Masivo, de centro / centroderecha", "que_destaca": "Reproduce el intercambio completo con las citas y aclara que el video es de marzo en un viaje a EE.UU.", "tono": "Descriptivo", "url": "https://www.infobae.com/politica/2026/12/31/sos-un-mentiroso-la-fuerte-discusion-entre-javier-milei-y-gerardo-zamora-por-un-video-en-el-que-se-lo-ve-bailando/" },
-        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "Lo ubica entre los temas del día junto a la visita a Mar-a-Lago; no pude abrir el cuerpo de su nota específica.", "tono": "Informativo", "url": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/" }
+        {
+          "medio": "Ámbito",
+          "linea": "Economía y finanzas, ortodoxo, orientado al mercado",
+          "que_destaca": "La inflación de diciembre estimada en 1,5%-1,6% y los tres riesgos cambiarios para enero.",
+          "tono": "Técnico, de mercado",
+          "url": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254"
+        },
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "El riesgo país subió 250 puntos en 2026 y los activos argentinos cerraron con caídas; cita a analistas sobre dudas de continuidad del programa.",
+          "tono": "Informativo, equilibrado",
+          "url": "https://www.infobae.com/economia/2026/12/30/el-riesgo-pais-subio-250-puntos-en-2026-y-los-activos-argentinos-cerraron-el-ano-con-caidas/"
+        },
+        {
+          "medio": "Perfil",
+          "linea": "Centro, independiente",
+          "que_destaca": "Las compras del BCRA y el nivel de reservas; menciona el atraso cambiario.",
+          "tono": "Descriptivo",
+          "url": "https://www.perfil.com/economia/el-banco-central-no-compro-dolares-y-termino-2026-acumulando-usd-17.148-millones-a4NAy4V5T3t8"
+        },
+        {
+          "medio": "El Destape",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "A través de Bianco, sostiene que la economía está en recesión y que la baja de inflación fue un \"logro parcial\".",
+          "tono": "Crítico del modelo económico",
+          "url": "https://www.eldestapeweb.com/politica/bianco-critico-modelo-economico-javier-milei-argentina-esta-recesion-20261231110436"
+        }
       ],
-      "en_que_difieren": "Es un hecho que el video era de marzo y que Zamora pidió disculpas. Es interpretación si fue una operación política o un error de buena fe, y si las críticas de fondo (viaje con inundaciones) siguen en pie."
+      "en_que_difieren": "Hechos: las cotizaciones, la inflación estimada y el riesgo país. Interpretaciones: si el dólar quieto es una victoria o un atraso, y si la baja de inflación vale la pena dado el empleo y el consumo. Ojo: la cifra de inflación de diciembre es una estimación privada; el dato oficial lo da el INDEC. Perfil no aclara si las reservas son brutas o netas."
     },
     {
-      "seccion": "Congreso",
-      "titulo": "El Gobierno cerró su mejor año legislativo: 70% de las leyes salieron del Ejecutivo",
-      "bajada": "De 55 leyes sancionadas en 2026, 39 fueron proyectos del Gobierno. Pero ojo con las comparaciones: más de la mitad son tratados internacionales.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/javier-y-karina-milei-en-el-NYE74DYEDVCWLAYY7IPNMVSKNE.jpeg?auth=ca026f44035fb9df67fe60a70993b00cb3d891e914318b62f738b21b49bb8f7f&width=1200&height=800&quality=70&smart=true",
-      "imagen_credito": "La Nación",
-      "relevancia": "Nota central de La Nación del 30/12; no la vi replicada en otros medios que revisé.",
-      "que_paso": "Según La Nación, el Congreso sancionó 55 leyes en 2026 y 39 (70%) fueron iniciativa del Poder Ejecutivo. Entre las sancionadas aparecen la reforma laboral, el régimen penal juvenil, cambios en la Ley de Glaciares, el Presupuesto 2027, la reforma electoral y el Súper RIGI. Quedan pendientes la Ley Malvinas, que ya pasó Diputados y espera al Senado en febrero, y el acuerdo comercial con EE.UU. La Libertad Avanza pasó de 37 a 94 diputados y de 6 a 21 senadores, aunque sin mayoría propia.",
-      "para_entenderlo": "Una **ley** necesita que la aprueben Diputados y el Senado. Un **DNU** se saltea eso (lo conocés). Un **veto** es cuando el Presidente rechaza una ley que el Congreso ya aprobó, como un delegado que tira abajo lo que votó el curso. El **RIGI** (Régimen de Incentivo para Grandes Inversiones) da beneficios impositivos a empresas que invierten mucho, y el \"Súper RIGI\" es una versión ampliada. Que el Gobierno consiga leyes propias significa que tiene más fuerza en el Congreso que antes. Ahora, ojo con el dato: la propia nota aclara que más de la mitad de las 39 son tratados internacionales, que suelen aprobarse sin grandes peleas.",
+      "seccion": "Gobierno y Congreso",
+      "titulo": "Más DNU que leyes: el dato que enciende el debate sobre cómo gobierna Milei",
+      "bajada": "En tres años firmó 124 decretos de necesidad y urgencia y el Congreso sancionó 104 leyes. Pero La Nación cuenta que 2026 fue su mejor año legislativo.",
+      "imagen": "https://www.infobae.com/resizer/v2/X2ACSVF7NVAV5DSPQQQBENEQ7Y.jpg?auth=e6abce8bcac3ec6769c0f810877182d4dc39160ce1c02b2697208c37efad3265&smart=true&width=1200&height=630&quality=85",
+      "imagen_credito": "Infobae",
+      "relevancia": "Infobae lo tuvo en portada el 31/12; La Nación publicó el contrapunto del balance legislativo.",
+      "que_paso": "Según un informe citado por Infobae, entre el 10/12/2023 y el 9/12/2026 Milei firmó 124 DNU y el Congreso sancionó 104 leyes: 0,84 leyes por decreto, la proporción más baja desde 1994. Los investigadores atribuyen el uso a la crisis inicial y a la minoría del oficialismo en el Congreso. Por su parte, La Nación informa que el Gobierno cerró 2026 con 55 leyes sancionadas, de las cuales 39 son proyectos del Ejecutivo (70%): Presupuesto 2027, suspensión de las PASO, Súper RIGI, modernización laboral y régimen penal juvenil, entre otras.\n\nPendiente para febrero: la ley Malvinas y el acuerdo comercial con EE.UU. (ARTI).",
+      "para_entenderlo": "Vos ya sabés qué es un **DNU**: un decreto que firma el Presidente sin pasar antes por el Congreso, para casos de urgencia. El Congreso después puede rechazarlo. Para comparar: Néstor Kirchner firmó 238, Alberto Fernández 179, Macri 71. Entonces el número de Milei no es el mayor en total, pero sí el peor en la relación con las leyes.\n\nLa otra cara es el **veto**: cuando el Presidente rechaza una ley que aprobó el Congreso, como el profe que te tacha un trabajo entero. El Congreso puede insistir con dos tercios de los votos. Ambos son herramientas del Ejecutivo para gobernar sin depender tanto de los legisladores; por eso la pregunta es cuánto se usan y si el Congreso está cumpliendo su rol.",
       "medios": [
-        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "El récord de leyes propias y la comparación histórica. Hay una inconsistencia de tipeo en el texto original que conviene tomar con pinzas, pero el 70% es coherente con 39 de 55.", "tono": "Informativo, positivo para el Gobierno en los números", "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/" }
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "La comparación histórica con otros presidentes y la salvedad de que los números deben leerse en contexto. El artículo no incluye respuesta oficial.",
+          "tono": "Datos, equilibrado",
+          "url": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/"
+        },
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "Que el Gobierno cerró su mejor año en el Congreso: 70% de leyes propias. Señala inconsistencias en el conteo de las cifras.",
+          "tono": "Balance favorable al oficialismo, con matices",
+          "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/"
+        }
       ],
-      "en_que_difieren": "Los números son hechos. Si es un año \"récord\" depende de qué contás: el oficialismo destaca el 70%; una lectura más escéptica recordaría que gran parte son tratados. Solo pude abrir una fuente en este tema."
-    },
-    {
-      "seccion": "Política",
-      "titulo": "Quién recibió plata de la Casa Rosada: los ATN de 2026",
-      "bajada": "Misiones, Corrientes y Salta se llevaron el 35,6% de los fondos discrecionales. Buenos Aires, CABA y otras cinco jurisdicciones, nada.",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/los-ocho-gobernadores-que-no-recibieron-fondos-de-RYWPD7YRJJA77MCCIIRPMZKT64.jpg?auth=0bf2e3f2261ae179e6cd873ebba08b0994cc54db8df133b285aa3f8f6f1f2ee1&width=1200&height=800&quality=70&smart=true",
-      "imagen_credito": "La Nación",
-      "relevancia": "Análisis destacado de La Nación del 30/12; tema recurrente en la agenda política de fin de año.",
-      "que_paso": "Hasta el 28 de diciembre, el Gobierno repartió $247.000 millones en **ATN**, según datos de Politikon Chaco citados por La Nación. Misiones recibió $37.000 millones, Corrientes $27.000 millones y Salta $24.000 millones. Sin fondos quedaron Buenos Aires, CABA, La Rioja, Río Negro, San Luis, Santiago del Estero y Tierra del Fuego. La nota señala que los giros fueron puntuales: marzo y abril $47.000 millones cada uno, y diciembre $47.500 millones.",
-      "para_entenderlo": "Los **ATN** (Aportes del Tesoro Nacional) son plata que Nación puede mandar a las provincias para emergencias, y el Gobierno decide cuánto y a quién. Es como si el director repartiera plata del cooperador entre los cursos sin una regla fija: puede ser justo o parecer un favor. La nota de La Nación sugiere que se usan como \"herramienta de negociación política\" con los gobernadores, aunque aclara que el criterio no parece solo político: Tucumán, cuyo gobernador colaboró con el oficialismo en el Congreso, recibió poco. Esa mezcla es la que se discute.",
-      "medios": [
-        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "Datos desagregados por provincia y la lectura de que los ATN funcionan como negociación política con matices; reconoce una inconsistencia entre \"siete\" y \"ocho\" jurisdicciones sin fondos.", "tono": "Analítico", "url": "https://www.lanacion.com.ar/politica/fondos-discrecionales-como-se-distribuyeron-los-atn-durante-2026-y-que-revela-el-reparto-sobre-la-nid30122026/" }
-      ],
-      "en_que_difieren": "Los montos son hechos citados de una consultora. La interpretación (premio y castigo político o reparto por necesidad) es debatible; no pude contrastar con la versión del Gobierno porque no la encontré en las notas que abrí."
+      "en_que_difieren": "Hechos: 124 DNU, 104 leyes en tres años; 55 leyes en 2026. Interpretación: para unos es gobernar por decreto, para otros, gobernar con minoría y sumar apoyos cada vez mejores. Infobae mismo dice que los decretos delegados aparecen con 70 y 111 en distintos pasajes, así que esa cifra no está confirmada."
     },
     {
       "seccion": "Justicia",
-      "titulo": "Intervienen 56 propiedades de Lázaro Báez para que no cobre alquileres desde la cárcel",
-      "bajada": "La Justicia sospecha que el empresario seguía administrando sus bienes. Un interventor va a controlar cada inmueble hasta abril de 2028.",
-      "imagen": "",
-      "imagen_credito": "",
-      "relevancia": "Nota de La Nación del 30/12 entre las principales de Política.",
-      "que_paso": "El juez federal de garantías de Ushuaia Federico Calvete, como subrogante en la causa de lavado de activos que tramita en Río Gallegos, ordenó intervenir unos 56 inmuebles de Lázaro Báez. Los inquilinos deberán depositar los alquileres en cuentas judiciales. Báez tiene prohibido administrar bienes desde agosto de 2025, pero según la investigación seguía manejando los alquileres desde la cárcel de Ezeiza; entre los indicios, la entrega en efectivo de $40 millones a su pareja. La medida rige hasta el 30 de abril de 2028. El interventor no puede vender ni desalojar y debe rendir cuentas cada dos meses.",
-      "para_entenderlo": "Báez es un empresario de la obra pública vinculado al kirchnerismo, condenado en la causa de la Ruta. Una **intervención judicial** es cuando un juez pone un administrador al lado de los bienes para que nadie los mueva. Es como si te sacan la tarjeta y la plata de la mesada pasa por tu vieja: seguís siendo el dueño, pero no la manejás.",
+      "titulo": "Caso Adorni: la fiscal pide indagarlo por presunta evasión impositiva",
+      "bajada": "El exjefe de Gabinete Manuel Adorni no puede salir del país ni vender bienes, y pidió permiso para vender un departamento. La investigación sigue durante la feria de enero.",
+      "imagen": "https://www.lanacion.com.ar/resizer/v2/manuel-adorni-y-bettina-CMFQX7K2DNAMJP5WWZD6PBDSDE.JPG?auth=1f680a5d735952f475f4fd4e84424d77ad00dfdeb032bf6eb8b3b7c13f8c17c5&width=1200&height=800&quality=70&smart=true",
+      "imagen_credito": "La Nación",
+      "relevancia": "En portada de La Nación y Página/12 el 31/12.",
+      "que_paso": "La fiscal Gabriela Ruiz Morales pidió indagar a Adorni y a su esposa, Bettina Angeletti, por presunta evasión tributaria, en una causa a cargo del juez Javier López Biscayart. Señaló que su declaración jurada de 2023 informó US$42.500 en \"créditos\" y la rectificativa subió esa cifra a US$513.000. El juez dispuso inhibición general de bienes y prohibición de salir del país. Adorni pidió autorizar la venta del departamento de Parque Chacabuco; el juez aún no respondió. Antes, otra causa por enriquecimiento ilícito fue descartada por el fiscal Gerardo Pollicita.\n\nSi hay que aclarar algo: se trata de una solicitud de la fiscal, no de una condena ni de una decisión del juez de indagar.",
+      "para_entenderlo": "**Evasión tributaria** es no pagar los impuestos que corresponde, por ejemplo ocultando ingresos. **Indagatoria** es cuando el juez llama a alguien a dar su versión de los hechos; no es condena, es la instancia donde el acusado se defiende. **Inhibición de bienes** significa que no puede vender ni transferir sus propiedades hasta que se aclare todo, como cuando te secuestran la pelota hasta que se resuelva la pelea.\n\nPor qué importa: Adorni fue la cara pública del Gobierno. Cualquiera sea el resultado, el caso se va a usar en el debate político, y conviene separar lo que afirma la fiscal de lo que decida el juez.",
       "medios": [
-        { "medio": "La Nación", "linea": "Centroderecha, liberal", "que_destaca": "Detalle del desglose de propiedades, el rol del fiscal Julio César Zarate y los indicios (efectivo y testimonio telefónico).", "tono": "Informativo, de crónica judicial", "url": "https://www.lanacion.com.ar/politica/ordenan-la-intervencion-judicial-de-56-inmuebles-de-lazaro-baez-para-garantizar-que-no-desvie-el-nid30122026/" }
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "El detalle de los indicios de la fiscal: declaraciones juradas, pagos en efectivo, préstamos sin acreditar.",
+          "tono": "Detallado, judicial",
+          "url": "https://www.lanacion.com.ar/politica/la-fiscal-del-caso-adorni-quiere-que-lo-indaguen-por-presunta-evasion-nid31122026/"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo, de izquierda",
+          "que_destaca": "Pone el foco en el pedido de vender el departamento \"que compró con un préstamo dudoso\". El cuerpo de la nota no se pudo leer; solo titular y bajada.",
+          "tono": "Crítico",
+          "url": "https://www.pagina12.com.ar/2026/12/31/adorni-pidio-permiso-para-vender-el-departamento-de-parque-chacabuco-que-compro-con-un-prestamo-dudoso/"
+        }
       ],
-      "en_que_difieren": "La orden judicial es un hecho. La eficacia del control es interpretación y no tengo otra fuente para contrastar."
+      "en_que_difieren": "Hechos: el pedido de la fiscal, las medidas del juez y la solicitud de venta. Interpretación: Página/12 califica el préstamo de \"dudoso\"; La Nación se limita a describir los indicios de la fiscal. Adorni no tiene declaración directa en las notas; en septiembre su defensa atribuyó sus dólares a operaciones con Bitcoin entre 2014 y 2018."
+    },
+    {
+      "seccion": "Política",
+      "titulo": "Arranca el año electoral: Kicillof, Cristina y el vice de Milei",
+      "bajada": "Faltan diez meses para votar y ya se mueven las fichas. Kicillof va por la candidatura, el peronismo sigue sin mecanismo para elegir candidato y Frigerio propone un acuerdo entre LLA y PRO.",
+      "imagen": "https://www.infobae.com/resizer/v2/FIUDNJ7VANFABJDCJSY5UHLIWI.jpg?auth=efee0774f3e39c86bdaaf67fcc2b8aeae903f997ecf7906082a19c1d1031be36&smart=true&width=1200&height=630&quality=85",
+      "imagen_credito": "Infobae",
+      "relevancia": "Infobae le dedicó varias notas en portada este 1/1; también Perfil y El Destape.",
+      "que_paso": "Infobae cuenta que Axel Kicillof, gobernador de Buenos Aires, empieza 2027 con el objetivo de ser candidato presidencial, pero sin definición formal; recorrió ocho provincias en 2026. Ningún gobernador peronista lo respaldó de manera explícita y no hay PASO nacionales, así que el peronismo necesita un mecanismo para elegir. El entorno de Cristina Kirchner quiere conservar poder sobre las listas y el programa. Por el otro lado, el gobernador de Entre Ríos, Rogelio Frigerio, propuso una \"alternativa política en común\" entre LLA y PRO y dijo que Milei debe tener \"manos libres\" para elegir a su vice. Perfil detalla el calendario: presidenciales el 24 de octubre, inscripción de alianzas el 5 de agosto y de listas el 15 de agosto.",
+      "para_entenderlo": "Las **PASO** eran elecciones primarias donde cada espacio definía su candidato con el voto de todos. Este año el Congreso las suspendió, así que cada frente tiene que resolver el tema puertas adentro. Es como armar el equipo del picadito: sin sorteo público, el que arma la lista es el que tiene el poder de convocatoria. Por eso importan las negociaciones con gobernadores y la interna peronista.\n\nQué cambia para vos: vas a cumplir 18 en algún momento y, con la **Boleta Única de Papel**, ya no hay que elegir entre sobres con listas distintas; hay una sola boleta con todas las opciones. Más adelante podés votar, y cuanto antes entiendas este tablero, mejor.",
+      "medios": [
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "Las dos internas: la del peronismo y la búsqueda de alianza LLA-PRO. Incluye que Frigerio no opinó sobre Patricia Bullrich como posible vice.",
+          "tono": "Analítico, descriptivo",
+          "url": "https://www.infobae.com/politica/2027/01/01/sin-poder-esquivar-la-interna-kicillof-comienza-2027-con-el-objetivo-de-una-candidatura-presidencial/"
+        },
+        {
+          "medio": "Perfil",
+          "linea": "Centro, independiente",
+          "que_destaca": "El calendario electoral completo y el rol de Karina Milei en la negociación con gobernadores.",
+          "tono": "Informativo",
+          "url": "https://www.perfil.com/politica/milei-recibio-el-2027-en-soledad-en-olivos-el-ano-en-que-buscara-la-reeleccion-aB0Mx2V1Sj4M"
+        },
+        {
+          "medio": "El Destape",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "Campaña \"Axel Presidente 2027\" y una \"rebelión violeta\" de dirigentes de LLA que resisten el acuerdo con gobernadores (según su portada).",
+          "tono": "Favorable a Kicillof, crítico de Milei",
+          "url": "https://www.eldestapeweb.com/politica/"
+        }
+      ],
+      "en_que_difieren": "Hechos: fechas, postulaciones y declaraciones. Interpretaciones: si Kicillof tiene consenso o no, si Cristina \"limita\" o \"orienta\" y si el acuerdo LLA-PRO es una fusión o un reparto. Nadie confirmó aún candidaturas ni vice."
+    },
+    {
+      "seccion": "Sociedad",
+      "titulo": "Hackeo a Prisma: bloquean miles de tarjetas de crédito en medio de las fiestas",
+      "bajada": "La procesadora de pagos detectó un acceso no autorizado a datos de tarjetas. Hay que revisar los resúmenes y esperar el reemplazo.",
+      "imagen": "https://media.ambito.com/p/29e94b9c9417e664d4f46abeb993b31f/adjuntos/239/imagenes/042/613/0042613310/ciberataque.jpg",
+      "imagen_credito": "Ámbito",
+      "relevancia": "Tema principal en la portada de finanzas de Ámbito; afecta a cualquier familia con tarjeta.",
+      "que_paso": "Según Ámbito, Prisma Medios de Pago, procesadora de tarjetas, confirmó el miércoles 30 de diciembre que \"alguna información de algunas tarjetas se vio comprometida\". Avisó a los bancos y a Visa, Mastercard y American Express. No hay cifra oficial; circularon versiones de un millón de tarjetas que Ámbito no pudo confirmar. Tampoco se informó si hubo compras indebidas ni qué datos se obtuvieron. Las tarjetas bloqueadas se reimprimen y el proceso sigue durante el feriado.\n\nQué hacer: contactar al banco por canales oficiales, revisar consumos y desconocer los que no hiciste. Quien ya tiene la tarjeta en una billetera digital puede seguir pagando por tokenización.",
+      "para_entenderlo": "Una **procesadora** es la empresa que hace de \"cañería\" entre tu banco y el comercio cuando pagás. Si hay un hackeo ahí, no es que tu banco fue hackeado; es la cañería. Como cuando la pelota se mete en la casa del vecino: el problema es de todos pero hay que ir a pedir la pelota al dueño correcto, que en este caso es el banco emisor.\n\nLa **tokenización** es que tu billetera digital (Mercado Pago, la app del banco) guarda un código en lugar de tus números reales, entonces si se filtra algo, ese código no sirve para robar.",
+      "medios": [
+        {
+          "medio": "Ámbito",
+          "linea": "Economía y finanzas, ortodoxo, orientado al mercado",
+          "que_destaca": "Los pasos prácticos y lo que no se sabe: cantidad de tarjetas, bancos afectados, perjuicio económico.",
+          "tono": "Informativo y prudente",
+          "url": "https://www.ambito.com/finanzas/ciberataque-el-sistema-financiero-bloquean-miles-tarjetas-credito-distintos-bancos-hackeo-n6361580"
+        }
+      ],
+      "en_que_difieren": "Solo pude abrir una nota sobre este tema, así que no hay comparación. Todo viene de un único comunicado de Prisma; el BCRA y los bancos no aparecen citados."
     }
   ],
   "breves": [
-    { "texto": "Gobierno oficializó los aumentos de luz y gas de enero y confirmó descuentos extra de 23% (luz) y 25% (gas) para hogares subsidiados en el consumo base.", "medio": "Ámbito", "url": "https://www.ambito.com/tarifas-luz-y-gas-el-gobierno-oficializo-los-aumentos-enero-y-confirmo-descuentos-n6361315" },
-    { "texto": "Edenor recibió el aval del regulador para comprar el 70% de Metrogas por US$780 millones; el costo no se puede trasladar a las tarifas.", "medio": "Ámbito", "url": "https://www.ambito.com/energia/edenor-recibio-el-aval-comprar-el-70-metrogas-us780-millones-que-pasara-las-tarifas-n6361313" },
-    { "texto": "El senador libertario Francisco Paoltroni denunció a Gildo Insfrán por presunta violación sistemática de derechos humanos en Formosa; son imputaciones que debe analizar la Justicia. Insfrán quedó fuera de carrera por un fallo de la Corte.", "medio": "Infobae", "url": "https://www.infobae.com/politica/2026/12/31/francisco-paoltroni-denuncio-a-insfran-por-presunta-violacion-sistematica-de-los-derechos-humanos-en-formosa/" },
-    { "texto": "Una decisión de la justicia federal de Azul frena por seis meses el recorte de personal contratado en IOSFA, la obra social de las Fuerzas Armadas, y ordena reincorporar a los dados de baja.", "medio": "Página/12", "url": "https://www.pagina12.com.ar/2026/12/31/un-freno-a-la-motosierra-libertaria-en-la-obra-social-de-las-fuerzas-armadas/" },
-    { "texto": "El gobernador de Misiones, Hugo Passalacqua, pidió ayuda a Nación por demoras de 72 horas en el paso fronterizo Posadas-Encarnación.", "medio": "La Nación", "url": "https://www.lanacion.com.ar/politica/el-gobernador-de-misiones-pidio-ayuda-a-nacion-ante-las-demoras-de-72-horas-en-el-paso-fronterizo-nid30122026/" },
-    { "texto": "El concejal de La Libertad Avanza de San Vicente Cristian Fradin Oucin renunció tras ser detenido en un taller con autopartes presuntamente robadas; el partido apartó al coordinador local.", "medio": "La Nación", "url": "https://www.lanacion.com.ar/politica/el-texto-de-renuncia-del-concejal-de-lla-que-fue-detenido-en-un-operativo-nid30122026/" },
-    { "texto": "Kicillof viajará a la asunción de Lula antes de definir su candidatura, y Quintela dice que quiere ser candidato a presidente: sigue la interna peronista.", "medio": "Infobae", "url": "https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/" },
-    { "texto": "Según Ámbito, los patentamientos de autos cayeron 10,2% en 2026 y la actividad industrial volvió a caer en noviembre.", "medio": "Ámbito", "url": "https://www.ambito.com/economia/los-patentamientos-autos-cayeron-102-2026-pese-al-repunte-diciembre-n6361259" }
+    {
+      "texto": "Los senadores cobran desde enero más de $13,1 millones brutos de dieta, atada a las paritarias de los empleados del Congreso (subas de 1,9%, 1,8%, 1,6% y 1,5% entre septiembre y diciembre).",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/politica/2027/01/01/desde-enero-los-senadores-pasaron-a-cobrar-mas-de-13-millones-en-bruto/"
+    },
+    {
+      "texto": "Victoria Villarruel, vicepresidenta, usó su saludo de Año Nuevo para hablar de la \"angustia\" por la incertidumbre laboral, y dijo que no será vice de Milei de nuevo.",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/victoria-villarruel-aprovecho-su-mensaje-de-ano-nuevo-para-apuntar-contra-milei-nid31122026/"
+    },
+    {
+      "texto": "El BCRA cerró 2026 con compras por USD 17.148 millones, pero no compró dólares en las últimas cuatro ruedas del año.",
+      "medio": "Perfil",
+      "url": "https://www.perfil.com/economia/el-banco-central-no-compro-dolares-y-termino-2026-acumulando-usd-17.148-millones-a4NAy4V5T3t8"
+    },
+    {
+      "texto": "Un informe del Ministerio de Seguridad bonaerense vincula el aumento de conflictos por deudas con nuevas formas de delito, entre ellas el narcotráfico, en la provincia de Buenos Aires (según el titular de Infobae; no abrí la nota).",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/politica/2027/01/01/deudas-narcotrafico-y-violencia-el-trasfondo-social-de-las-nuevas-formas-del-delito-en-la-provincia-de-buenos-aires/"
+    },
+    {
+      "texto": "Un juez de Río Negro absolvió a tres integrantes de una comunidad mapuche acusados de usurpación, pero el conflicto por el desalojo sigue abierto (según el titular de Infobae; no abrí la nota).",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/politica/2027/01/01/rio-negro-absolvieron-a-tres-integrantes-de-una-comunidad-mapuche-acusados-de-usurpacion-pero-sigue-el-conflicto-por-el-desalojo/"
+    },
+    {
+      "texto": "Federico Pinedo renunció como sherpa de Argentina en el G-20, con la frase \"un ciclo histórico terminado\" (según el titular de La Nación; no abrí la nota).",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/"
+    },
+    {
+      "texto": "La liquidación de dólares del campo se disparó 183% en diciembre y fue el segundo mejor diciembre en 25 años (según el titular de Ámbito; no abrí la nota).",
+      "medio": "Ámbito",
+      "url": "https://www.ambito.com/economia/dolares-del-campo-la-liquidacion-se-disparo-183-y-anoto-el-segundo-mejor-diciembre-25-anos-n6361375"
+    }
   ],
   "diccionario": [
-    { "termino": "ATN (Aportes del Tesoro Nacional)", "explicacion": "Plata que Nación gira a las provincias para emergencias, a criterio del Gobierno. Es el fondo que reparte el director, y por eso siempre hay debate sobre a quién le toca." },
-    { "termino": "Banda cambiaria", "explicacion": "Un piso y un techo entre los que se mueve el dólar. Mientras esté adentro, el Banco Central no interviene; es la cancha con líneas, la pelota no puede salir." },
-    { "termino": "Riesgo país", "explicacion": "Cuánto extra le piden los inversores a la Argentina, comparado con EE.UU., para prestarle plata. 801 puntos son 8,01 puntos porcentuales extra. Cuanto más alto, más cara es la deuda." },
-    { "termino": "Doctrina Monroe", "explicacion": "Idea de 1823 de que América es zona de influencia de EE.UU. De ahí viene lo de \"patio trasero\"; no es una frase casual, tiene casi 200 años de historia." },
-    { "termino": "Veto", "explicacion": "Cuando el Presidente rechaza una ley que ya aprobó el Congreso. El Congreso puede insistir con dos tercios; es como cuando el delegado frena lo que votó el curso, pero el curso puede volver a votar." },
-    { "termino": "RIGI", "explicacion": "Régimen que da beneficios impositivos y estabilidad a las empresas que hacen inversiones gigantes en el país. El \"Súper RIGI\" que aprobó el Congreso este año es una versión ampliada." }
+    {
+      "termino": "DNU (decreto de necesidad y urgencia)",
+      "explicacion": "Decreto que el Presidente firma sin esperar al Congreso. Es el atajo por la ventanilla rápida, pero el Congreso puede rechazarlo después."
+    },
+    {
+      "termino": "Veto",
+      "explicacion": "Cuando el Presidente frena una ley que aprobó el Congreso. Para pasarla igual, el Congreso necesita dos tercios en ambas cámaras: como insistirle a tus viejos con dos tercios de la familia a favor."
+    },
+    {
+      "termino": "Riesgo país",
+      "explicacion": "La diferencia de interés que piden los inversores para prestarnos dólares frente a lo que piden a EE.UU. Más alto, más desconfianza."
+    },
+    {
+      "termino": "Cepo",
+      "explicacion": "El conjunto de restricciones para comprar dólares o sacarlos del país. Hoy ya no rige para las personas."
+    },
+    {
+      "termino": "Atraso cambiario",
+      "explicacion": "Cuando el dólar sube menos que los precios y queda 'barato'. Lindo para viajar, incómodo para quien exporta."
+    },
+    {
+      "termino": "Inhibición de bienes",
+      "explicacion": "Orden judicial que impide vender o transferir propiedades mientras dura la causa. No es condena."
+    },
+    {
+      "termino": "Boleta Única de Papel",
+      "explicacion": "Una sola hoja con todas las opciones, en vez de una boleta por partido. Menos robo de boletas, menos sobres."
+    }
   ],
   "para_la_mesa": [
     {
-      "tema": "¿Estuvo bien que Milei apoyara a Trump con lo de Cuba?",
-      "dato": "Según La Nación, Brasil y Uruguay, socios del Mercosur, rechazaron firmemente la operación, y el Gobierno quedó casi solo en organismos internacionales. Milei dijo: \"Apoyo fervientemente las decisiones de Trump respecto a Cuba\".",
-      "posturas": "Del lado oficialista vas a escuchar que hay que alinearse con EE.UU. y que el régimen cubano es una dictadura. Del lado crítico: que es seguir a Washington sin beneficios claros y que aísla al país de sus vecinos. Los dos puntos son políticos; el hecho (qué dijo Milei y quién rechazó) es común."
+      "tema": "¿Fue un acierto que Argentina respalde el ataque de EE.UU. a Cuba?",
+      "dato": "Según La Nación, Brasil, México y Canadá lo condenaron y solo Colombia lo respaldó sin críticas en la región; Perfil reporta que la CIA concluyó que los drones cubanos no alcanzan territorio de EE.UU.",
+      "posturas": "Oficialismo: Cuba es una dictadura y hay que estar con el aliado que defiende la libertad. Oposición: se rompió la tradición de neutralidad, se aisló al país en la región y se quedó callado ante el 'patio trasero'."
     },
     {
-      "tema": "¿Cómo está la economía a fin de año?",
-      "dato": "El dólar mayorista subió 12% en 2026 ($1.630), menos de la mitad de la inflación proyectada (31,1%), pero el Merval cayó cerca de 25% en dólares y el riesgo país está en 801.",
-      "posturas": "El oficialismo destaca el dólar contenido y las compras récord de dólares del BCRA. La oposición y los críticos marcan la recesión técnica, la caída de la industria y los autos, y los bonos. Ambas lecturas usan datos reales."
+      "tema": "¿La economía mejora o solo baja la inflación?",
+      "dato": "Inflación de 2026 cerca de 30%, diciembre estimado en 1,5%-1,6%; el riesgo país subió 250 puntos en el año y el Merval cayó 24,1% en dólares.",
+      "posturas": "Gobierno y aliados: el orden fiscal y la baja de inflación son la base para crecer. Oposición: hay recesión, el empleo y el salario no acompañan. Economistas: el atraso cambiario y los vencimientos de 2027 son el punto débil."
     },
     {
-      "tema": "¿Los fondos a las provincias (ATN) se reparten con criterio político?",
-      "dato": "De $247.000 millones, Misiones, Corrientes y Salta recibieron el 35,6%; Buenos Aires y CABA, nada. Pero Tucumán, con gobernador dialoguista, recibió poco.",
-      "posturas": "Críticos: es premio y castigo a gobernadores. Oficialismo: son fondos para emergencias que se asignan caso por caso. La propia nota de La Nación sugiere que el criterio no es solo político."
+      "tema": "¿Se gobierna demasiado por decreto?",
+      "dato": "124 DNU y 104 leyes en tres años; pero 2026 cerró con 55 leyes, 70% del Ejecutivo.",
+      "posturas": "Críticos: se saltea al Congreso. Defensores: es un Congreso hostil que antes bloqueaba todo, y ahora más leyes salen con acuerdo."
     }
   ],
   "fuentes": [
-    { "medio": "La Nación", "titulo": "Milei y sus medidas en vivo: apoyo a Trump respecto a Cuba", "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/" },
-    { "medio": "La Nación", "titulo": "Polémica por la frase \"patio trasero\"", "url": "https://www.lanacion.com.ar/politica/polemica-por-la-frase-de-un-funcionario-de-trump-en-el-escudo-de-las-americas-este-es-nuestro-patio-nid30122026/" },
-    { "medio": "La Nación", "titulo": "El Gobierno cerró su mejor año en el Congreso", "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/" },
-    { "medio": "La Nación", "titulo": "Cómo se repartieron los ATN en 2026", "url": "https://www.lanacion.com.ar/politica/fondos-discrecionales-como-se-distribuyeron-los-atn-durante-2026-y-que-revela-el-reparto-sobre-la-nid30122026/" },
-    { "medio": "La Nación", "titulo": "Intervención de 56 inmuebles de Lázaro Báez", "url": "https://www.lanacion.com.ar/politica/ordenan-la-intervencion-judicial-de-56-inmuebles-de-lazaro-baez-para-garantizar-que-no-desvie-el-nid30122026/" },
-    { "medio": "La Nación", "titulo": "Portada de Política", "url": "https://www.lanacion.com.ar/politica/" },
-    { "medio": "Página/12", "titulo": "Milei se saca fotos con Trump mientras el mundo condena el ataque a Cuba", "url": "https://www.pagina12.com.ar/2026/12/30/mientras-el-mundo-condena-el-ataque-a-cuba-milei-se-saca-fotos-con-trump/" },
-    { "medio": "Página/12", "titulo": "Rechazo opositor por los dichos del patio trasero", "url": "https://www.pagina12.com.ar/2026/12/31/rechazo-opositor-a-ee-uu-y-milei/" },
-    { "medio": "Página/12", "titulo": "Freno a recortes en IOSFA", "url": "https://www.pagina12.com.ar/2026/12/31/un-freno-a-la-motosierra-libertaria-en-la-obra-social-de-las-fuerzas-armadas/" },
-    { "medio": "Infobae", "titulo": "Cruce Milei-Zamora", "url": "https://www.infobae.com/politica/2026/12/31/sos-un-mentiroso-la-fuerte-discusion-entre-javier-milei-y-gerardo-zamora-por-un-video-en-el-que-se-lo-ve-bailando/" },
-    { "medio": "Infobae", "titulo": "Paoltroni denuncia a Insfrán", "url": "https://www.infobae.com/politica/2026/12/31/francisco-paoltroni-denuncio-a-insfran-por-presunta-violacion-sistematica-de-los-derechos-humanos-en-formosa/" },
-    { "medio": "Infobae", "titulo": "Portadas de Política y general", "url": "https://www.infobae.com/politica/" },
-    { "medio": "Ámbito", "titulo": "Dólar: última rueda del año", "url": "https://www.ambito.com/finanzas/dolar-el-mercado-afronta-la-ultima-rueda-del-ano-calma-y-la-mirada-puesta-las-elecciones-2027-n6360838" },
-    { "medio": "Ámbito", "titulo": "Riesgo país cerró 2026 en 801 puntos", "url": "https://www.ambito.com/finanzas/los-bonos-operan-estables-y-el-riesgo-pais-supera-los-800-puntos-la-ultima-rueda-del-ano-n6360918" },
-    { "medio": "Ámbito", "titulo": "El BCRA compró US$17.148 millones en 2026", "url": "https://www.ambito.com/finanzas/el-bcra-compro-us17148-millones-2026-la-segunda-mayor-cifra-23-anos-cuanto-crecieron-las-reservas-n6361206" },
-    { "medio": "Ámbito", "titulo": "Tarifas de luz y gas en enero", "url": "https://www.ambito.com/tarifas-luz-y-gas-el-gobierno-oficializo-los-aumentos-enero-y-confirmo-descuentos-n6361315" },
-    { "medio": "Ámbito", "titulo": "Edenor compra el 70% de Metrogas", "url": "https://www.ambito.com/energia/edenor-recibio-el-aval-comprar-el-70-metrogas-us780-millones-que-pasara-las-tarifas-n6361313" },
-    { "medio": "Ámbito", "titulo": "Portada del día", "url": "https://www.ambito.com/" }
+    {
+      "medio": "Infobae",
+      "titulo": "Política: portada del 1/1",
+      "url": "https://www.infobae.com/politica/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Mensaje de fin de año de Milei",
+      "url": "https://www.infobae.com/politica/2027/01/01/en-su-saludo-de-fin-de-ano-milei-prometio-menos-inflacion-y-recuperacion-de-salarios-y-jubilaciones-lo-mas-dificil-ya-lo-hicimos-juntos/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Milei, más DNU que leyes",
+      "url": "https://www.infobae.com/politica/2026/12/31/javier-milei-y-un-reformismo-a-base-de-dnu-firmo-mas-decretos-que-las-leyes-que-sanciono-el-congreso/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Dieta de los senadores",
+      "url": "https://www.infobae.com/politica/2027/01/01/desde-enero-los-senadores-pasaron-a-cobrar-mas-de-13-millones-en-bruto/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Frigerio y el acuerdo LLA-PRO",
+      "url": "https://www.infobae.com/politica/2027/01/01/rogelio-frigerio-abogo-por-un-acuerdo-nacional-lla-pro-y-planteo-que-milei-debe-tener-manos-libres-para-definir-su-vice/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Kicillof y la interna peronista",
+      "url": "https://www.infobae.com/politica/2027/01/01/sin-poder-esquivar-la-interna-kicillof-comienza-2027-con-el-objetivo-de-una-candidatura-presidencial/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Riesgo país y activos en 2026",
+      "url": "https://www.infobae.com/economia/2026/12/30/el-riesgo-pais-subio-250-puntos-en-2026-y-los-activos-argentinos-cerraron-el-ano-con-caidas/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "El País: portada",
+      "url": "https://www.pagina12.com.ar/secciones/el-pais"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Adorni pidió vender el departamento",
+      "url": "https://www.pagina12.com.ar/2026/12/31/adorni-pidio-permiso-para-vender-el-departamento-de-parque-chacabuco-que-compro-con-un-prestamo-dudoso/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Política: portada",
+      "url": "https://www.lanacion.com.ar/politica/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Gobierno aislado por Cuba",
+      "url": "https://www.lanacion.com.ar/politica/con-el-apoyo-a-donald-trump-por-el-ataque-a-cuba-el-gobierno-queda-aislado-en-los-organismos-nid30122026/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Polémica por la frase 'patio trasero'",
+      "url": "https://www.lanacion.com.ar/politica/polemica-por-la-frase-de-un-funcionario-de-trump-en-el-escudo-de-las-americas-este-es-nuestro-patio-nid30122026/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Caso Adorni: la fiscal pide indagatoria",
+      "url": "https://www.lanacion.com.ar/politica/la-fiscal-del-caso-adorni-quiere-que-lo-indaguen-por-presunta-evasion-nid31122026/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Balance legislativo 2026",
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Mensaje de Villarruel",
+      "url": "https://www.lanacion.com.ar/politica/victoria-villarruel-aprovecho-su-mensaje-de-ano-nuevo-para-apuntar-contra-milei-nid31122026/"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Portada económica",
+      "url": "https://www.ambito.com/"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Ciberataque a Prisma",
+      "url": "https://www.ambito.com/finanzas/ciberataque-el-sistema-financiero-bloquean-miles-tarjetas-credito-distintos-bancos-hackeo-n6361580"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Dólar en enero y riesgos",
+      "url": "https://www.ambito.com/finanzas/dolar-enero-2027-la-city-ya-le-puso-precio-y-advirtio-tres-riesgos-cambiarios-n6361103"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Inflación de diciembre estimada",
+      "url": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254"
+    },
+    {
+      "medio": "Perfil",
+      "titulo": "Política: portada",
+      "url": "https://www.perfil.com/seccion/politica"
+    },
+    {
+      "medio": "Perfil",
+      "titulo": "Milei recibe el 2027 en Olivos",
+      "url": "https://www.perfil.com/politica/milei-recibio-el-2027-en-soledad-en-olivos-el-ano-en-que-buscara-la-reeleccion-aB0Mx2V1Sj4M"
+    },
+    {
+      "medio": "Perfil",
+      "titulo": "Informe de la CIA sobre Cuba",
+      "url": "https://www.perfil.com/internacional/un-informe-de-la-cia-contradice-a-trump-y-pone-en-duda-la-justificacion-de-los-bombardeos-contra-cuba-arkr36D1pB6u"
+    },
+    {
+      "medio": "Perfil",
+      "titulo": "BCRA y reservas 2026",
+      "url": "https://www.perfil.com/economia/el-banco-central-no-compro-dolares-y-termino-2026-acumulando-usd-17.148-millones-a4NAy4V5T3t8"
+    },
+    {
+      "medio": "El Destape",
+      "titulo": "Política: portada",
+      "url": "https://www.eldestapeweb.com/politica/"
+    },
+    {
+      "medio": "El Destape",
+      "titulo": "Bianco cruza a Quirno",
+      "url": "https://www.eldestapeweb.com/politica/bianco-cruzo-quirno-drones-cuba-usted-lee-comprende-20261231180540"
+    },
+    {
+      "medio": "El Destape",
+      "titulo": "Bianco: 'Argentina está en recesión'",
+      "url": "https://www.eldestapeweb.com/politica/bianco-critico-modelo-economico-javier-milei-argentina-esta-recesion-20261231110436"
+    }
   ]
 }
