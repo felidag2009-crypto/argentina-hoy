@@ -1,0 +1,410 @@
+{
+  "fecha": "2027-01-02",
+  "fecha_larga": "Sábado 2 de enero de 2027",
+  "en_30_segundos": "Milei arrancó el año con un streaming de una hora de madrugada: dijo que va a ganar en octubre \"sin plan platita\" y, sin nombrarla, volvió a acusar de golpista a la vicepresidenta Victoria Villarruel, que le había tirado un palito en su saludo. En la Justicia, el juez Lijo citó a 79 personas por un \"rulo\" de dólares de US$343 millones. Y en el Litoral, el río Paraná sigue subiendo: hay más de 23.000 afectados y Rosario está en alerta.",
+  "numeros": [
+    {
+      "label": "Dólar mayorista",
+      "valor": "$1.630",
+      "nota": "Cierre del 31/12, según una fuente de mercado (otra lo ubicó en $1.629 el 30/12). Hoy es sábado y el lunes reabre la Bolsa."
+    },
+    {
+      "label": "Riesgo país",
+      "valor": "~801 a 810 puntos",
+      "nota": "Según la medición (Ámbito 801, JP Morgan 810) al cierre de 2026. Subió unos 250 puntos en el año, según Infobae."
+    },
+    {
+      "label": "Inflación de diciembre (estimada)",
+      "valor": "1,5% a 1,6%",
+      "nota": "Estimación de consultoras; el mercado esperaba 1,9%. Sería el menor diciembre en al menos una década. El INDEC todavía no la publicó."
+    },
+    {
+      "label": "Inflación 2026 (estimada)",
+      "valor": "~30,2%",
+      "nota": "Sería la más baja desde 2017 (24,8%), según Ámbito. Dato estimado, no oficial."
+    },
+    {
+      "label": "Afectados por inundaciones",
+      "valor": "~23.500 personas",
+      "nota": "Según la AFE citada por Infobae: Formosa ~14.000 (estimación parcial), Corrientes 3.763, Chaco 3.238."
+    }
+  ],
+  "agenda": [
+    {
+      "hora": "Hoy, sábado",
+      "que": "Sábado tranquilo, sin mercados ni sesiones",
+      "por_que": "Es el momento ideal para que tu familia discuta política con el mate en la mano, que es donde se arreglan las cosas que no se arreglan en el Congreso."
+    },
+    {
+      "hora": "Lunes 4/1",
+      "que": "Reabren los mercados y Milei retoma la agenda oficial",
+      "por_que": "El dólar y el riesgo país vuelven a tener precio. Hasta ahora eran como un partido en pausa. Fuente: La Nación."
+    },
+    {
+      "hora": "3 al 9/1",
+      "que": "Rosario podría llegar al nivel de evacuación por la crecida del Paraná",
+      "por_que": "Es cuando el INA ve más chances de que el río supere ese nivel; las ciudades costeras más al norte podrían seguir evacuadas de 7 a 15 días. Fuente: Infobae."
+    },
+    {
+      "hora": "Mediados de enero (fecha a confirmar)",
+      "que": "El INDEC publica la inflación de diciembre y del año",
+      "por_que": "Es la nota oficial contra la que se comparan las estimaciones de las consultoras. Ámbito no informó la fecha exacta."
+    },
+    {
+      "hora": "Primera quincena de febrero",
+      "que": "Sesiones extraordinarias del Congreso",
+      "por_que": "El Gobierno quiere tratar lo que quedó pendiente de diciembre: la Ley Malvinas, el RIIR, la ley de Competitividad Financiera y pliegos judiciales. Fuente: Infobae."
+    },
+    {
+      "hora": "Febrero",
+      "que": "Debate en la Legislatura bonaerense sobre PASO y reelección de intendentes",
+      "por_que": "De eso depende si 80 de los 135 intendentes de la provincia pueden volver a presentarse. Fuente: Infobae."
+    },
+    {
+      "hora": "1/3",
+      "que": "Discurso de Milei ante la Asamblea Legislativa",
+      "por_que": "El propio Presidente anticipó que será \"épico, literalmente\". Habrá que ver si el texto está a la altura de la promesa. Fuente: La Nación."
+    },
+    {
+      "hora": "Febrero a octubre",
+      "que": "22 provincias renuevan gobernador; en octubre se elige presidente",
+      "por_que": "Es el calendario completo del año electoral. Fuente: La Nación."
+    }
+  ],
+  "noticias": [
+    {
+      "seccion": "Política",
+      "titulo": "Milei prometió ganar \"sin plan platita\" y volvió a apuntar contra Villarruel",
+      "bajada": "En un streaming libertario de una hora, el Presidente habló de reelección, crecimiento del 7 u 8% y de un \"intento de golpe\". Su vice le había pegado un palito horas antes.",
+      "imagen": "https://www.lanacion.com.ar/resizer/v2/javier-milei-y-victoria-MMRCPTK2RBCFTFATHVJ6FNAA6A.jpg?auth=36d0572db76f9a9bf266e146d86497cbb8d126b1aaaab57a90b30221241891d5&width=1200&height=800&quality=70&smart=true",
+      "imagen_credito": "La Nación",
+      "relevancia": "Tema central en La Nación, Infobae y Página/12 del 1 y 2 de enero. Es el que más cruces genera entre oficialismo y oposición (no pude verificar lo más leído).",
+      "que_paso": "En la madrugada del 1 de enero, Javier Milei habló algo más de una hora en un streaming del canal libertario Laca Stream, conducido por el diputado Sergio \"Tronco\" Figliuolo. Dijo: \"Vamos a ganar la elección sin tener que hacer plan platita, sin tener que hacer populismo\". Apuntó a superar el 40% de los votos, y proyectó que, si lo reeligen, el país crecería al 7 u 8% anual. Sobre los intentos de juicio político de 2025, dijo que \"tenían un intento de golpe de Estado\" y que \"había una cómplice adentro\"; fuentes de Casa Rosada le confirmaron a La Nación que se refería a la vicepresidenta Victoria Villarruel.\n\nHoras antes, Villarruel había publicado un saludo en X donde habló de \"la angustia de quienes enfrentan la incertidumbre laboral o el cierre de fuentes de producción\". Milei, por su parte, anticipó que su discurso del 1 de marzo ante la Asamblea Legislativa será \"épico, literalmente\".",
+      "para_entenderlo": "El **plan platita** es un apodo para cuando un gobierno reparte plata (bonos, subsidios, aumentos) antes de una elección para mejorar su imagen. Milei dice que no lo necesita. Es como decirle a tu viejo que vas a aprobar sin estudiar el último día: puede ser cierto, pero lo vas a ver recién cuando llegue la nota.\n\nLa **vicepresidenta** preside el Senado y, si el Presidente no puede gobernar, lo reemplaza. Por eso su pelea con Milei pesa: ya no se llevan desde hace tiempo y cada saludo de fin de año se lee entre líneas. Un **juicio político** es el mecanismo del Congreso para destituir a un funcionario.\n\nPor qué importa en tu casa: si el sueldo le va a ganar a los precios y si el Gobierno \"reparte\" o no antes de votar define mucho de lo que vas a escuchar en la mesa este año.",
+      "medios": [
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "Las cifras y frases textuales de Milei (inflación ~30%, crecimiento, comparaciones con Estonia y Polonia) y la presencia de ministros en el streaming. No menciona a Villarruel.",
+          "tono": "Informativo, de cobertura larga",
+          "url": "https://www.infobae.com/politica/2027/01/01/milei-hablo-una-hora-en-un-streaming-de-ano-nuevo-elogio-a-pedro-rosenblat-y-aseguro-vamos-a-ganar-la-eleccion-sin-tener-que-hacer-plan-platita/"
+        },
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "El cruce con Villarruel, con confirmación de fuentes de Casa Rosada y antecedentes de 2025; también el pronóstico de crecimiento de 7-8%.",
+          "tono": "Institucional, foco en la pelea política",
+          "url": "https://www.lanacion.com.ar/politica/sin-nombrarla-milei-volvio-a-acusar-a-victoria-villarruel-de-golpista-despues-del-mensaje-que-ella-nid01012027/"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "Remarca que el streaming tuvo unos 2.000 espectadores y que Milei \"empezó el año hablando bien de sí mismo y citando a Cristina\". Presenta lo de Villarruel como un \"divorcio político\". (Solo pude leer titulares y bajadas.)",
+          "tono": "Crítico del Gobierno",
+          "url": "https://www.pagina12.com.ar/2027/01/01/milei-empezo-el-ano-hablando-bien-de-si-mismo-y-citando-a-crsitina/"
+        },
+        {
+          "medio": "Página/12 (Villarruel)",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "El saludo de Villarruel como un desmarque \"con dureza\", centrado en la falta de certezas laborales y el cierre de fábricas.",
+          "tono": "Crítico del Gobierno",
+          "url": "https://www.pagina12.com.ar/2027/01/02/villarruel-se-desmarco-de-milei-con-dureza/"
+        }
+      ],
+      "en_que_difieren": "Hechos: Milei habló en un streaming, dijo \"sin plan platita\" y que hubo un intento de golpe; Villarruel publicó su saludo. Interpretación: para el oficialismo es una prueba de que el rumbo económico funciona y hubo desestabilización; para Página/12 es autoelogio ante poca audiencia. La cifra de espectadores varía según la fuente (La Nación habló de un pico de 2.757 simultáneos en YouTube) y ningún medio puede medir cuánto pesa eso en votos."
+    },
+    {
+      "seccion": "Justicia",
+      "titulo": "El \"rulo\" del dólar blue: Lijo citó a 79 personas por US$343 millones",
+      "bajada": "La fiscalía dice que nueve agencias de cambio compraban dólares baratos y los vendían caros. Ahora van a indagar a nueve contadores que les habrían dado apariencia legal.",
+      "imagen": "https://www.lanacion.com.ar/resizer/v2/elias-piccirillo-y-su-novia-florencia-epelbaum-en-MR6VB3NVOFGTBM5PPMQU43L6OA.jpg?auth=adca320cb0b33082c5ecb253307fcd886f888785e0845eb25df34f58631afe2d&width=1200&height=800&quality=70&smart=true",
+      "imagen_credito": "La Nación",
+      "relevancia": "En las portadas de La Nación (1/1) y Página/12 (2/1). Es el caso judicial más comentado del cierre del año.",
+      "que_paso": "El juez federal Ariel Lijo aceptó el pedido del fiscal Franco Picardi, que presentó un dictamen de 553 páginas y pidió indagar a 79 personas. Entre ellas están Elías Piccirillo y Martín Migueles. Según la hipótesis fiscal, entre enero y octubre de 2023 nueve agencias de cambio compraron US$343.505.600 al tipo de cambio oficial a través del Banco Sucrédito Regional.\n\nEn la mira entran nueve contadores, a los que Picardi llamó \"sherpas del dinero negro\" por supuestamente haber certificado balances y controles para que las agencias parecieran regulares. También se pidió la indagatoria de una inspectora del BCRA. Todos serán indagados después de la feria judicial de enero. Son acusaciones de la fiscalía; nadie fue condenado.",
+      "para_entenderlo": "Un **rulo** es una maniobra para aprovechar la diferencia entre dos cotizaciones. Con el **cepo** (las restricciones para comprar dólares que rigieron hasta 2025), el dólar oficial era mucho más barato que el blue: el 23 de octubre de 2023 el blue superaba en 214% al oficial mayorista. Es como comprar figuritas a precio de kiosco y venderlas en el recreo al triple: si te dejan, es negocio redondo.\n\nUna **indagatoria** es cuando el juez llama a un acusado para que escuche la acusación y se defienda. No significa que sea culpable. Importa porque muestra cómo funcionaba el \"mercado paralelo\" de antes del cepo y quiénes lo habrían sostenido.",
+      "medios": [
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "El detalle del esquema, los nombres de los contadores y el contexto: lo sitúa durante la gestión de Sergio Massa en Economía.",
+          "tono": "Detallado, judicial",
+          "url": "https://www.lanacion.com.ar/politica/dolar-blue-indagaran-a-facilitadores-profesionales-por-darle-apariencia-legal-a-un-rulo-de-us343-nid01012027/"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "Se centra en los \"facilitadores profesionales\" y el rol de los contadores; no vi una referencia a Massa en lo que pude leer (solo titular y bajada).",
+          "tono": "Descriptivo, centrado en el rol de los profesionales",
+          "url": "https://www.pagina12.com.ar/2027/01/02/nueve-contadores-a-indagatoria-por-el-rulo-con-el-dolar-blue/"
+        }
+      ],
+      "en_que_difieren": "Hechos: el juez aceptó el pedido, hay 79 citados, US$343 millones y nueve contadores. Interpretación: La Nación lo enmarca en la gestión de Massa y el cepo; Página/12 lo presenta como un caso de \"facilitadores\" sin esa referencia política en lo que leí. Ninguna de las dos nombra culpables: todavía no hay juicio."
+    },
+    {
+      "seccion": "Sociedad",
+      "titulo": "El Paraná sigue creciendo: más de 23.000 afectados y Rosario en alerta",
+      "bajada": "Con un El Niño fuerte, el río superó el pico de octubre. Hay 27 puntos costeros en evacuación y el Litoral pasó las fiestas entre el agua.",
+      "imagen": "https://www.infobae.com/resizer/v2/3S3LHXUQHJHRTFAE6RIWI6MKWI.jpeg?auth=c30e75bca88f2df6e61471a015c88e7d17eb9f10eb7fa7c833c4dcc980f62cd8&smart=true&width=1200&height=630&quality=85",
+      "imagen_credito": "Infobae",
+      "relevancia": "En portada de Infobae y Página/12 (2/1). Afecta a cinco provincias.",
+      "que_paso": "El INA prevé que el Paraná medio siga subiendo y supere el nivel del primer pico de fines de octubre. Según Prefectura Naval, 27 puntos de la costa están en situación de evacuación, entre ellos Santa Fe capital, Corrientes capital, Goya y Reconquista. Rosario, San Lorenzo y Villa Constitución están en alerta, pero todavía no en evacuación.\n\nLa AFE estima unas 23.500 personas afectadas: Formosa ~14.000 (parcial, a confirmar), Corrientes 3.763, Chaco 3.238, Santa Fe 1.948 y Entre Ríos 507. En diciembre, la Jefatura de Gabinete transfirió más de $25.000 millones en fondos ATN a las provincias por el fenómeno.",
+      "para_entenderlo": "**El Niño** es un fenómeno climático del Pacífico que, en esta parte del mundo, trae más lluvias en el noreste argentino, Paraguay y el sur de Brasil. Toda esa agua baja por el Paraguay y el Paraná. **Nivel de evacuación** es la altura del río a partir de la cual las familias tienen que irse de sus casas.\n\nLos **ATN** (Aportes del Tesoro Nacional) son plata que la Nación gira a las provincias para emergencias; los reparte el Gobierno nacional con algo de discrecionalidad, por eso a veces generan rosca con los gobernadores. Para el resto del país importa porque el río es también la ruta de la soja que exporta Rosario.",
+      "medios": [
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "Los niveles del río, el pronóstico del INA para Rosario (3 al 9 de enero) y el detalle de los fondos enviados por Nación.",
+          "tono": "Técnico, de servicio",
+          "url": "https://www.infobae.com/politica/2027/01/01/el-nino-por-la-creciente-del-parana-rosario-podria-entrar-en-situacion-de-evacuacion-en-los-proximos-dias/"
+        },
+        {
+          "medio": "Página/12",
+          "linea": "Cercano al kirchnerismo / peronismo",
+          "que_destaca": "Habla de \"emergencia hídrica\" y de miles de familias evacuadas en las fiestas; no pude ver en el texto disponible ninguna mención a la respuesta oficial.",
+          "tono": "Humano y de alerta",
+          "url": "https://www.pagina12.com.ar/2027/01/02/mas-de-23000-afectados-por-las-inundaciones/"
+        }
+      ],
+      "en_que_difieren": "Hechos: los niveles del río, los 27 puntos en evacuación y la cifra de ~23.500 afectados (Formosa todavía parcial). Interpretación: lo que falta es el debate sobre si la ayuda nacional alcanza; en lo que pude leer, ninguno de los dos medios lo plantea directamente."
+    },
+    {
+      "seccion": "Economía",
+      "titulo": "Arranca la baja de retenciones a la soja: costará US$1.639 millones en dos años",
+      "bajada": "Desde el 1 de enero el Gobierno empieza a bajar gradualmente los derechos de exportación al campo. Es la promesa más esperada del sector y un costo para las cuentas públicas.",
+      "imagen": "https://media.ambito.com/p/d711f1c142f73198c1a1c85c03eb8eae/adjuntos/239/imagenes/042/276/0042276853/dolar-soja-retenciones.jpg",
+      "imagen_credito": "Ámbito",
+      "relevancia": "Tercera nota de la portada de Economía de Ámbito (2/1). Medios más afines al Gobierno y agropecuarios la siguen de cerca; no confirmé en otros diarios.",
+      "que_paso": "Según Ámbito, el Decreto 423/2026 empezó a regir el 1 de enero y el esquema va hasta diciembre de 2028. La soja baja de 24% a 21% a fines de 2027, con cortes de 0,25 puntos por mes, y después a 15% a fines de 2028 con cortes de 0,5 puntos mensuales. Maíz y sorgo pasan de 8,5% a 5,5% al final del esquema y el girasol de 4,5% a 3%. El costo fiscal oficial es de US$415 millones en 2027 y US$1.224 millones en 2028, en total US$1.639 millones.",
+      "para_entenderlo": "Las **retenciones** son un impuesto que paga el productor cuando exporta: si la soja tiene 24%, de cada $100 que vende afuera, $24 van al Estado. Bajarlas deja más plata al campo, pero le saca recaudación al Gobierno, que insiste en mantener el **superávit fiscal** (gastar menos de lo que entra).\n\nEs como una cooperativa de curso que cobra una cuota: si la bajás, todos juntan más, pero el viaje de egresados se queda con menos plata. Para tu familia importa porque las retenciones son una de las fuentes de dólares y de recaudación históricamente más discutidas.",
+      "medios": [
+        {
+          "medio": "Ámbito",
+          "linea": "Centro, foco económico y financiero",
+          "que_destaca": "El cronograma exacto por cultivo, el costo fiscal y la cuenta por tonelada y por hectárea para el productor.",
+          "tono": "Técnico y numérico",
+          "url": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662"
+        }
+      ],
+      "en_que_difieren": "Hechos: el decreto, el cronograma y el costo fiscal de US$1.639 millones. Interpretación: a favor, la baja alienta a producir y exportar más; en contra, se resigna recaudación en un año en que las provincias ya tienen cuentas ajustadas. Solo leí una fuente para el detalle del decreto, así que conviene cruzarlo con más medios."
+    },
+    {
+      "seccion": "Política",
+      "titulo": "Se abre la carrera en el peronismo bonaerense para suceder a Kicillof",
+      "bajada": "Hay 16 nombres con ganas de ser gobernador de la provincia más grande del país, y una pelea de fondo: PASO, calendario y reelección de intendentes.",
+      "imagen": "https://www.infobae.com/resizer/v2/VBYH53POBJG3TBLXLZTNZC6BWQ.jpg?auth=cb28f217ad70ee1697e38c72ecd8fb9034ecd12f422ed9a77e1785eac6476289&smart=true&width=1200&height=630&quality=85",
+      "imagen_credito": "Infobae",
+      "relevancia": "En portada de Infobae y La Nación (2/1).",
+      "que_paso": "Axel Kicillof, gobernador bonaerense, no puede buscar un tercer mandato consecutivo. Según Infobae, el peronismo tiene 16 nombres anotados: entre ellos Gabriel Katopodis, Carlos Bianco, Wado de Pedro, Mayra Mendoza, Máximo Kirchner, Juan Grabois y Victoria Tolosa Paz. Si no cambia la norma, 80 de los 135 intendentes bonaerenses (51 del peronismo) no podrán ser reelectos en 2027. Kicillof impulsa un cambio y La Cámpora quiere negociarlo junto con las PASO, el calendario electoral y la Boleta Única. El oficialismo tiene 39 de las 92 bancas de Diputados bonaerense, por lo que necesita aliados. La discusión está prevista para febrero.\n\nSegún La Nación, los intendentes del PJ se muestran cautos con la reelección indefinida y se aferran al compromiso de Kicillof.",
+      "para_entenderlo": "Las **PASO** son primarias abiertas: un ensayo donde los votantes eligen quién va de candidato. A nivel nacional están suspendidas para 2027, pero las de la provincia siguen vigentes por ley. La **Boleta Única** es el sistema en el que hay una sola hoja con todos los candidatos, en lugar de una boleta por partido.\n\nImporta porque la provincia de Buenos Aires concentra más o menos un tercio de los votantes del país. Es como la capitanía de un equipo donde hay 16 que quieren la cinta y todavía no está claro cómo se define quién la usa.",
+      "medios": [
+        {
+          "medio": "Infobae",
+          "linea": "Masivo, de centro a centroderecha",
+          "que_destaca": "La lista completa de los 16 nombres, los números de la Legislatura y las reglas sobre reelección de intendentes.",
+          "tono": "Explicativo",
+          "url": "https://www.infobae.com/politica/2027/01/02/con-paso-y-por-ahora-sin-reelecciones-de-intendentes-comienza-la-carrera-en-el-pj-para-suceder-a-kicillof/"
+        },
+        {
+          "medio": "La Nación",
+          "linea": "Centroderecha, liberal",
+          "que_destaca": "La cautela de los intendentes del PJ y su apego a la palabra de Kicillof (solo leí titular y bajada).",
+          "tono": "De rosca política",
+          "url": "https://www.lanacion.com.ar/politica/los-intendentes-del-pj-se-muestran-cautelosos-con-la-reeleccion-indefinida-pero-se-aferran-al-nid02012027/"
+        }
+      ],
+      "en_que_difieren": "Hechos: Kicillof no puede repetir, hay 16 nombres y 80 intendentes sin reelección si no cambia la ley. Interpretación: las disputas sobre quién tiene ventaja o quién \"se queda con la lapicera\" son lecturas de cada sector; además, ambos medios son ajenos al peronismo, así que la lectura interna no está representada."
+    },
+    {
+      "seccion": "Sociedad",
+      "titulo": "Hackeo a Prisma: casi un millón de tarjetas podrían estar afectadas",
+      "bajada": "Los bancos están bloqueando y reemplazando tarjetas Visa, Mastercard y American Express. Lo que hay que hacer mientras tanto.",
+      "imagen": "https://media.ambito.com/p/4198d3705d4ec8efba2a503543e38788/adjuntos/239/imagenes/041/475/0041475846/tarjetas-credito.jpg",
+      "imagen_credito": "Ámbito",
+      "relevancia": "Nota destacada de Economía de Ámbito (2/1); medio principal que pude confirmar.",
+      "que_paso": "Prisma Medios de Pago detectó el miércoles 30 de diciembre un acceso no autorizado y lo informó ese día al BCRA y a los bancos emisores. Reconoció que \"alguna información de algunas tarjetas se vio comprometida\". Según Ámbito, estimaciones del sector hablan de casi un millón de tarjetas, pero no hay cifras oficiales. Los bancos reemplazan las tarjetas sin costo, con nuevo número, vencimiento y código. El BCRA recomienda revisar los consumos y, si hay algo raro, reclamar al banco: tiene 10 días hábiles para responder.",
+      "para_entenderlo": "**Prisma** es la empresa que procesa muchos de los pagos con tarjeta: es como el cartero que lleva la info de cada compra de tu tarjeta al banco. Si entran ahí, hay datos en juego. Un **ciberataque** es un ingreso no autorizado a sistemas informáticos.\n\nLo útil para tu casa: no hagas clic en links de mensajes que \"te avisan\" del problema (son la excusa perfecta para una estafa) y confirmá todo desde la app o el teléfono del dorso de la tarjeta.",
+      "medios": [
+        {
+          "medio": "Ámbito",
+          "linea": "Centro, foco económico y financiero",
+          "que_destaca": "El paso a paso del BCRA para reclamar y las distintas medidas de cada banco.",
+          "tono": "De servicio, técnico",
+          "url": "https://www.ambito.com/finanzas/ciberataque-prisma-que-se-sabe-del-hackeo-que-puso-alerta-al-sistema-financiero-n6361718"
+        }
+      ],
+      "en_que_difieren": "No hay diferencias para comparar: solo pude leer una fuente. Hechos: el incidente, su fecha y la recomendación del BCRA. Lo que no está confirmado: la cantidad exacta de tarjetas y qué datos se expusieron."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Cancillería recomendó a los argentinos evitar viajar a Medio Oriente tras los nuevos ataques de Estados Unidos e Israel sobre Irán.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/politica/2027/01/02/tension-en-medio-oriente-cancilleria-les-pidio-a-los-argentinos-evitar-viajes-y-extremar-las-precauciones-en-la-region/"
+    },
+    {
+      "texto": "Los senadores nacionales cobrarán este mes más de $13 millones en bruto por aumentos en las dietas.",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/"
+    },
+    {
+      "texto": "El acuerdo comercial con EE.UU. (ARTI) y otros tratados del Senado corren riesgo por un vicio legislativo en el procedimiento.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/30/los-tratados-internacionales-aprobados-por-el-oficialismo-en-la-cuerda-floja-por-un-vicio-de-origen-en-el-procedimiento-legislativo/"
+    },
+    {
+      "texto": "Las provincias afrontan 2027 con menos recursos y presión para gastar más en un año electoral.",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/las-provincias-afrontan-2027-con-menos-recursos-cuentas-ajustadas-y-presion-para-gastar-en-un-ano-nid01012027/"
+    },
+    {
+      "texto": "Rechazaron la prisión domiciliaria de Néstor Pavón, condenado por el femicidio de Micaela García.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/sociedad/policiales/2027/01/02/rechazaron-la-domiciliaria-de-nestor-pavon-y-seguira-preso-tras-ser-condenado-por-el-femicidio-de-micaela-garcia/"
+    },
+    {
+      "texto": "Las multas de tránsito en Buenos Aires aumentaron y las más graves superan los $2 millones.",
+      "medio": "Infobae",
+      "url": "https://www.infobae.com/sociedad/2027/01/02/aumentaron-las-multas-de-transito-en-buenos-aires-y-las-mas-graves-superaron-los-2-millones-de-pesos/"
+    },
+    {
+      "texto": "Unos 58 conductores dieron positivo en alcoholemia en Año Nuevo en CABA y les retuvieron la licencia.",
+      "medio": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/unos-58-conductores-dieron-positivo-de-alcoholemia-durante-los-festejos-de-ano-nuevo-y-les-nid01012027/"
+    },
+    {
+      "texto": "Los movimientos sociales anticipan un año de protestas, según Página/12; el diario dice que los datos contradicen la idea de que el conflicto bajó.",
+      "medio": "Página/12",
+      "url": "https://www.pagina12.com.ar/2027/01/02/los-movimientos-sociales-anticipan-un-ano-de-protestas/"
+    }
+  ],
+  "diccionario": [
+    {
+      "termino": "Plan platita",
+      "explicacion": "Apodo para cuando un gobierno reparte plata antes de una elección. Es como el tío que te regala algo justo antes de pedirte un favor."
+    },
+    {
+      "termino": "Rulo",
+      "explicacion": "Maniobra para ganar con la diferencia entre el dólar barato y el caro: comprás a uno, vendés a otro y te quedás con la diferencia. Es figurita con reventa, pero en millones."
+    },
+    {
+      "termino": "Indagatoria",
+      "explicacion": "Cuando un juez llama a alguien para que escuche de qué lo acusan y se defienda. Es ser llamado a dirección, pero con abogado, y no significa que seas culpable."
+    },
+    {
+      "termino": "Retenciones",
+      "explicacion": "Impuesto que paga quien exporta. Si es 24%, de cada $100 exportados, $24 van al Estado. Bajarlas es como que el club te cobre menos cuota: vos ganás, el club recauda menos."
+    },
+    {
+      "termino": "Juicio político",
+      "explicacion": "El mecanismo del Congreso para destituir a un funcionario. Primero Diputados acusa y después el Senado decide."
+    },
+    {
+      "termino": "El Niño",
+      "explicacion": "Fenómeno climático que este año trae lluvias fuertes al noreste argentino y cuencas vecinas. No es un personaje: es el clima con muy mal humor."
+    }
+  ],
+  "para_la_mesa": [
+    {
+      "tema": "¿Se puede ganar una elección sin repartir plata ni \"plan platita\"?",
+      "dato": "Milei dijo que superaría el 40% de los votos \"sin plan platita\". El dato económico que va a pesar es la inflación de diciembre: las consultoras esperan 1,5% y ~30% para todo 2026, lo más bajo desde 2017. El INDEC todavía no publicó el oficial.",
+      "posturas": "Oficialismo: la baja de inflación y la estabilidad alcanzan, y repartir sería volver al pasado. Oposición: la gente la pasa mal, el empleo y el salario no acompañan y habrá ayuda de todas maneras, aunque no se llame así. Los dos lados tienen algo de razón y ambos esperan el dato del INDEC."
+    },
+    {
+      "tema": "¿Qué hacemos con la pelea entre Milei y Villarruel?",
+      "dato": "Milei acusó sin nombrarla de un \"intento de golpe de Estado\" y fuentes de Casa Rosada confirmaron que se refería a ella. Villarruel habló de \"incertidumbre laboral\" y de \"cierre de fuentes de producción\". La vicepresidenta preside el Senado.",
+      "posturas": "Oficialismo: la vice hizo alianza con la oposición para desestabilizar. Villarruel y críticos: el Gobierno usa la palabra \"golpe\" para tapar reclamos legítimos. En la mesa probablemente escuches las dos versiones, cada una con su parte de verdad."
+    },
+    {
+      "tema": "¿Cuánto tiene que costar bajar impuestos al campo?",
+      "dato": "La baja de retenciones costará US$415 millones en 2027 y US$1.224 millones en 2028 (total US$1.639 millones), según el esquema del decreto.",
+      "posturas": "A favor: más inversión y producción, dólares que entran. En contra: se resigna recaudación en un año en que las provincias ya tienen las cuentas ajustadas. Ambos argumentos se apoyan en los mismos números."
+    }
+  ],
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "titulo": "Milei en un streaming de Año Nuevo: \"sin plan platita\"",
+      "url": "https://www.infobae.com/politica/2027/01/01/milei-hablo-una-hora-en-un-streaming-de-ano-nuevo-elogio-a-pedro-rosenblat-y-aseguro-vamos-a-ganar-la-eleccion-sin-tener-que-hacer-plan-platita/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Milei descartó un plan platita y habló de crecer 7-8%",
+      "url": "https://www.lanacion.com.ar/politica/milei-descarto-un-plan-platita-para-el-ano-electoral-y-afirmo-que-la-economia-podria-crecer-entre-un-nid01012027/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Milei acusó de golpista a Villarruel sin nombrarla",
+      "url": "https://www.lanacion.com.ar/politica/sin-nombrarla-milei-volvio-a-acusar-a-victoria-villarruel-de-golpista-despues-del-mensaje-que-ella-nid01012027/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Milei empezó el año hablando bien de sí mismo y citando a Cristina",
+      "url": "https://www.pagina12.com.ar/2027/01/01/milei-empezo-el-ano-hablando-bien-de-si-mismo-y-citando-a-crsitina/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Villarruel se desmarcó de Milei con dureza",
+      "url": "https://www.pagina12.com.ar/2027/01/02/villarruel-se-desmarco-de-milei-con-dureza/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Indagarán a facilitadores por el rulo de US$343 millones",
+      "url": "https://www.lanacion.com.ar/politica/dolar-blue-indagaran-a-facilitadores-profesionales-por-darle-apariencia-legal-a-un-rulo-de-us343-nid01012027/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Nueve contadores a indagatoria por el rulo con el dólar blue",
+      "url": "https://www.pagina12.com.ar/2027/01/02/nueve-contadores-a-indagatoria-por-el-rulo-con-el-dolar-blue/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "El Niño y la creciente del Paraná",
+      "url": "https://www.infobae.com/politica/2027/01/01/el-nino-por-la-creciente-del-parana-rosario-podria-entrar-en-situacion-de-evacuacion-en-los-proximos-dias/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Más de 23.000 afectados por las inundaciones",
+      "url": "https://www.pagina12.com.ar/2027/01/02/mas-de-23000-afectados-por-las-inundaciones/"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Arranca la baja de retenciones",
+      "url": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Inflación de diciembre: estiman 1,5%",
+      "url": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254"
+    },
+    {
+      "medio": "Ámbito",
+      "titulo": "Ciberataque a Prisma",
+      "url": "https://www.ambito.com/finanzas/ciberataque-prisma-que-se-sabe-del-hackeo-que-puso-alerta-al-sistema-financiero-n6361718"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "La carrera en el PJ para suceder a Kicillof",
+      "url": "https://www.infobae.com/politica/2027/01/02/con-paso-y-por-ahora-sin-reelecciones-de-intendentes-comienza-la-carrera-en-el-pj-para-suceder-a-kicillof/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Primeros desafíos del Gobierno en el Congreso",
+      "url": "https://www.infobae.com/politica/2027/01/02/primeros-desafios-del-gobierno-en-el-congreso-que-leyes-buscara-aprobar-y-la-prueba-para-los-aliados/"
+    },
+    {
+      "medio": "Infobae",
+      "titulo": "Cancillería y la tensión en Medio Oriente",
+      "url": "https://www.infobae.com/politica/2027/01/02/tension-en-medio-oriente-cancilleria-les-pidio-a-los-argentinos-evitar-viajes-y-extremar-las-precauciones-en-la-region/"
+    },
+    {
+      "medio": "La Nación",
+      "titulo": "Elecciones 2027: calendario y mapa de gobernadores",
+      "url": "https://www.lanacion.com.ar/politica/elecciones-2027-el-calendario-completo-el-mapa-de-los-gobernadores-y-como-juega-milei-en-cada-nid02012027/"
+    },
+    {
+      "medio": "Página/12",
+      "titulo": "Los movimientos sociales anticipan un año de protestas",
+      "url": "https://www.pagina12.com.ar/2027/01/02/los-movimientos-sociales-anticipan-un-ano-de-protestas/"
+    }
+  ]
+}
